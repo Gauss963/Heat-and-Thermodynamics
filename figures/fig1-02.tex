@@ -1,0 +1,30 @@
+\begin{tikzpicture}[scan]
+% (a) A and B each in contact with C through the diathermic wall; both enclosures are equal
+\begin{scope}[even odd rule]
+\clip (57,65.8) rectangle (185.2,222.6) (66.9,75.8) rectangle (175.3,212.6);
+\hatching{57}{65.8}{185.2}{222.6}
+\end{scope}
+\draw (57,65.8) rectangle (185.2,222.6) (66.9,75.8) rectangle (175.3,212.6);
+\draw (95.2,101.1) rectangle (146.8,134.5);
+\fill (77,136.2) rectangle (165,138.6);
+\hatching{114.6}{138.6}{127.2}{202} \draw (114.6,138.6) rectangle (127.2,202);
+\draw (79.2,140) rectangle (112.4,192.3) (129.4,140) rectangle (162.6,192.3);
+\node[lab] at (121,118.5) {SYSTEM\\ \textit{C}};
+\node[lab] at (95.8,166.8) {SYSTEM\\ \textit{A}};
+\node[lab] at (146,166.8) {SYSTEM\\ \textit{B}};
+\node[lab] at (121.1,243.5) {If \textit{A} and \textit{B} are each in\\ thermal equilibrium with C, then\\ (\textit{a})};
+% (b) C separated from both; A and B in contact through the diathermic wall
+\begin{scope}[even odd rule]
+\clip (200.4,65.8) rectangle (328.6,222.6) (210.3,75.8) rectangle (318.7,212.6);
+\hatching{200.4}{65.8}{328.6}{222.6}
+\end{scope}
+\draw (200.4,65.8) rectangle (328.6,222.6) (210.3,75.8) rectangle (318.7,212.6);
+\draw (239,90.3) rectangle (291,124);
+\hatching{217.8}{125.5}{311.8}{138.6} \draw (217.8,125.5) rectangle (311.8,138.6);
+\draw (228.1,140) rectangle (261.3,192.3) (268.3,140) rectangle (301.5,192.3);
+\fill (263.6,140) rectangle (266,201.5);
+\node[lab] at (265,107.8) {SYSTEM\\ \textit{C}};
+\node[lab] at (244.7,166.8) {SYSTEM\\ \textit{A}};
+\node[lab] at (284.9,166.8) {SYSTEM\\ \textit{B}};
+\node[lab] at (264.6,243.5) {\textit{A} and \textit{B} are in thermal\\ equilibrium with each other\\ (\textit{b})};
+\end{tikzpicture}

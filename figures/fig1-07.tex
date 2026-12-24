@@ -1,0 +1,27 @@
+\begin{tikzpicture}[scan]
+% scales of the printed graph: x = 77.5 + 1.829 P (kPa), y = 178.3 - 186.6 (theta - 373.10)
+\draw[axis] (77.5,196.9) -- (77.5,62);
+\draw[axis] (77.5,196.9) -- (350,196.9);
+\draw (77.5,178.3) -- +(3,0); \node[lab,anchor=east] at (73.5,178.3) {373.10};
+\draw (77.5,159.6) -- +(3,0); \node[lab,anchor=east] at (73.5,159.6) {373.20};
+\draw (77.5,141) -- +(3,0); \node[lab,anchor=east] at (73.5,141) {373.30};
+\draw (77.5,122.3) -- +(3,0); \node[lab,anchor=east] at (73.5,122.3) {373.40};
+\draw (77.5,103.7) -- +(3,0); \node[lab,anchor=east] at (73.5,103.7) {373.50};
+\draw (77.5,85) -- +(3,0); \node[lab,anchor=east] at (73.5,85) {373.60};
+\draw (114.1,196.9) -- +(0,-3); \node[lab] at (114.1,204.5) {20};
+\draw (150.7,196.9) -- +(0,-3); \node[lab] at (150.7,204.5) {40};
+\draw (187.2,196.9) -- +(0,-3); \node[lab] at (187.2,204.5) {60};
+\draw (297,196.9) -- +(0,-3); \node[lab] at (297,204.5) {120};
+\node[lab] at (77.5,204.5) {0};
+% the three lines meet at the steam point, 373.124 K
+\draw[line width=1.6pt] (77.5,173.8) -- (322.5,106.5);
+\draw[line width=1.6pt] (77.5,173.8) -- (321.5,165.5);
+\draw[line width=1.6pt] (77.5,173.8) -- (321.5,176);
+\node[lab,anchor=west] at (325,106.3) {N$_2$};
+\node[lab,anchor=west] at (325,164.8) {H$_2$};
+\node[lab,anchor=west] at (325,177) {He};
+\node[lab,anchor=east] at (72,65.5) {$\theta(P)$};
+\node[lab] at (206,214.5) {$P_{\mathit{TP}}$, kPa};
+\node[lab,anchor=west] at (91.5,139.7) {$T$\,(steam) = 373.124 K};
+\draw[pointer] (104,145) -- (78.8,171.8);
+\end{tikzpicture}

@@ -1,0 +1,254 @@
+% Mark W. Zemansky, Richard H. Dittman
+% HEAT AND THERMODYNAMICS: AN INTERMEDIATE TEXTBOOK (seventh edition, 1997)
+% LaTeX transcription, re-set on A4. Compile with: tectonic main.tex
+\documentclass[11pt,a4paper,twoside,openany]{book}
+
+\PassOptionsToPackage{no-math}{fontspec}
+\usepackage[T1]{fontenc}
+\usepackage[margin=2.5cm]{geometry} % the printed page is about 138 x 223 mm; this one is A4
+\usepackage{amsmath,mathtools}
+\usepackage{newtxtext}              % Times text and mathematics, as in the book
+\XeTeXtracingfonts=0                % otherwise every font that is loaded is reported as a "warning"
+\usepackage{newtxmath}
+\usepackage{mathrsfs}               % script letters: emf, tension, total polarization, ...
+\usepackage{bm}
+\usepackage{microtype}
+\usepackage{graphicx}
+\usepackage{xcolor}
+\usepackage{tikz}
+\usetikzlibrary{arrows.meta,decorations.text}
+\usepackage{caption}
+\usepackage{array,booktabs}
+\usepackage{enumitem}
+\usepackage{needspace}
+\usepackage{titlesec}
+\usepackage{fancyhdr}
+\usepackage{perpage}
+\usepackage[hidelinks,hypertexnames=false]{hyperref} % unique anchors for \tag-ged equations
+
+% ---------- Figures ----------
+\definecolor{Mercury}{gray}{.72}
+\tikzset{
+  every picture/.style={line cap=round,line join=round},
+  % Coordinates are printer's points measured on the scanned page (y downwards),
+  % enlarged by 20% for the wider A4 text block.
+  scan/.style={x=1.2pt,y=-1.2pt,font=\fontsize{9.5}{11}\selectfont,line width=.7pt},
+  axis/.style={line width=.7pt,-{Latex[length=2.4mm,width=1.9mm]}},
+  curve/.style={line width=1.3pt},
+  heavy/.style={line width=2.4pt,line cap=butt},
+  thinline/.style={line width=.45pt},
+  dashes/.style={line width=.5pt,dash pattern=on 3.6pt off 2.4pt},
+  pointer/.style={line width=.5pt,-{Latex[length=2mm,width=1.6mm]}},
+  dot/.style={circle,fill,inner sep=0pt,minimum size=1.5mm},
+  lab/.style={inner sep=0pt,align=center},
+}
+% \hatching{x0}{y0}{x1}{y1}: diagonal shading (adiabatic wall) inside a rectangle.
+\newcommand{\hatching}[4]{%
+  \begin{scope}
+    \clip (#1,#2) rectangle (#3,#4);
+    \pgfmathsetmacro{\hatchheight}{#4-#2}%
+    \pgfmathsetmacro{\hatchfirst}{#1-\hatchheight+2}%
+    \pgfmathsetmacro{\hatchnext}{\hatchfirst+5}%
+    \foreach \x in {\hatchfirst,\hatchnext,...,#3} \draw[thinline] (\x,#2) -- ++(\hatchheight,\hatchheight);
+  \end{scope}}
+
+% Captions as in the book: "FIGURE 1-1" on a line of its own, then the text.
+\DeclareCaptionLabelFormat{upper}{\MakeUppercase{#1}\nobreakspace#2}
+\captionsetup{font=small,labelfont=bf,labelformat=upper,labelsep=newline,justification=raggedright,singlelinecheck=false}
+\captionsetup[table]{textfont=bf,skip=4pt,position=top}
+% \figcaption{1-1}{text}, \tabcaption{1.1}{text}: captions with the numbers of the book.
+\newcommand{\figcaption}[2]{\renewcommand{\thefigure}{#1}\caption{#2}\label{fig:#1}}
+\newcommand{\tabcaption}[2]{\renewcommand{\thetable}{#1}\caption{#2}\label{tab:#1}}
+% The heavy bar at the head of a table.
+\newcommand{\tablebar}{\specialrule{3.2pt}{0pt}{.7ex}}
+\newcommand{\tablerule}{\specialrule{.5pt}{.6ex}{.8ex}}
+\newcommand{\tableend}{\specialrule{.5pt}{.6ex}{0pt}}
+
+% ---------- Layout ----------
+\setlength{\parskip}{0pt}
+\setlength{\parindent}{1.5em}
+\setlength{\emergencystretch}{2em}
+\tolerance=600
+\let\cleardoublepage\clearpage
+\raggedbottom
+\setlength{\headheight}{14pt}
+\allowdisplaybreaks[1]
+\renewcommand{\topfraction}{.9}
+\renewcommand{\bottomfraction}{.7}
+\renewcommand{\textfraction}{.1}
+\renewcommand{\floatpagefraction}{.85}
+
+% Running heads as in the book: "4  PART I: Fundamental Concepts" on the left-hand page,
+% "CHAPTER 1: Temperature and the Zeroth Law of Thermodynamics  5" on the right-hand page.
+\newcommand{\parthead}{}
+\fancypagestyle{main}{\fancyhf{}%
+  \fancyhead[LE]{\small\thepage\quad\parthead}%
+  \fancyhead[RO]{\small{\footnotesize CHAPTER} \thechapter: \leftmark\quad\thepage}%
+  \renewcommand{\headrulewidth}{0pt}}
+\fancypagestyle{front}{\fancyhf{}%
+  \fancyhead[LE]{\small\thepage\quad\leftmark}\fancyhead[RO]{\small\leftmark\quad\thepage}%
+  \renewcommand{\headrulewidth}{0pt}}
+% Chapter openings carry the folio at the foot.
+\fancypagestyle{plain}{\fancyhf{}\fancyfoot[RO,LE]{\small\thepage}\renewcommand{\headrulewidth}{0pt}}
+\renewcommand{\chaptermark}[1]{\markboth{#1}{}}
+\renewcommand{\sectionmark}[1]{}
+
+% ---------- Headings ----------
+% \spaced{TEXT}: letterspaced capitals (microtype cannot do this under XeTeX).
+\newcommand{\spaced}[1]{{\addfontfeature{LetterSpace=11}#1}}
+% "CHAPTER 1", a heavy bar, then the title in large roman type, flush left.
+\newcommand{\headbar}{\rule{\linewidth}{6pt}}
+\newcommand{\belowbar}{\headbar\par\vspace{1.6ex}\Huge}
+\titleformat{\chapter}[display]
+  {\normalfont\raggedright}{\large\bfseries\spaced{CHAPTER \thechapter}}{1ex}{\belowbar}
+\titleformat{name=\chapter,numberless}[display]
+  {\normalfont\raggedright}{}{0pt}{\belowbar}
+\titlespacing*{\chapter}{0pt}{0pt}{16ex}
+% Section number on a line of its own, title in bold capitals below it.
+\titleformat{\section}[display]{\normalfont\normalsize\bfseries\raggedright}{\thesection}{0pt}{\MakeUppercase}
+\titlespacing*{\section}{0pt}{6ex plus 1.2ex minus .5ex}{2.4ex plus .3ex}
+\setcounter{secnumdepth}{1}
+\setcounter{tocdepth}{1}
+\makeatletter
+\renewcommand*\l@section{\@dottedtocline{1}{1.5em}{2.6em}}
+\makeatother
+% \sect{Title}: a section that carries its printed number as a label.
+\newcommand{\sect}[1]{\section{#1}\label{sec:\thesection}}
+% \bookpart{I}{Fundamental Concepts}: the part title page; sets the left running head.
+\newcommand{\bookpart}[2]{%
+  \clearpage\thispagestyle{empty}%
+  \renewcommand{\parthead}{{\footnotesize PART #1}: #2}%
+  \phantomsection\addcontentsline{toc}{part}{PART #1\quad #2}%
+  \vspace*{2cm}\noindent{\large\bfseries\spaced{PART #1}}\par\vspace{1ex}
+  \noindent\headbar\par\vspace{1.6ex}\noindent{\Huge #2\par}\clearpage}
+
+% ---------- Numbered equations and references ----------
+% All numbers are given as printed.
+%   \eqn{1.2}      tags and labels an equation;  \er{1.2} prints "(1.2)", linked
+%   \fr{1-1} \tr{1.1} \sr{1.1} \chr{2} \probr{2.4}  figure, table, section, chapter, problem
+% A number becomes a link as soon as its target has been transcribed.
+\makeatletter
+\newcommand{\reflink}[2]{\@ifundefined{r@#1}{#2}{\hyperref[#1]{#2}}}
+\makeatother
+\newcommand{\eqn}[1]{\tag{#1}\label{eq:#1}}
+\newcommand{\er}[1]{\textup{(\reflink{eq:#1}{#1})}}
+\newcommand{\fr}[1]{\reflink{fig:#1}{#1}}
+\newcommand{\tr}[1]{\reflink{tab:#1}{#1}}
+\newcommand{\sr}[1]{\reflink{sec:#1}{#1}}
+\newcommand{\chr}[1]{\reflink{ch:#1}{#1}}
+\newcommand{\probr}[1]{\reflink{prob:#1}{#1}}
+% Displays with a word at the left margin ("or", "and", "hence,"):
+%   \wordeq{or}{formula}    \wordeqn{or}{1.6}{formula} with the number 1.6
+\newcommand{\wordeq}[2]{\[\hbox to\displaywidth{\rlap{#1}\hfil$\displaystyle #2$\hfil}\]}
+\newcommand{\wordeqn}[3]{\[\hbox to\displaywidth{\rlap{#1}\hfil$\displaystyle #3$\hfil
+  \llap{\phantomsection\label{eq:#2}(#2)}}\]}
+
+% ---------- Lists and problems ----------
+\setlist[enumerate,1]{label=\arabic*.,leftmargin=1.9em,labelsep=.45em,itemsep=.4ex,topsep=1.2ex,parsep=0pt}
+\newlist{parts}{enumerate}{1}   % (a), (b), ... with italic letters
+\setlist[parts]{label=(\textit{\alph*}),leftmargin=2.1em,labelsep=.6em,labelwidth=1.5em,align=left,itemsep=.2ex,topsep=.3ex,parsep=0pt}
+\newcommand{\problems}{\par\Needspace{8\baselineskip}\vspace{6ex plus 1ex}%
+  \noindent{\large\bfseries PROBLEMS}\par\nobreak\vspace{1.6ex}\phantomsection
+  \addcontentsline{toc}{section}{\protect\numberline{}Problems}}
+% \begin{problem}{1.1} ... \end{problem}
+\newenvironment{problem}[1]
+  {\begin{list}{}{\setlength{\leftmargin}{2.8em}\setlength{\labelwidth}{2.4em}\setlength{\labelsep}{.4em}%
+     \setlength{\topsep}{1.4ex plus .4ex}\setlength{\partopsep}{0pt}\setlength{\parsep}{0pt}%
+     \setlength{\listparindent}{0pt}\renewcommand{\makelabel}[1]{\hfil\textbf{##1}}}%
+   \item[#1.]\phantomsection\label{prob:#1}\ignorespaces}
+  {\end{list}}
+
+% ---------- Notation ----------
+\newcommand{\vect}[1]{\bm{#1}}                    % vectors: bold italic, as in the book
+\newcommand{\pd}[2]{\frac{\partial #1}{\partial #2}}
+\newcommand{\pdc}[3]{\left(\pd{#1}{#2}\right)_{\!#3}} % partial derivative at constant #3
+\newcommand{\emf}{\mathscr{E}}                    % electromotive force
+\newcommand{\tension}{\mathscr{F}}                % tension in a wire
+\newcommand{\Ptot}{\mathscr{P}}                   % total polarization
+\newcommand{\Mtot}{\mathscr{M}}                   % total magnetization
+\newcommand{\Hfield}{\mathscr{H}}                 % magnetic field (strength)
+\newcommand{\Bfield}{\mathscr{B}}                 % magnetic induction
+\newcommand{\exitance}{\mathscr{R}}               % radiant exitance
+\newcommand{\degC}{\ensuremath{{}^\circ}C}
+\newcommand{\degF}{\ensuremath{{}^\circ}F}
+\newcommand{\unit}[1]{\,\mathrm{#1}}              % units in formulas
+\newcommand{\TP}{\mathit{TP}}                     % subscripts: triple point, normal boiling point
+\newcommand{\NBP}{\mathit{NBP}}
+
+% ---------- Notes and page anchors ----------
+% The book marks its footnotes with a dagger, starting afresh on every page;
+% a second one on the same page can be given as \fn[\textdaggerdbl]{...}.
+\newcommand{\fn}[2][\textdagger]{%
+  \begingroup\renewcommand{\thefootnote}{#1}\footnote[0]{#2}\endgroup}
+% Editorial notes are marked with an asterisk, distinct from the book's own.
+\newcounter{ednote}
+\MakePerPage{ednote}% *, **, ... on each page
+\newcommand{\ednote}[1]{%
+  \stepcounter{ednote}%
+  \begingroup
+  \renewcommand{\thefootnote}{\ifcase\value{ednote}\or *\or **\or ***\else ****\fi}%
+  \footnote[0]{\normalfont\footnotesize\emph{Transcription note.} #1}%
+  \endgroup}
+% Anchors at the folios of the printed edition (for the index).
+\newcommand{\origpage}[1]{\hypertarget{original.#1}{}}
+
+\hypersetup{pdftitle={Heat and Thermodynamics: An Intermediate Textbook},pdfauthor={Mark W. Zemansky and Richard H. Dittman}}
+
+\begin{document}
+
+% ================= Front matter =================
+\frontmatter
+\pagestyle{front}
+% The cover is drawn as an overlay on the current page, so no page break is forced;
+% the cover and its verso have no folios or PDF page anchors.
+\hypersetup{pageanchor=false}
+\newcommand{\coverpage}[1]{%
+  \thispagestyle{empty}%
+  \begin{tikzpicture}[remember picture,overlay]
+    \node[inner sep=0pt] at (current page.center)
+      {\includegraphics[width=\paperwidth,height=\paperheight]{#1}};
+  \end{tikzpicture}%
+  \null\clearpage}
+\coverpage{cover/heat-and-thermodynamics-cover.pdf}
+\thispagestyle{empty}\null\clearpage
+\hypersetup{pageanchor=true}
+\begin{titlepage}
+  \raggedright
+  \vspace*{1cm}
+  {\fontsize{34}{42}\selectfont Heat and\\ Thermodynamics\par}
+  \vspace{.5cm}
+  \headbar\par
+  \vspace{.6cm}
+  {\LARGE An Intermediate Textbook\par}
+  \vspace{.9cm}
+  {\large\bfseries\spaced{SEVENTH EDITION}\par}
+  \vspace{3cm}
+  {\Large Mark W.~Zemansky, Ph.D.\par}
+  \vspace{.2cm}
+  {\itshape Late Professor of Physics\\ The City College of The City University of New York\par}
+  \vspace{1.2cm}
+  {\Large Richard H.~Dittman, Ph.D.\par}
+  \vspace{.2cm}
+  {\itshape Professor of Physics\\ University of Wisconsin--Milwaukee\par}
+  \vfill
+  {\bfseries\spaced{THE McGRAW-HILL COMPANIES, INC.}\par}
+  \vspace{1.2cm}
+  {\small This \LaTeX{} transcription was prepared for readability;
+   the text follows the seventh edition (1997), re-set on A4.\par}
+\end{titlepage}
+\setcounter{page}{4}
+
+\makeatletter\renewcommand*\@mkboth[2]{\markboth{Contents}{}}\makeatother
+\tableofcontents
+\markboth{Contents}{}
+\clearpage
+
+% ================= Main matter =================
+\mainmatter
+\pagestyle{main}
+\bookpart{I}{Fundamental Concepts}
+\input{chapter1}
+\input{chapter2}
+% \input{chapter3}
+
+\end{document}

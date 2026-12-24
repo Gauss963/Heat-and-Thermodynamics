@@ -1,0 +1,21 @@
+\begin{tikzpicture}[scan]
+% (a) adiabatic wall
+\draw (88.3,66.2) rectangle (169.6,110.3);
+\draw (88.3,129.7) rectangle (169.6,173.8);
+\hatching{78.7}{111.5}{179.7}{128.4}
+\draw (78.7,111.5) rectangle (179.7,128.4);
+\node[lab] at (129,87.5) {SYSTEM \textit{A}\\ All values of\\ $Y$, $X$ possible};
+\node[lab] at (129,151.3) {SYSTEM \textit{B}\\ All values of\\ $Y'$, $X'$ possible};
+\node[lab] (ad) at (53.5,99) {Adiabatic\\ wall};
+\draw[pointer] (55,110) .. controls (57.5,117) and (65,120) .. (78,120);
+\node[lab] at (129,187) {(\textit{a})};
+% (b) diathermic wall
+\draw (226.6,72) rectangle (307.3,116.1);
+\draw (226.6,124.4) rectangle (307.3,168.5);
+\fill (217,118) rectangle (317.7,122.5);
+\node[lab] at (267,94.6) {SYSTEM \textit{A}\\ Only restricted\\ values of $Y$, $X$\\ possible};
+\node[lab] at (267,146.6) {SYSTEM \textit{B}\\ Only restricted\\ values of $Y'$, $X'$\\ possible};
+\node[lab] at (341.5,99) {Diathermic\\ wall};
+\draw[pointer] (340,110) .. controls (337.5,117) and (330,120.2) .. (318.3,120.2);
+\node[lab] at (267,187) {(\textit{b})};
+\end{tikzpicture}

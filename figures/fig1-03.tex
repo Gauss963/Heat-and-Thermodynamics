@@ -1,0 +1,34 @@
+\begin{tikzpicture}[scan]
+% system A; the marked states are nodes of the curve itself
+\draw[axis] (50.3,570.4) -- (50.3,433);
+\draw[axis] (50.3,570.4) -- (179,570.4);
+\draw[curve] (69.00,460.10) .. controls (98.53,479.74) and (128.07,491.96) .. (157.60,498.76);
+\draw[curve] (69.00,480.52) .. controls (98.53,501.81) and (128.07,512.58) .. (157.60,519.53);
+\draw[curve] (69.00,501.53) .. controls (98.53,523.06) and (128.07,532.63) .. (157.60,540.71);
+\foreach \p in {(81.5,509.96),(111.5,525.41),(141.5,536.10)} \node[dot] at \p {};
+\node[lab] at (43.5,436) {$Y$};
+\node[lab] at (175,579.5) {$X$};
+\node[lab] at (112,435) {SYSTEM \textit{A}};
+\node[lab,anchor=west] at (162,498.7) {III};
+\node[lab,anchor=west] at (162,520) {II};
+\node[lab,anchor=west] at (162,541.7) {I};
+\node[lab] at (75,518.5) {$Y_1,X_1$};
+\node[lab] at (106,534.2) {$Y_2,X_2$};
+\node[lab] at (136,545.6) {$Y_3,X_3$};
+% system B
+\draw[axis] (215,570.4) -- (215,433);
+\draw[axis] (215,570.4) -- (343,570.4);
+\draw[curve] (234.50,516.26) .. controls (262.10,477.28) and (289.70,460.17) .. (317.30,447.43);
+\draw[curve] (242.00,538.11) .. controls (267.33,500.40) and (292.67,480.15) .. (318.00,467.01);
+\draw[curve] (251.50,556.54) .. controls (274.23,522.75) and (296.97,503.81) .. (319.70,488.03);
+\foreach \p in {(259,545.91),(282,519.07),(307.5,496.87)} \node[dot] at \p {};
+\node[lab] at (207.5,436) {$Y'$};
+\node[lab] at (340,579.5) {$X'$};
+\node[lab] at (273,435) {SYSTEM \textit{B}};
+\node[lab,anchor=west] at (322.5,446.5) {III$'$};
+\node[lab,anchor=west] at (322.5,466.5) {II$'$};
+\node[lab,anchor=west] at (322.5,487.5) {I$'$};
+\node[lab,anchor=west] at (263.5,549.5) {$Y_1',X_1'$};
+\node[lab,anchor=west] at (286.5,523.5) {$Y_2',X_2'$};
+\node[lab,anchor=west] at (310.5,503.5) {$Y_3',X_3'$};
+\end{tikzpicture}

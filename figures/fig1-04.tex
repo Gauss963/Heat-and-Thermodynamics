@@ -1,0 +1,21 @@
+\begin{tikzpicture}[scan]
+\draw[axis] (34,594.3) -- (34,392);
+\draw[axis] (34,594.3) -- (184,594.3);
+\draw[curve,line width=1pt] (68.00,404.49) .. controls (94.67,459.51) and (121.33,468.21) .. (148.00,483.40);
+\draw[curve,line width=1pt] (62.30,415.76) .. controls (90.87,469.84) and (119.43,484.16) .. (148.00,500.05);
+\draw[curve,line width=1pt] (56.30,457.71) .. controls (87.20,508.20) and (118.10,524.30) .. (149.00,543.23);
+\draw[curve,line width=1pt] (56.00,474.47) .. controls (87.00,524.83) and (118.00,545.10) .. (149.00,559.91);
+\draw[curve,line width=1pt] (54.70,500.07) .. controls (86.13,547.87) and (117.57,565.88) .. (149.00,575.02);
+% heavy: the isotherm through (X_TP, Y_1)
+\draw[heavy,line cap=round] (58.00,438.45) .. controls (88.17,486.78) and (118.33,500.50) .. (148.50,516.04);
+% the dashed lines leave room for the lettering, as in the book
+\draw[dashes] (34,487.57) -- (83,487.57) (116,487.57) -- (161.5,487.57);
+\draw[dashes] (100.7,594.3) -- (100.7,506);
+\node[dot,minimum size=1.8mm] at (100.7,487.57) {};
+\path[decorate,decoration={text along path,text={|\small|Isotherm at the temperature of the},raise=2.6pt,text align={left,left indent=4pt}}] (58.00,438.45) .. controls (88.17,486.78) and (118.33,500.50) .. (148.50,516.04);
+\path[decorate,decoration={text along path,text={|\small|triple point of water},raise=-9.6pt,text align={left,left indent=32pt}}] (58.00,438.45) .. controls (88.17,486.78) and (118.33,500.50) .. (148.50,516.04);
+\node[lab,anchor=west] at (164.5,487.57) {$Y = Y_1$};
+\node[lab] at (100.7,602.5) {$X_{\mathit{TP}}$};
+\node[lab] at (182,603) {$X$};
+\node[lab] at (27,395) {$Y$};
+\end{tikzpicture}
