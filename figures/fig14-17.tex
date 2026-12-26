@@ -1,0 +1,66 @@
+% Figure 14-17 (scan page 401): (c_P/T) T_lambda against beta; every point read off the scan
+% scales of the printed graph: x = 180.6 - 1205 beta, y = 334.1 - 11.975 (c_P/T)T_lambda
+\begin{tikzpicture}[scan]
+\draw[thinline] (132.2,86.7) -- (132.2,334.1) (156.3,86.7) -- (156.3,334.1) (180.6,86.7) -- (180.6,334.1) (204.6,86.7) -- (204.6,334.1) (228.6,86.7) -- (228.6,334.1) (252.7,86.7) -- (252.7,334.1) (276.8,86.7) -- (276.8,334.1);
+\draw[thinline] (107.6,94.6) -- (289,94.6) (107.6,118.5) -- (289,118.5) (107.6,142.3) -- (289,142.3) (107.6,166.3) -- (289,166.3) (107.6,190.2) -- (289,190.2) (107.6,214.2) -- (289,214.2) (107.6,238) -- (289,238) (107.6,262) -- (289,262) (107.6,285.8) -- (289,285.8) (107.6,309.8) -- (289,309.8);
+\foreach \y in {106.2,130.2,154.2,178,201.8,225.8,249.5,273.3,297.4,321.6} \draw[thinline] (107.6,\y) -- +(4,0);
+\foreach \x in {119.7,143.9,167.8,191.7,215.9,240.1,264.2} \draw[thinline] (\x,334.1) -- +(0,-4.7);
+\node[lab,anchor=base west,fill=white,draw=white,line width=2pt,outer sep=0pt] at (281.2,109.9) {$\Delta T\mkern-2mu=\mkern-1mu 10^{-5}$};
+\node[lab,anchor=base west,fill=white,draw=white,line width=2pt,outer sep=0pt] at (210.7,129.1) {$\Delta T\mkern-2mu=\mkern-1mu 10^{-6}$};
+\node[lab,anchor=base west,fill=white,draw=white,line width=2pt,outer sep=0pt] at (264.9,138.6) {$\Delta T\mkern-2mu=\mkern-1mu 10^{-4}$};
+\node[lab,anchor=base west,fill=white,draw=white,line width=2pt,outer sep=0pt] at (191.7,162.3) {$\Delta T\mkern-2mu=\mkern-1mu 10^{-5}$};
+\node[lab,anchor=base west,fill=white,draw=white,line width=2pt,outer sep=0pt] at (248.8,176) {$\Delta T\mkern-2mu=\mkern-1mu 10^{-3}$};
+\node[lab,anchor=base west,fill=white,draw=white,line width=2pt,outer sep=0pt] at (165.4,202.6) {$\Delta T\mkern-2mu=\mkern-1mu 10^{-4}$};
+\node[lab,anchor=base west,fill=white,draw=white,line width=2pt,outer sep=0pt] at (235.5,210) {$\Delta T\mkern-2mu=\mkern-1mu 10^{-2}$};
+\node[lab,anchor=base west,fill=white,draw=white,line width=2pt,outer sep=0pt] at (152.7,234.3) {$\Delta T\mkern-2mu=\mkern-1mu 10^{-3}$};
+\node[lab,anchor=base west,fill=white,draw=white,line width=2pt,outer sep=0pt] at (217.2,257.7) {$\Delta T\mkern-2mu=\mkern-1mu 10^{-1}$};
+\node[lab,anchor=base west,fill=white,draw=white,line width=2pt,outer sep=0pt] at (125.8,276.1) {$\Delta T\mkern-2mu=\mkern-1mu 10^{-2}$};
+\node[lab,anchor=base west,fill=white,draw=white,line width=2pt,outer sep=0pt] at (111.1,299.8) {$\Delta T\mkern-2mu=\mkern-1mu 10^{-1}$};
+\node[lab,anchor=base west,fill=white,draw=white,line width=2pt,outer sep=0pt] at (189.5,324.6) {$\Delta T\mkern-2mu=\mkern-1mu 10^{-0}$};
+\node[lab,anchor=base,fill=white,draw=white,line width=2pt,outer sep=0pt] at (155.9,176.4) {Calculated};
+\node[lab,anchor=base,fill=white,draw=white,line width=2pt,outer sep=0pt] at (156,185.7) {asymptote};
+\node[lab,anchor=base west,fill=white,draw=white,line width=2pt,outer sep=0pt] at (125.6,251.8) {$T>T_\lambda$};
+\node[lab,anchor=base west,fill=white,draw=white,line width=2pt,outer sep=0pt] at (230.6,280.2) {$T<T_\lambda$};
+\draw[axis] (107.6,334.1) -- (107.6,75); \draw[axis] (107.6,334.1) -- (310.8,334.1);
+\draw[heavy,line width=1.9pt] (148.5,334.1) -- (273,94.6);
+% points of the straight line at the height of the arrows
+\draw[pointer] (280,106.9) -- (267.51,106.9);
+\draw[pointer] (244.5,127.6) -- (254.95,127.6);
+\draw[pointer] (264,135.3) -- (252.74,135.3);
+\draw[pointer] (226.5,160.2) -- (238,160.2);
+\draw[pointer] (248,172.9) -- (233.2,172.9);
+\draw[pointer] (199.5,201.4) -- (216.58,201.4);
+\draw[pointer] (186,233.4) -- (199.95,233.4);
+\draw[pointer] (234.5,207.4) -- (220.5,207.4);
+\draw[pointer] (216,255.2) -- (200.9,255.2);
+\draw[pointer] (161,272) -- (175.5,272);
+\draw[pointer] (145.5,299) -- (152.8,299);
+\draw[pointer] (189.5,326.3) -- (182.2,332.5);
+\draw[line width=.9pt,line cap=butt,dash pattern=on 4.4pt off 3pt] (114.6,311.9) .. controls (125.96,312.73) and (136.42,309.44) .. (145.75,303.79) .. controls (155.07,298.14) and (163.28,290.12) .. (169.99,281.51) .. controls (176.7,272.9) and (181.93,263.69) .. (186.2,253.2);
+\draw[line width=.9pt,line cap=butt,dash pattern=on 4.4pt off 3pt] (180.6,334.1) .. controls (180.85,322.37) and (182.86,310.62) .. (185.64,299.11) .. controls (188.42,287.6) and (191.98,276.32) .. (195.46,265.1) .. controls (198.95,253.88) and (202.38,242.71) .. (206.35,231.5) .. controls (210.32,220.29) and (214.83,209.02) .. (220.9,199.4);
+\foreach \p in {(114.6,311.9),(124.6,311.9),(137.2,308.2),(146.2,303.4),(167.3,262)} \node[dot,minimum size=1.42mm] at \p {};
+\foreach \p in {(160.2,293.5),(165.8,284.7),(171.5,277.5),(180,264.8),(186.2,253.6)} \draw[fill=white,line width=.55pt] \p ++(0,-1.93) -- ++(1.65,2.9) -- ++(-3.3,0) -- cycle;
+\begin{scope} \clip (170,320) rectangle (190,334.1); \draw[fill=white,line width=.55pt] (180.4,334.1) circle[radius=1.33]; \end{scope}
+\foreach \p in {(184.1,307.5),(187.7,291.3),(190.9,280.1),(195.9,265.6),(199,254.5),(205.8,231.6),(210.3,222.3),(217,206.6),(220.9,199.4)} \draw[fill=white,line width=.55pt] \p circle[radius=1.33];
+\node[lab,anchor=base east] at (104,97.1) {20};
+\node[lab,anchor=base east] at (104,120.9) {18};
+\node[lab,anchor=base east] at (104,144.7) {16};
+\node[lab,anchor=base east] at (104,168.7) {14};
+\node[lab,anchor=base east] at (104,192.7) {12};
+\node[lab,anchor=base east] at (104,217) {10};
+\node[lab,anchor=base east] at (104,240.5) {8};
+\node[lab,anchor=base east] at (104,264.7) {6};
+\node[lab,anchor=base east] at (104,288.7) {4};
+\node[lab,anchor=base east] at (104,312.7) {2};
+\node[lab,anchor=base east] at (104,336.8) {0};
+\node[lab,anchor=base] at (108.5,344.4) {$0.06$};
+\node[lab,anchor=base] at (132.2,344.4) {$0.04$};
+\node[lab,anchor=base] at (155.3,344.4) {$0.02$};
+\node[lab,anchor=base] at (180.6,344.4) {$0$};
+\node[lab,anchor=base] at (201.6,344.4) {$-0.02$};
+\node[lab,anchor=base] at (227.1,344.4) {$-0.04$};
+\node[lab,anchor=base] at (251.7,344.4) {$-0.06$};
+\node[lab,anchor=base] at (275.5,344.4) {$-0.08$};
+\node[lab,anchor=base west] at (74.9,68) {$(c_P/T)\cdot T_\lambda$, kJ/kg$\cdot$K};
+\node[lab,anchor=base west] at (181,357) {$\beta$, K$^{-1}$};
+\end{tikzpicture}

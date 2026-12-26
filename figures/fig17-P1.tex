@@ -1,0 +1,25 @@
+\begin{tikzpicture}[scan]
+% a wave going from A through P to B, refracted at the line CD
+\coordinate (A) at (45,304.6); \coordinate (P) at (99.2,249); \coordinate (B) at (157.8,222.7); \coordinate (C) at (99.2,185.7); \coordinate (D) at (99.2,342.2);
+\shade[left color=gray!93,right color=gray!34] (C) -- (178.7,185.7) .. controls (177.8,189.5) and (176.4,192.5) .. (176.9,195.5) .. controls (177.4,199) and (180,203) .. (180,207)
+  .. controls (180,212) and (178,215.5) .. (178,221) .. controls (178,226.5) and (180.6,231) .. (180.6,237) .. controls (180.6,243.5) and (177.4,250) .. (177.4,257)
+  .. controls (177.4,263.5) and (180.3,269.5) .. (180.3,275.5) .. controls (180.3,280.5) and (179,284.5) .. (179.1,289) .. controls (179.2,294.5) and (182.2,300.5) .. (182.2,307)
+  .. controls (182.2,311.5) and (180.8,315) .. (181,319.5) .. controls (181.2,324.5) and (184,330) .. (184,335) .. controls (184,338) and (183,340) .. (181.7,342.2) -- (D) -- cycle;
+\draw[line width=.8pt,line cap=butt] (C) -- (178.7,185.7) (D) -- (181.7,342.2);
+\draw[line width=1pt] (C) -- (D);
+\draw[line width=.7pt,line cap=butt,dash pattern=on 7pt off 3.2pt] (P) -- (26,249);
+\draw[line width=.7pt,line cap=butt,dash pattern=on 7pt off 3.2pt] (P) -- (157.6,249);
+\draw[curve] (A) -- (P) -- (B);
+\begin{scope}[line width=1pt]
+\draw[-{Latex[length=2.4mm,width=2.1mm]}] (A) -- (72.48,276.41);
+\draw[-{Latex[length=2.4mm,width=2.1mm]}] (P) -- (137.29,231.9);
+\end{scope}
+\foreach \p in {A,B,C,D,P} \node[dot,minimum size=1.75mm] at (\p) {};
+\node[lab] at (39.7,309.7) {$A$};
+\node[lab] at (165,221.8) {$B$};
+\node[lab] at (92.6,185.3) {$C$};
+\node[lab] at (92.2,342.5) {$D$};
+\node[lab] at (94.2,243.6) {$P$};
+\node[lab] at (81.3,257.4) {$\phi$};
+\node[lab] at (133.4,242.3) {$\phi'$};
+\end{tikzpicture}

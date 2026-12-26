@@ -1,0 +1,49 @@
+% Figure 14-10 (scan page 392): projections of the HMT surface
+\begin{tikzpicture}[scan]
+% (a) HM plane
+\draw[axis] (87.1,526.1) -- (87.1,441.9);
+\draw[axis] (40.1,489.5) -- (139.4,489.5);
+\draw (50.5,489.5) -- (50.5,511.9) (125.7,489.5) -- (125.7,460.2);
+\begin{scope}[line width=1.1pt]
+\draw (87.10,489.50) .. controls (96.00,486.56) and (102.18,477.86) .. (104.03,468.97);
+\draw (87.10,489.50) .. controls (98.82,489.06) and (108.07,479.60) .. (111.32,469.03);
+\draw (95.00,489.50) .. controls (102.72,487.58) and (110.99,483.71) .. (114.22,475.54);
+\draw (80.10,489.50) .. controls (70.96,493.88) and (63.14,500.50) .. (59.47,510.22);
+\draw (87.10,489.50) .. controls (74.41,493.22) and (69.00,503.23) .. (65.70,509.70);
+\draw (87.10,489.50) .. controls (80.14,494.32) and (75.35,501.90) .. (73.14,509.98);
+\end{scope}
+\foreach \x in {80.1,95} \node[dot,minimum size=1.7mm] at (\x,489.5) {};
+\draw[pointer] (79.1,467.2) -- (99.2,478.1);
+\draw[pointer] (108.9,454.9) -- (110.9,469);
+\draw[pointer] (113.6,496.8) -- (109.3,482.7);
+\node[lab] at (87.6,436.4) {$\Hfield$};
+\node[lab] at (139.6,497.8) {$\Mtot$};
+\node[lab] at (90.8,494.9) {0};
+\node[lab] at (67,462.3) {$T>T_C$};
+\node[lab] at (110,451.2) {$T=T_C$};
+\node[lab,anchor=west] at (130.1,463.7) {$T=0$};
+\node[lab] at (113.8,502.3) {$T<T_C$};
+\node[lab] at (86.8,533.8) {(\emph{a})};
+% (b) HT plane
+\draw[axis] (182.5,526.1) -- (182.5,441.9);
+\draw[axis] (182.5,489.5) -- (254.5,489.5);
+\draw[curve] (182.5,489.5) -- (213.1,489.5);
+\node[dot,minimum size=1.8mm] at (213.1,489.5) {};
+\node[lab] at (183,436.4) {$\Hfield$};
+\node[lab] at (177.1,490) {0};
+\node[lab] at (213.6,481.6) {$T_C$};
+\node[lab] at (251.7,497.4) {$T$};
+\node[lab] at (213.6,533.8) {(\emph{b})};
+% (c) MT plane
+\draw[axis] (284.5,526.1) -- (284.5,441.9);
+\draw[axis] (284.5,489.5) -- (355.7,489.5);
+\draw[curve] (284.50,463.00) .. controls (311.53,466.92) and (329.80,475.61) .. (329.80,489.50) .. controls (329.80,507.48) and (308.41,513.05) .. (284.50,515.20);
+\draw[pointer] (335.9,500.3) -- (330.3,490.3);
+\node[lab] at (285,436.4) {$\Mtot$};
+\node[lab] at (279.4,490) {0};
+\node[lab] at (306.4,484.7) {\fontsize{8.4}{10}\selectfont No stable state};
+\node[lab] at (306,494.6) {\fontsize{8.4}{10}\selectfont in this region};
+\node[lab] at (352.8,497.4) {$T$};
+\node[lab] at (339,506.3) {$T_C$};
+\node[lab] at (324.5,533.8) {(\emph{c})};
+\end{tikzpicture}%

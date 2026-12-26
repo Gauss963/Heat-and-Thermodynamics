@@ -1,0 +1,725 @@
+% Chapter 11 (book pages 277--304, source PDF 299--326)
+% Source PDF 299
+\chapter{Open Systems}\label{ch:11}
+\origpage{277}%
+
+\sect{Joule-Thomson Expansion}
+
+In this chapter, we shall study the behavior of open systems by means of phase transitions. In the best-known first-order phase transitions, namely, the melting of ice and the vaporization of water, the regions of temperature and pressure are easily accessible without special apparatus. Some of the most interesting materials, however, such as nitrogen, hydrogen, and helium, whose phase transitions are well understood, exist only at low temperatures. It is important, therefore, to learn how these low temperatures are achieved and maintained. The first step is to liquefy nitrogen, which is produced by means of the \emph{Joule-Thomson expansion} or, as it is also called, a throttling process, as discussed in Sec.~\sr{10.2}.
+
+In the Joule-Thomson expansion, a gas is made to undergo a continuous throttling process. By means of a pump, a constant pressure is maintained on one side of a porous plug and a constant lower pressure on the other side. The experiment is performed in the following way. The pressure $P_i$ and temperature $T_i$ on the high-pressure side of the plug are chosen arbitrarily. The pressure $P_f$ on the other side of the plug is then set at any value less than $P_i$, and the temperature of the gas $T_f$ is measured. Next, $P_i$ and $T_i$ are kept the same, $P_f$ is changed to another value, and the corresponding $T_f$ is measured. This procedure is repeated for a number of different values of $P_f$, and the corresponding $T_f$ is measured in each case. The final pressure $P_f$ is the independent variable of the experiment, and $T_f$ is the dependent variable. The results provide a set of discrete points on a phase diagram, one point being $(P_i, T_i)$ and the others being the various corresponding $P_f$'s and $T_f$'s indicated in Fig.~\fr{11-1} by numbers (1) to (7). Although the points shown in the figure do not refer to any particular gas, they are typical of most gases. It can be seen
+% Source PDF 300
+\origpage{278}%
+that, if a throttling process takes place between the states $(P_i, T_i)$ and $(P_f, P_f)$:(4), there is a rise of temperature. Between $(P_t, T_i)$ and $(P_f, T_f)$:(7),\ednote{Read $(P_f, T_f)$:(4) for $(P_f, P_f)$:(4) and $(P_i, T_i)$ for $(P_t, T_i)$.} however, there is a drop of temperature. In general, the temperature change of a gas upon passage through a porous plug depends on the three quantities $P_i$, $T_i$, and $P_f$, and may be an increase or a decrease; or, there may be no change whatever in the temperature.
+\begin{figure}[tp]
+  \begin{minipage}[b]{.54\linewidth}\input{figures/fig11-01}\end{minipage}\hfill
+  \begin{minipage}[b]{.41\linewidth}
+    \figcaption{11-1}{Isenthalpic states of a gas undergoing the Joule-Thomson expansion.}
+  \end{minipage}
+\end{figure}
+
+According to the discussion of enthalpy in Sec.~\sr{10.2}, the eight points plotted in Fig.~\fr{11-1} represent equilibrium states of a certain amount of the gas (say, 1\,mol), for which the gas has the same molar enthalpy at the initial equilibrium state and all the final equilibrium states. All equilibrium states of the gas corresponding to this molar enthalpy must lie on some curve, and it is reasonable to assume that this curve can be obtained by drawing a smooth curve through the discrete points. Such a curve is called an \emph{isenthalpic curve.} Realize that \emph{an isenthalpic curve is not the graph of a throttling process.} No such graph can be drawn, because in any throttling process the intermediate irreversible states traversed by a gas cannot be described by means of thermodynamic coordinates. An isenthalpic curve is the locus of all points representing equilibrium initial and final states of the same molar enthalpy. The throttling experiment is performed to provide a few of these points, and the rest are obtained by interpolation.
+
+The temperature $T_i$ on the high-pressure side is now changed to another value, with $P_i$ being kept the same. The final pressure $P_f$ is again varied, and the corresponding $T_f$'s are measured. Upon plotting the new point $(P_i, T_i)$ and the resulting $P_f$'s and $T_f$'s, another locus of points is obtained, which determines another isenthalpic curve corresponding to a different molar enthalpy. In this way, a series of isenthalpic curves is obtained. Such a series is shown in Fig.~\fr{11-2} for nitrogen.
+
+The numerical value of the slope of an isenthalpic curve on a \emph{TP} diagram, at any point, is called the \emph{Joule-Thomson coefficient} and is denoted by $\mu$. Thus,
+\begin{equation}
+\mu = \pdc{T}{P}{h},
+\eqn{11.1}
+\end{equation}
+% Source PDF 301
+\origpage{279}%
+that is, the Joule-Thomson coefficient is the slope at a point on the isenthalpic expansion curve. The locus of all points at which the Joule-Thomson coefficient is zero (the locus of the maxima of the isenthalpic curves) is known as the \emph{inversion curve} and is shown for nitrogen in Fig.~\fr{11-2}, as a heavy closed curve. The region inside the inversion curve, where $\mu$ is positive, is called the \emph{region of cooling,} that is, the final temperature of the gas is less than the initial temperature; whereas outside the inversion curve, where $\mu$ is negative, it is called the \emph{region of heating,} that is, the final temperature is more than the initial temperature. For example, expansion represented by movement from point (\emph{a}) on Fig.~\fr{11-2} to either (\emph{b}) or (\emph{c}) raises the temperature of the gas, whereas movement from points (\emph{c}) or (\emph{d}) to (\emph{e}) lowers the temperature of the gas.
+\begin{figure}[tp]
+  \begin{minipage}[b]{.54\linewidth}\input{figures/fig11-02}\end{minipage}\hfill
+  \begin{minipage}[b]{.42\linewidth}
+    \figcaption{11-2}{Isenthalpic curves, labeled 1--6, and inversion curve for nitrogen. In the region below the liquid--vapor curve, the substance is in the liquid phase.}
+  \end{minipage}
+\end{figure}
+
+Since the Joule-Thomson coefficient involves $T$, $P$, and $h$, we seek a relation among the differentials of $T$, $P$, and $h$. In general, the difference in molar enthalpy between two neighboring equilibrium states is
+\[
+dh = T\,ds + v\,dP,
+\]
+and, according to the second $T\,ds$ equation,
+\[
+T\,ds = c_P\,dT - T\pdc{v}{T}{P} dP.
+\]
+Substituting for $T\,ds$, we get
+% Source PDF 302
+\origpage{280}%
+\[
+dh = c_P\,dT - \left[T\pdc{v}{T}{P} - v\right]dP,
+\]
+\wordeq{or}{dT = \frac{1}{c_P}\left[T\pdc{v}{T}{P} - v\right]dP + \frac{1}{c_P}\,dh.}
+Since $\mu = (\partial T/\partial P)_h$,
+\begin{equation}
+\boxed{\;\mu = \frac{1}{c_P}\left[T\pdc{v}{T}{P} - v\right].\;}
+\eqn{11.2}
+\end{equation}
+This is the thermodynamic equation for the Joule-Thomson coefficient. The condition for the inversion curve, $\mu = 0$, is met when the quantity in the brackets vanishes. It is evident that, for 1\,mol of an ideal gas, the Joule-Thomson coefficient equals
+\[
+\mu = \frac{1}{c_P}\left(T\,\frac{R}{P} - v\right) = 0.
+\]
+In other words, the final temperature equals the initial temperature under all conditions for an ideal gas in the Joule-Thomson expansion. For real gases, the final temperature may be either more or less than the initial temperature. As a result of the latter possibility, the most important application of the Joule-Thomson expansion is cooling of gases and their liquefaction.
+
+\sect{Liquefaction of Gases by the Joule-Thomson Expansion}
+
+An inspection of the isenthalpic curves and the inversion curve of Fig.~\fr{11-2} shows that, for the Joule-Thomson expansion to give rise to cooling, the initial temperature of the gas must be below the point where the inversion curve intercepts the temperature axis, that is, below the maximum inversion temperature. Otherwise, the Joule-Thomson expansion raises the temperature of the gas. For many gases, room temperature is already below the maximum inversion temperature, so that no precooling is necessary. Thus, if air is compressed to a pressure of 200\,atm and a temperature of 52\degC, then, after throttling to a pressure of 1\,atm, it will be cooled to 23\degC. On the other hand, if helium originally at 200\,atm and 52\degC{} is throttled to 1\,atm, its temperature will rise to 64\degC.
+
+Figure~\fr{11-3} shows that, before the Joule-Thomson expansion can produce cooling in hydrogen, the hydrogen must be cooled below 200\,K. Liquid nitrogen at 77\,K is used for this purpose. To produce Joule-Thomson cooling in helium, the helium needs to be cooled below 43\,K. Liquid hydrogen is sometimes used as a refrigerant, with appropriate precautions. Table~\tr{11.1} gives the
+% Source PDF 303
+\origpage{281}%
+maximum inversion temperatures of a few gases. The inversion curve for $^4$He is shown in Fig.~\fr{11-4}.
+\begin{figure}[tp]
+  \begin{minipage}[b]{.54\linewidth}\input{figures/fig11-03}\end{minipage}\hfill
+  \begin{minipage}[b]{.42\linewidth}
+    \figcaption{11-3}{Isenthalpic curves and inversion curve for hydrogen.}
+  \end{minipage}
+\end{figure}
+\begin{table}[tp]
+  \tabcaption{11.1}{Maximum inversion temperatures}
+  \begin{tabular*}{\linewidth}{@{}>{\centering\arraybackslash}p{.333\linewidth}@{\extracolsep{\fill}}>{\centering\arraybackslash}p{.666\linewidth}@{}}
+    \tablebar
+    \textbf{Gas} & \textbf{Maximum inversion temperature, K}\\
+    \tablerule
+    Xe & 1486\\
+    CO$_2$ & 1275\\
+    Kr & 1079\\
+    Ar & \phantom{0}794\\
+    CO & \phantom{0}644\\
+    N$_2$ & \phantom{0}607\\
+    Ne & \phantom{0}228\\
+    H$_2$ & \phantom{0}204\\
+    $^4$He & \phantom{00}43\\
+    \tableend
+  \end{tabular*}
+\end{table}
+
+It is clear from Figs.~\fr{11-2}, \fr{11-3}, and~\fr{11-4} that, once a gas has been precooled to a temperature lower than the maximum inversion temperature, the optimum pressure from which to start throttling corresponds to a point on the inversion curve. Starting at this pressure and ending at atmospheric pressure, the process produces the largest temperature drop, which may not be large enough to produce liquefaction. Consequently, the gas that has been cooled by throttling is used to cool the incoming gas, which after throttling
+% Source PDF 304
+\origpage{282}%
+becomes still cooler. After successive cooling processes, the temperature of the gas is lowered to such a temperature that, after throttling, it becomes partly liquefied. The device used for this purpose, a \emph{countercurrent heat exchanger,} is shown in Fig.~\fr{11-5}.
+\begin{figure}[tp]
+  \begin{minipage}[b]{.54\linewidth}\input{figures/fig11-04}\end{minipage}\hfill
+  \begin{minipage}[b]{.42\linewidth}
+    \figcaption{11-4}{Inversion curve for $^4$He.}
+  \end{minipage}
+\end{figure}
+
+The gas, after precooling, is sent through the middle tube of a long coil of double-walled pipe. After throttling, it flows back through the outer annular space surrounding the middle pipe. For the heat exchanger to be efficient, the temperature of the gas as it leaves must differ only slightly from the temperature at which it entered. To accomplish this, the heat exchanger must be quite long and well insulated, and the gas must flow through it with sufficient speed to cause turbulent flow, so that there is good thermal contact between the opposing streams of gas.
+
+When the steady state is finally reached, liquid is formed at a constant rate: for every mass unit of gas supplied, a certain fraction $y$ is liquefied, and the fraction $1 - y$ is returned to the pump. Considering only the heat exchanger and throttling valve to be completely insulated, as shown in Fig.~\fr{11-6}, we have a process in which the molar enthalpy of 1\,mol of entering gas is equal to the molar enthalpy of $y$ units of emerging liquid plus the molar enthalpy of $1 - y$ units of emerging gas. if
+\begin{align*}
+h_i &= \text{molar enthalpy of entering gas at } (T_i, P_i),\\
+h_L &= \text{molar enthalpy of emerging liquid at } (T_L, P_L),
+\end{align*}
+\wordeq{and}{h_f = \text{molar enthalpy of emerging gas at } (T_f, P_f),}
+\begin{figure}[tp]
+  \begin{minipage}[b]{.5\linewidth}\input{figures/fig11-05}\end{minipage}\hfill
+  \begin{minipage}[b]{.45\linewidth}
+    \figcaption{11-5}{Apparatus for the liquefaction of a gas by means of the Joule-Thomson expansion.}
+  \end{minipage}
+\end{figure}
+\begin{figure}[tp]
+  \begin{minipage}[b]{.6\linewidth}\input{figures/fig11-06}\end{minipage}\hfill
+  \begin{minipage}[b]{.36\linewidth}
+    \figcaption{11-6}{Throttling valve and heat exchanger in steady state.}
+  \end{minipage}
+\end{figure}
+% Source PDF 305
+\origpage{283}%
+% Source PDF 306
+\origpage{284}%
+\wordeq{then}{h_i = yh_L + (1 - y)h_f,}
+\wordeqn{or}{11.3}{y = \frac{h_f - h_i}{h_f - h_L}.}
+
+In the steady state, $h_L$ is determined by the pressure on the liquid, which fixes the temperature, and hence is constant. The final molar enthalpy $h_f$ is determined by the pressure drop in the return tube and the temperature at point $C$, which is only a little below that at point $A$; hence, $h_f$ remains constant. The initial molar enthalpy $h_i$ refers to a temperature $T_i$ that is fixed, but at a pressure that may be chosen at will. Therefore, the liquefied fraction $y$ may be varied only by varying $h_i$. From Eq.~\er{11.3}, it is seen that the fraction $y$ that is liquefied will be a maximum when $h_i$ is a minimum; and, since $h_i$ may be varied only by varying the pressure, $h_i$ will be a minimum when
+\[
+\pdc{h_i}{P}{T=T_i} = 0.
+\]
+But, from Eqs.~\er{2.6} and~\er{11.1},
+\[
+\pdc{h}{P}{T} = -\pdc{h}{T}{P}\pdc{T}{P}{h} = -c_P\mu;
+\]
+hence, for $y$ to be a maximum,
+\[
+\mu = 0 \qquad \text{at } T = T_i,
+\]
+or \emph{the point $(T_i, P_i)$ must lie on the inversion curve} in order to maximize the fraction $y$ of the liquid.
+
+In the design of gas-liquefaction equipment, a \emph{TS} diagram showing isobars and isenthalps is particularly useful. For example, to calculate the fraction $y$ liquefied in the steady state, the three molar enthalpies $h_i$, $h_f$, and $h_L$ may be obtained directly from such a diagram. \emph{TS} diagrams for hydrogen and for helium are shown in Figs.~\fr{11-7} and~\fr{11-8}, respectively.
+\begin{figure}[tp]
+  \begin{minipage}[b]{.58\linewidth}\input{figures/fig11-07}\end{minipage}\hfill
+  \begin{minipage}[b]{.38\linewidth}
+    \figcaption{11-7}{Temperature--entropy diagram for hydrogen.}
+  \end{minipage}
+\end{figure}
+\begin{figure}[tp]
+  \centering\input{figures/fig11-08}
+  \figcaption{11-8}{Temperature--entropy diagram for $^4$He.}
+\end{figure}
+
+The use of the Joule-Thomson expansion to produce liquefaction of gases has two advantages: (1)~There are no moving parts at low temperature that would be difficult to lubricate. (2)~The lower the temperature, the larger the drop in temperature for a given pressure drop, as shown by the isenthalps in Figs.~\fr{11-2} and~\fr{11-3}. For the purpose of liquefying hydrogen and helium, however, a disadvantage is that the hydrogen must be precooled with liquid nitrogen, and the helium must be precooled with liquid hydrogen.
+
+An approximately reversible adiabatic expansion against a piston or a turbine blade always produces a decrease in temperature, no matter what the original temperature. Therefore, if a gas like helium could be made to do external work adiabatically through the medium of an engine or a turbine, then, with the aid of a heat exchanger, the helium could be liquefied without precooling. But, this method has the disadvantage that the temperature drop on adiabatic expansion decreases as the temperature decreases.
+
+% Source PDF 307
+\origpage{285}%
+% Source PDF 308
+\origpage{286}%
+A combination of both methods has been used successfully. Thus, adiabatic reversible expansion is used to achieve a temperature within the inversion curve, and then the Joule-Thomson expansion completes the liquefaction. Kapitza was the first to liquefy helium in this way, with the aid of a small expansion engine that was lubricated by the helium itself. Later, he liquefied air with the aid of a centrifugal turbine only a trifle larger than a watch.
+
+The most significant development in the field of gas liquefaction is the Collins helium liquefier, commonly called a ``closed-cycle refrigerator,'' in which helium undergoes adiabatic expansion in a reciprocating engine. The expanded gas is then used to cool the incoming gas in the usual countercurrent heat exchanger. When the temperature is low enough, the gas passes through a throttling valve, and Joule-Thomson cooling is used to complete the liquefaction. The unit consists of a four-stage compressor, a gasholder, a purifier, and a cryostat containing the engines and heat exchangers, Dewar flasks, vacuum pumps, and gauges.
+
+\sect{First-Order Phase Transitions: Clausius-Clapeyron Equation}
+
+In the familiar phase transitions --- melting, vaporization, and sublimation --- as well as in some less familiar transitions, such as from one polymorph of ice to another, the temperature and pressure remain constant while the entropy and volume change. Consider $n_0$ moles of material in phase $i$ with molar entropy $s^{(i)}$ and molar volume $v^{(i)}$. Both $s^{(i)}$ and $v^{(i)}$ are functions of $T$ and $P$, and hence remain constant during the phase transition that ends with the material in phase $f$ with molar entropy $s^{(f)}$ and molar volume $v^{(f)}$. (The different phases are indicated by superscripts in order to reserve subscripts for specifying different states of the same phase or different substances.) Let $x$ equal the fraction of the initial phase that has been transformed into the final phase at any moment. Then, the entropy $S$ and the volume $V$ of the mixture at any moment are given by
+\[
+S = n_0(1 - x)s^{(i)} + n_0xs^{(f)},
+\]
+\wordeq{and}{V = n_0(1 - x)v^{(i)} + n_0xv^{(f)},}
+and $S$ and $V$ are seen to be linear functions of $x$.
+
+If the phase transition takes place reversibly at constant pressure, the change of enthalpy per mole is given by
+\[
+\Delta h = T(s^{(f)} - s^{(i)}).
+\]
+The change in molar enthalpy, therefore, means that there is a change of molar entropy. Since
+\[
+dg = -s\,dT + v\,dP,
+\]
+% Source PDF 309
+\origpage{287}%
+\wordeq{then}{s = -\pdc{g}{T}{P},}
+\wordeq{and}{v = \pdc{g}{P}{T}.}
+We may characterize the familiar phase transitions by either of the following equivalent statements:
+\begin{enumerate}
+\item There are changes of molar entropy and of molar volume.
+\item The first-order derivatives of the molar Gibbs function change discontinuously.
+\end{enumerate}
+
+Any phase change that satisfies these requirements is known as a \emph{phase change of the first order.} For such a phase change, the temperature variations of $g$, $s$, $v$, and $c_P$ are shown by four graphs in Fig.~\fr{11-9}, which shows a phase change from liquid to vapor. The phase transition may be regarded as accomplished reversibly in either direction. Notice that the molar Gibbs function has a single value at the vaporization temperature, but the slope is discontinuous.
+\begin{figure}[tp]
+  \centering\input{figures/fig11-09}
+  \figcaption{11-9}{Characteristics of a first-order phase transition: (\emph{a}) molar Gibbs function; (\emph{b}) molar entropy; (\emph{c}) molar volume; (\emph{d}) molar heat capacity.}
+\end{figure}
+
+The fourth graph, showing the behavior of molar heat capacity $c_P$, is particularly significant in that \emph{the $c_P$ of a mixture of two phases during the
+% Source PDF 310
+\origpage{288}%
+phase transition is infinite.} This is true because the transition occurs at constant $T$ and $P$. When $P$ is constant, $dT = 0$; or when $T$ is constant, $dP = 0$. Therefore,
+\[
+c_P = T\pdc{s}{T}{P} \to \infty; \qquad
+\beta = \frac{1}{v}\pdc{v}{T}{P} \to \infty; \qquad
+\kappa = -\frac{1}{v}\pdc{v}{P}{T} \to \infty.
+\]
+It should be noticed, however, that these statements are true only when both phases are present. As shown in Fig.~\fr{11-9}(\emph{d}), the $c_P$ of phase (\emph{i}) remains finite right up to the transition temperature. It does not ``anticipate'' the onset of a phase transition by starting to rise before this temperature is reached. This is always true of a first-order transition, but not of other transitions, as will be shown in Chap.~\chr{14}.
+
+The second $T\,dS$ equation provides an indeterminate result when applied to a first-order phase transition. For 1\,mol,
+\[
+T\,ds = c_P\,dT - Tv\beta\,dP,
+\]
+where $c_P = \infty$ and $dT = 0$; also, $\beta = \infty$ and $dP = 0$.
+
+The first $T\,dS$ equation, however, may be integrated through the phase transition. When 1\,mol of substance is converted reversibly, isothermally, and isobarically from phase (\emph{i}) to phase (\emph{f}\kern.12em), the first $T\,dS$ equation,
+\[
+T\,ds = c_V\,dT + T\pdc{P}{T}{V} dv,
+\]
+may be integrated with the understanding that the various $P$'s and $T$'s at which a phase transition occurs obey a relation in which $P$ is a function of $T$ only, independent of $V$, so that $(\partial P/\partial T)_V = dP/dT$. Hence,
+\[
+T\left(s^{(f)} - s^{(i)}\right) = T\,\frac{dP}{dT}\left(v^{(f)} - v^{(i)}\right).
+\]
+The left-hand member of this equation, according to Eq.~\er{10.6}, is the isobaric change of molar enthalpy $h^{(f)} - h^{(i)}$. Hence,
+\begin{equation}
+\boxed{\;\frac{dP}{dT} = \frac{s^{(f)} - s^{(i)}}{v^{(f)} - v^{(i)}} = \frac{h^{(f)} - h^{(i)}}{T(v^{(f)} - v^{(i)})}.\;}
+\eqn{11.4}
+\end{equation}
+This equation, known as the \emph{Clausius-Clapeyron equation,} applies to any first-order change of phase or any transition that occurs at constant $T$ and $P$. The difference in molar enthalpies at a fixed pressure $h^{(f)} - h^{(i)}$ is also known as the \emph{molar latent heat.} Intead of molar enthalpies and molar volumes, Eq.~\er{11.4} can also be expressed in terms of \emph{specific} enthalpies and \emph{specific} volumes. Of course, heat is exchanged with the surroundings, but it is the enthalpy of the system that changes.
+
+It is instructive to derive the Clausius-Clapeyron equation in another way. It was shown in Chap.~\chr{10} that the Gibbs function remains constant during a reversible process taking place at constant temperature and pressure. Hence,
+% Source PDF 311
+\origpage{289}%
+for a change of phase at $T$ and $P$, the molar (or specific) Gibbs functions are equal at the two end-states
+\[
+g^{(i)} = g^{(f)};
+\]
+and, for a phase change at $T + dT$ and $P + dP$,
+\[
+g^{(i)} + dg^{(i)} = g^{(f)} + dg^{(f)}.
+\]
+Subtracting, we get
+\[
+dg^{(i)} = dg^{(f)},
+\]
+\wordeq{or}{-s^{(i)}\,dT + v^{(i)}\,dP = -s^{(f)}\,dT + v^{(f)}\,dP.}
+\wordeq{Therefore,}{\frac{dP}{dT} = \frac{s^{(f)} - s^{(i)}}{v^{(f)} - v^{(i)}},}
+\wordeq{or}{\frac{dP}{dT} = \frac{h^{(f)} - h^{(i)}}{T(v^{(f)} - v^{(i)})}.}
+
+In dealing with phase transitions, it is necessary to indicate, in a simple way, the initial and final phases and the corresponding molar (or specific) enthalpy of transition. The notation used in this book is as follows: a symbol representing any property of the solid phase will be identified with a prime; for the liquid phase it will have a double prime, and for the vapor phase a triple prime. Thus, $v'$ stands for the molar volume of a solid, $v''$ of a liquid, and $v'''$ of a vapor. The change of molar enthalpy of fusion (melting) will be $\Delta h_F$, the change of molar enthalpy of vaporization (boiling) $\Delta h_V$, and the change of molar enthalpy of sublimation $\Delta h_S$.
+
+\sect{Clausius-Clapeyron Equation and Phase Diagrams}
+
+The Clausius-Clapeyron equation is important to the understanding of the coexistence curves in phase diagrams, such as the \emph{PT}-projections in Fig.~\fr{9-4} for H$_2$O and Fig.~\fr{9-5} for CO$_2$, where the three coexistence curves are the sublimation curve, the fusion curve, and the vaporization curve. When a system is represented by a point on a coexistence curve, but not the critical point or triple point, then the system is made up of two coexisting phases, each with the same temperature and the same pressure for both phases. The Clausius-Clapeyron equation, however, is not concerned with the \emph{coordinates} of a point on the coexistence curve, but, rather, with the \emph{slope} at a point on the coexistence curve.
+
+Consider a sample of ice that has an initial temperature $T$ below the melting temperature and is open to atmospheric pressure $P$, which remains constant. Heating that increases the enthalpy also raises the temperature. In terms of the phase diagram shown in Fig.~\fr{11-10}, a point in the solid region
+% Source PDF 312
+\origpage{290}%
+representing the state, such as (\emph{a}), moves horizontally until it reaches the fusion curve. Additional heating melts the ice to produce liquid water, but with no change of temperature, which is the normal melting point $T_{\NMP}$. After enough heating has melted all the ice, the temperature of the system rises again, which is indicated on the phase diagram by the point representing the state of the system, such as (\emph{b}), moving horizontally away from the fusion curve in the liquid region toward the vaporization curve.
+\begin{figure}[tp]
+  \centering\input{figures/fig11-10}
+  \figcaption{11-10}{Phase diagram for H$_2$O in the region of the triple point and normal melting point.}
+\end{figure}
+
+A sample of ice at the normal melting point temperature $T_{\NMP}$ coexists with water and air at standard atmospheric pressure. If the sample is placed in a chamber and the air pressure of the system is lowered, then there has been a small change in pressure $\Delta P$ and the state of the system would no longer lie on the fusion curve. As a result, the temperature of the system will change by $\Delta T$ to return the state to the fusion curve. For a small-order approximation, the change in temperature is $\Delta T = \Delta P/(dP/dT)$, where the denominator is the slope of the fusion curve. Since the slope of the fusion curve for H$_2$O is negative, a \emph{decrease} in pressure results in an \emph{increase} in the melting temperature, as shown in Fig.~\fr{11-10}. A few other substances, such as graphite and bismuth, show the same behavior. But, generally, the slope is positive for the fusion curve of almost all substances, so a \emph{decrease} in pressure results in a \emph{decrease} in the melting temperature, and vice versa.
+
+The negative slope of the fusion curve for H$_2$O partially explains why the triple-point temperature $T_{\TP} = 273.16\unit{K}$ is higher than the normal melting
+% Source PDF 313
+\origpage{291}%
+point temperature $T_{\NMP} = 273.15\unit{K}$. At the normal melting point, ice and water are in equilibrium \emph{with air} at a pressure of 101,325\,Pa. At the triple point, however, ice and water are in equilibrium with water vapor, which has a vapor pressure of only 612\,Pa. Assuming that for small temperature changes the molar enthalpies and molar volumes are constant, we obtain from Eq.~\er{11.4},
+\[
+\Delta T = \frac{T(v'' - v')}{(h'' - h')}\,\Delta P,
+\]
+where single-primed quantities refer to the solid phase and double-primed quantities to the liquid phase. Since the triple point of water is a defined temperature on the absolute temperature scale, take it to be the initial state of the system. The change in temperature by increasing the pressure from essentially zero for the triple point to atmospheric pressure for the normal melting point can be calculated to three significant figures using $T = 273\unit{K}$, $v' = 19.64 \times 10^{-6}\unit{m^3/mol}$, $v'' = 18.02 \times 10^{-6}\unit{m^3/mol}$, $h'' - h' = 6.01\unit{kJ/mol}$, and $\Delta P = 1.01 \times 10^5\unit{Pa}$, which yields
+\begin{align*}
+\Delta T &= \frac{(273\unit{K})(18.02 \times 10^{-6}\unit{m^3/mol} - 19.64 \times 10^{-6}\unit{m^3/mol})}{6.01 \times 10^3\unit{J/mol}}\,(1.01 \times 10^5\unit{Pa})\\
+&= -7.27 \times 10^{-3}\unit{K}\\
+&= -0.0073\unit{K}.
+\end{align*}
+That is, the increase of the pressure depresses the temperature from the triple point of ice by 0.0073\,K.\ednote{The numbers given yield $\Delta T = -7.43 \times 10^{-3}\unit{K}$, or $-0.0074\unit{K}$, so that the two effects together make 0.0097\,K.} The lowering of temperature from the triple point of ice to the normal melting point is also affected by the air that is dissolved in a mixture of ice and water. The effect of the dissolved air is to lower the temperature at which ice melts by 0.0023\,K with respect to the melting temperature of pure water. Therefore, the two effects combine to lower the temperature of the triple point by 0.0096\,K, or approximately 0.01\,K. Since the triple point is arbitrarily assigned an exact value of 273.16\,K, the result is that the normal melting point is approximately 273.15\,K.
+
+The depression of the temperature of the triple point of ice to the temperature of its normal melting point is an example of \emph{regelation}, defined as the phenomenon in which ice (or any substance that expands upon freezing) melts under intense pressure and freezes again when this pressure is removed. It was once thought that regelation melted snow or ice under skis or ice skates to provide a slippery surface, but, in fact, friction is the major cause of melting.\fn{Peter V. Hobbs: \emph{Ice Physics}, Clarendon Press, Oxford, 1974, pp.~411--416.}
+
+Unlike fusion curves, the slope of the sublimation and vaporization curves of all substances is always positive, because the molar volume of a vapor is always larger than the molar volume of its liquid. The increase in volume for sublimation and vaporization suggests that the vapor has more disorder than its solid or liquid, that is, the entropy of transition from solid or liquid to
+% Source PDF 314
+\origpage{292}%
+vapor is positive. From the expression of the Clausius-Clapeyron equation given in Eq.~\er{11.4}, it is seen that the molar entropy of transition is related to the molar enthalpy of transition by the simple equation, $\Delta s = \Delta h/T$, where $T$ is the temperature at which the transition occurs. The molar entropy of transition for a few common substances is shown in Table~\tr{11.2}.\ednote{In Table~11.2, the unit of $\Delta s$ should be J/mol$\cdot$K and the pressure 101\,kPa. From $\Delta s = \Delta h/T$, $\Delta s_{\NMP}$ is 22.00 for H$_2$O (printed 21.00) and 9.71 for Mg (printed 9.91), and $\Delta s_{\NBP}$ is 82.5 for Bi (printed 74.3).} Notice that $\Delta s_{\NBP}$ is significantly larger than $\Delta s_{\NMP}$ for each substance, because the vapor is significantly more disordered than the liquid, whereas the liquid is only moderately more disordered than the solid.
+\begin{table}[tp]
+  \tabcaption{11.2}{Entropy changes during phase transitions\\{\normalfont(All values of normal quantities are obtained at pressure $P = 1.01\unit{kPa}$)}}
+  \small
+  \begin{tabular*}{\linewidth}{@{\extracolsep{\fill}}@{}ccccccc@{}}
+    \tablebar
+    & $\bm{\Delta h_{\NMP}}$\textbf{,} & $\bm{T}$\textbf{,} & $\bm{\Delta s_{\NMP}}$\textbf{,} & $\bm{\Delta h_{\NBP}}$\textbf{,} & $\bm{T}$\textbf{,} & $\bm{\Delta s_{\NBP}}$\textbf{,}\\
+    \smash{\raisebox{1.4ex}{\textbf{Substance}}} & \textbf{kJ/mol} & \textbf{K} & \textbf{kJ/mol$\bm{\cdot}$K} & \textbf{kJ/mol} & \textbf{K} & \textbf{kJ/mol$\bm{\cdot}$K}\\
+    \tablerule
+    H$_2$O & \phantom{0}6.01 & 273.15 & 21.00 & \phantom{0}40.66 & \phantom{0}373.15 & 109.0\\
+    Bi & 11.30 & 544.5\phantom{0} & 20.75 & 151.5\phantom{0} & 1837\phantom{.00} & \phantom{0}74.3\\
+    Mg & \phantom{0}8.95 & 922\phantom{.00} & \phantom{0}9.91 & 127.4\phantom{0} & 1363\phantom{.00} & \phantom{0}93.5\\
+    Zn & \phantom{0}7.38 & 693\phantom{.00} & 10.66 & 115.56 & 1184\phantom{.00} & \phantom{0}97.6\\
+    \specialrule{.5pt}{.6ex}{2.5pt}\specialrule{.5pt}{0pt}{.8ex}
+    & $\bm{\Delta h_{\TP}}$\textbf{,} & $\bm{T}$\textbf{,} & $\bm{\Delta s_{\TP}}$\textbf{,} & $\bm{\Delta h_{\NSP}}$\textbf{,} & $\bm{T}$\textbf{,} & $\bm{\Delta s_{\NSP}}$\textbf{,}\\
+    \smash{\raisebox{1.4ex}{\textbf{Substance}}} & \textbf{kJ/mol} & \textbf{K} & \textbf{kJ/mol$\bm{\cdot}$K} & \textbf{kJ/mol} & \textbf{K} & \textbf{kJ/mol$\bm{\cdot}$K}\\
+    \tablerule
+    CO$_2$ & & & & & &\\
+    $(P_{\TP} = 518\unit{kPa})$ & \smash{\raisebox{1.4ex}{8.33}} & \smash{\raisebox{1.4ex}{216.58}} & \smash{\raisebox{1.4ex}{38.46}} & \smash{\raisebox{1.4ex}{25.23}} & \smash{\raisebox{1.4ex}{194.64}} & \smash{\raisebox{1.4ex}{129.65}}\\
+    \tableend
+  \end{tabular*}
+\end{table}
+
+\sect{Clausius-Clapeyron Equation and the Carnot Engine}
+
+The Clausius-Clapeyron equation may also be derived from a study of a Carnot engine, which operates using a two-phase hydrostatic system. As a result, the Clausius-Clapeyron equation is discussed from the point of view of a \emph{PV} diagram, rather than a phase diagram (\emph{PT} diagram).
+
+Consider a Carnot engine operating in the two-phase region of the water-vapor region, as illustrated in Fig.~\fr{11-11} (compare with Figs.~\fr{7-2} and~\fr{9-1}). In the reversible cycle shown, processes $1 \to 2$ and $3 \to 4$ are adiabatic, and processes $2 \to 3$ and $4 \to 1$ are isothermal and isobaric. During the process $2 \to 3$, at temperature $T + dT$, $n$ moles of liquid are converted to vapor at pressure $P + dP$; while during process $4 \to 1$, at temperature $T$, $n$ moles of vapor are converted back to liquid at pressure $P$. From Eqs.~\er{6.1} and~\er{7.8} for the efficiency $\eta$ of the Carnot engine, it follows that
+\[
+\eta = \frac{|W|}{|Q_H|}
+\]
+% Source PDF 315
+\origpage{293}%
+\wordeq{and}{\eta = 1 - \frac{T}{T + dT} = \frac{dT}{T},}
+\wordeqn{so, we obtain}{11.5}{\frac{|W|}{|Q_H|} = \frac{dT}{T}.}
+The work done by the system during the Carnot cycle is the area $(dP)(n\,\Delta v)$ enclosed by the cycle, where $\Delta v$ is the change of molar volume at temperature $T$. The heat absorbed by the system during the isothermal process $2 \to 3$ is $n\,\Delta h$, where $\Delta h$ is the molar enthalpy of vaporization. Thus, Eq.~\er{11.5} can be rewritten as
+\[
+\frac{(dP)(n\,\Delta v)}{n\,\Delta h} = \frac{dT}{T},
+\]
+or, within the coexistence region,
+\[
+\left(\frac{dP}{dT}\right)_{\!\text{coexist.}} = \frac{\Delta h}{T\,\Delta v}.
+\]
+It is interesting that the Clausius-Clapeyron equation can be derived from a Carnot cycle operating in the two-phase coexistence region of a substance without resorting to the more mathematical first $T\,dS$ equation or the Gibbs function.
+\begin{figure}[tp]
+  \centering\input{figures/fig11-11}
+  \figcaption{11-11}{\emph{PV} diagram showing a Carnot cycle in the liquid--vapor region.}
+\end{figure}
+
+\sect{Chemical Potential}
+
+The first law for a \emph{closed} hydrostatic system in terms of temperature and entropy is
+% Source PDF 316
+\origpage{294}%
+\begin{equation}
+dU(V, S) = -P\,dV + T\,dS,
+\eqn{11.6}
+\end{equation}
+where a closed system is one with boundaries impermeable to the transfer of matter, that is, the number of moles $n$ of the system is constant. Let us permit matter to pass through a permeable membrane or through the channels of a porous plug. In other words, the number of moles $n$ can change, thus becoming a new thermodynamic variable. A system in which the number of moles varies is called an \emph{open system.} Heretofore, all systems that we have discussed have not been open, that is, they were closed to the exchange of matter.\fn{An open system due to a chemical reaction will be discussed in Sec.~\sr{15.7}.}
+
+In Eq~\er{11.6}, the internal-energy function $U$ depends upon the thermodynamic variables $V$ and $S$, but, for an open system, $U$ is a function also of the number of moles $n_1$, $n_2, \cdots, n_N$ of $N$ different substances. Since $U(V, S, n_1, n_2, \cdots, n_N)$ is a state function, we can expand $U$ as
+\begin{equation}
+\begin{aligned}
+dU(V, S, n) = {}& \pdc{U}{V}{S,n} dV + \pdc{U}{S}{V,n} dS + \pdc{U}{n_1}{V,S,n'} dn_1 + \cdots +\\
+& \hspace{6em}\pdc{U}{n_N}{V,S,n'} dn_N,
+\end{aligned}
+\eqn{11.7}
+\end{equation}
+where the subscript $n'$ on all but the first two partial derivatives means that all $n$'s, except the one in the partial derivative, are being held constant during the differentiation. From Eqs.~\er{11.6} and~\er{11.7}, it is seen that
+\[
+\pdc{U}{V}{S,n} = -P,
+\]
+\wordeq{and}{\pdc{U}{S}{V,n} = T,}
+in agreement with Eq.~\er{10.11}. Let us write the remaining partial derivatives as
+\begin{equation}
+\pdc{U}{n_j}{V,S,n'} \equiv \mu_j,
+\eqn{11.8}
+\end{equation}
+where $\mu_j$ is defined as the \emph{chemical potential} of the $j$th substance (not to be confused with the Joule-Thomson coefficient, which is also written as $\mu$). Then, Eq.~\er{11.7} can be rewritten as
+\[
+dU(V, S, n) = -P\,dV + T\,dS + \mu_1\,dn_1 + \cdots + \mu_N\,dn_N,
+\]
+or, the internal energy for an open system is given by
+\begin{equation}
+dU(V, S, n) = -P\,dV + T\,dS + \sum_{j=1}^{N} \mu_j\,dn_j.
+\eqn{11.9}
+\end{equation}
+The terms in Eq.~\er{11.9} are interpreted as types of energy fluxes that change the internal energy of the system. As before, the first term is the reversible
+% Source PDF 317
+\origpage{295}%
+work and the second term is the reversible heat. The third term is an energy flux known as the \emph{reversible chemical} work $\dbar W_C$, that is,
+\begin{equation}
+\dbar W_C = \sum_{j=1}^{N} \mu_j\,dn_j.
+\eqn{11.10}
+\end{equation}
+Notice that the chemical potential $\mu$ is an intensive quantity, like $P$ and $T$; $n$ is an extensive quantity, like $V$ and $S$. So, the formalism that established the differential of work to be the product of extensive and intensive quantities, summarized in Table~\tr{3.1}, is retained for the chemical work. From Eq.~\er{11.8}, notice that the chemical potential $\mu_j$ is a function of volume, entropy, and the other $n - 1$ substances\ednote{Read $N - 1$; the system holds $N$ substances.} in the system. Legendre transformations of Eq.~\er{11.9} yield expressions for the enthalpy, Helmholtz function, and Gibbs function for systems open to the flow of matter, namely,
+\begin{equation}
+dH(P, S, n) = V\,dP + T\,dS + \sum_{j=1}^{N} \mu_j\,dn_j,
+\eqn{11.11}
+\end{equation}
+\begin{equation}
+dA(V, T, n) = -P\,dV - S\,dT + \sum_{j=1}^{N} \mu_j\,dn_j,
+\eqn{11.12}
+\end{equation}
+\wordeqn{and}{11.13}{dG(P, T, n) = V\,dP - S\,dT + \sum_{j=1}^{N} \mu_j\,dn_j.}
+Phase transitions and chemical reactions, which have the same initial and final pressure and temperature, dictate the common practice of defining the chemical potential $\mu$ in terms of the Gibbs function $G(P, T, n)$,
+\begin{equation}
+\mu_j = \pdc{G}{n_j}{P,T,n'},
+\eqn{11.14}
+\end{equation}
+although $\mu_j$ can be defined from the other characteristic functions as well. The chemical potential is a state function because it is derived from another state function.
+
+The chemical potential can be better understood by considering the flow of matter. An isolated system consists of an impermeable rigid adiabatic container, which is partitioned into two chambers separated by a rigid diathermic wall, permeable to one substance $n_1$, but impermeable to all other substances $n_2, \cdots, n_N$, as shown in Fig.~\fr{11-12}.\ednote{In Fig.~11-12, the last of the variables in each chamber should be $n_N^{(1)}$ and $n_N^{(2)}$, not $n_1^{(1)}$ and $n_1^{(2)}$.} In the first chamber, a gas of $n_1^{(1)}$ moles with internal energy $U^{(1)}$ is in equilibrium with $n_1^{(2)}$ moles with internal energy $U^{(2)}$ of the same gas in the second chamber, where superscripts identify the chamber. From Eq.~\er{11.9}, the change of internal energy of the entire volume (both chambers) is
+\[
+dU = T\,dS + \mu_1\,dn_1,
+\]
+where the other $dn_j$ values are zero. So,
+% Source PDF 318
+\origpage{296}%
+\[
+dS = \frac{dU}{T} - \frac{\mu_1}{T}\,dn_1.
+\]
+\begin{figure}[tp]
+  \centering\input{figures/fig11-12}
+  \figcaption{11-12}{A rigid, adiabatic container is separated into two chambers by a wall that permits only passage of substance $n_1$ between the two chambers.}
+\end{figure}%
+Taking into account each chamber, we obtain for the composite system
+\begin{equation}
+dS = dS^{(1)} + dS^{(2)} = \frac{dU^{(1)}}{T^{(1)}} + \frac{dU^{(2)}}{T^{(2)}} - \frac{\mu_1^{(1)}}{T^{(1)}}\,dn_1^{(1)} - \frac{\mu_1^{(2)}}{T^{(2)}}\,dn_1^{(2)}.
+\eqn{11.15}
+\end{equation}
+Since matter and internal energy are conserved in the isolated composite system,
+\[
+dn_1 = dn_1^{(1)} + dn_1^{(2)} = 0,
+\]
+\begin{equation}
+dn_1^{(1)} = -dn_1^{(2)};
+\eqn{11.16}
+\end{equation}
+\wordeq{and}{dU = dU^{(1)} + dU^{(2)} = 0,}
+\begin{equation}
+dU^{(1)} = -dU^{(2)}.
+\eqn{11.17}
+\end{equation}
+In other words, the two subsystems are \emph{open} systems capable of exchanging matter between one another, which is a condition heretofore not seen in the closed systems.
+
+Substituting Eqs.~\er{11.16} and~\er{11.17} into Eq.~\er{11.15} yields
+\begin{equation}
+dS = \left(\frac{1}{T^{(1)}} - \frac{1}{T^{(2)}}\right)dU^{(1)} - \left(\frac{\mu_1^{(1)}}{T^{(1)}} - \frac{\mu_1^{(2)}}{T^{(2)}}\right)dn_1^{(1)}.
+\eqn{11.18}
+\end{equation}
+When the two chambers are in equilibrium with each other, any change would be reversible and adiabatic, so there would be no change in entropy, that is, $dS = 0$ in Eq.~\er{11.18}. Since $dU^{(1)}$ and $dn_1$ are nonzero, their coefficients must vanish, so
+\[
+\frac{1}{T^{(1)}} = \frac{1}{T^{(2)}},
+\]
+that is, the temperatures are equal in both chambers at equilibrium. Furthermore,
+% Source PDF 319
+\origpage{297}%
+\[
+\frac{\mu_1^{(1)}}{T^{(1)}} = \frac{\mu_1^{(2)}}{T^{(2)}},
+\]
+\wordeqn{or}{11.19}{\boxed{\;\mu_1^{(1)} = \mu_1^{(2)};\;}}
+that is, the chemical potentials are equal for two open systems in equilibrium. Just as temperature can be thought of as the ``driving force'' for the process of heating, and pressure can be thought of as the ``driving force'' for the performance of hydrostatic mechanical work, so, too, can the chemical potential be thought of as the ``driving force'' for the flow of matter.
+
+The direction of the flow of matter within the composite system can be deduced from Eq.~\er{11.18} in the situation where the system is not in equilibrium, but comes to equilibrium in an \emph{irreversible} process. From the second law, the entropy must increase, or $dS$ must be positive. Furthermore, consider the temperatures of the two subsystems $T^{(1)}$ and $T^{(2)}$ to be equal to $T$; then, from Eq.~\er{11.18},
+\begin{equation}
+dS = \frac{\mu_1^{(2)} - \mu_1^{(1)}}{T}\,dn_1^{(1)} > 0.
+\eqn{11.20}
+\end{equation}
+If the chemical potential in the first chamber $\mu_1^{(1)}$ is greater than the chemical potential $\mu_1^{(2)}$ in the second chamber, then the change in the number of moles in the first chamber $dn_1^{(1)}$ is negative; that is, matter flows from the region of higher chemical potential $\mu_1^{(1)}$ to the region of lower chemical potential $\mu_1^{(2)}$.
+
+The chemical potential has important applications in the discussion of chemical equilibrium, ideal-gas reactions, and heterogeneous systems. In the theory of electrons in solids, the chemical potential per particle is known as the \emph{Fermi energy.} If different semiconductors and metals are placed in contact, then electrons flow from a material with higher Fermi energy to a material with lower Fermi energy. As a result, the composite system comes to equilibrium as the materials acquire a common Fermi energy, that is, the same chemical potential, according to Eq.~\er{11.19}.
+
+\sect{Open Hydrostatic Systems in Thermodynamic Equilibrium}
+
+Let us restrict the four characteristic functions to a single substance; then,
+\begin{align}
+dU(V, S, n) &= -P\,dV + T\,dS + \mu\,dn, \eqn{11.21}\\
+dH(P, S, n) &= \phantom{-P}\llap{$V$}\,dP + T\,dS + \mu\,dn, \eqn{11.22}\\
+dA(V, T, n) &= -P\,dV - S\,dT + \mu\,dn, \eqn{11.23}
+\end{align}
+\wordeqn{and}{11.24}{dG(P, T, n) = \phantom{-P}\llap{$V$}\,dP - S\,dT + \mu\,dn.}
+% Source PDF 320
+\origpage{298}%
+Each of the four thermodynamic functions may be changed by a Legendre transformation of the chemical work term $\mu\,dn$ to produce a new thermodynamic potential, two of which are new to thermodynamics textbooks.\fn{H. W. Graben and John R. Ray: \emph{Molecular Physics}, vol.~80, pp.~1183--1193, 1993.}
+
+The transform of the internal energy $U$ is
+\begin{equation}
+L = U - \mu n,
+\eqn{11.25}
+\end{equation}
+where the function $L(V, S, \mu)$ is known as the \emph{Hill energy,} named after the chemist Terrell Hill, which in differential form is
+\begin{equation}
+dL = -P\,dV + T\,dS - n\,d\mu.
+\eqn{11.26}
+\end{equation}
+The transform of the enthalpy $H$ is
+\begin{equation}
+R = H - \mu n,
+\eqn{11.27}
+\end{equation}
+where the function $R(P, S, \mu)$, called the \emph{Ray energy,} named after the physicist John Ray, has its differential form as
+\begin{equation}
+dR = V\,dP + T\,dS - n\,d\mu.
+\eqn{11.28}
+\end{equation}
+The Helmholtz function $A$ yields the \emph{grand function} $J$ by means of the Legendre transform
+\begin{equation}
+J = A - \mu n,
+\eqn{11.29}
+\end{equation}
+where $J(V, T, \mu)$ gives
+\begin{equation}
+dJ = -P\,dV - S\,dT - n\,d\mu.
+\eqn{11.30}
+\end{equation}
+Finally, the transform of the Gibbs function $G$ is
+\begin{equation}
+Z = G - \mu n = 0,
+\eqn{11.31}
+\end{equation}
+which gives the \emph{Guggenheim function} $Z(P, T, \mu)$, given in differential form by
+\begin{equation}
+dZ = V\,dP - S\,dT - n\,d\mu = 0.
+\eqn{11.32}
+\end{equation}
+Equation~\er{11.32} is also known as the \emph{Gibbs-Duhem relation.}
+
+The Guggenheim function $Z(P, T, \mu)$ is unique among the eight thermodynamic potentials insofar as it is a null function. Recognizing that $U(V, S, n)$ is a homogeneous function of degree one in the extensive variables $V$, $S$, and $n$, and using Euler's theorem of homogeneous functions on Eq.~\er{11.21}, one obtains
+\[
+U = -PV + TS + \mu n.
+\]
+The substitution of the above equation plus Eqs.~\er{10.5} and~\er{10.9} into Eq.~\er{11.31} yields a null result. Physically, the reason that there is no function of $P$, $T$, and $\mu$ is that three intensive variables cannot be independently specified; only two can be specified and the third is found from the equation of state. Although the Guggenheim function $Z$ is zero, it is still useful to retain a symbol for it in the formalism.
+
+% Source PDF 321
+\origpage{299}%
+It is important to realize that the seven functions $H(P, S, n)$, $A(V, T, n)$, $G(P, T, n)$, $L(V, S, \mu)$, $R(P, S, \mu)$, $J(V, T, \mu)$, and $Z(P, T, \mu)$ are all functions that come from Legendre transformations of the fundamental law of the conservation of energy expressed in the internal energy function $U(V, S, n)$ given in Eq.~\er{11.21}. The thermodynamic variables of $U$ are successively replaced by other variables using Legendre transformations to produce reformulations of the law of the conservation of energy. The resulting equations are expressed as functions of other thermodynamic variables, which may be more appropriate for the situation under consideration.
+
+Figure~\fr{11-13} illustrates the physical meanings of the eight thermodynamic functions. The isolated system with energy $U$, labeled (\emph{a}), is allowed to interact with its surroundings by means of three reservoirs. The reservoirs maintain the temperature, pressure, chemical potential, or any combination thereof,
+\begin{figure}[tp]
+  \centering\input{figures/fig11-13}
+  \figcaption{11-13}{Eight physical systems of thermodynamics. The four isentropic systems on the left, labeled (\emph{a}) to (\emph{d}), are each entirely enclosed by adiabatic walls and pistons. The four isothermal systems on the right, labeled (\emph{e}) to (\emph{h}), are in thermal contact with temperature reservoir $T$ by means of a diathermic wall or piston. The channels in the walls and pistons allow the exchange of matter with the chemical potential reservoir $\mu$. A piston allows a system to maintain the pressure $P$ of the reservoir. The interior of each system is labeled with the type of energy that is conserved when its three thermodynamic variables are held constant. (H.~W. Graben and J.~R. Ray, private communication. For alternate details, see their paper in \emph{Molecular Physics}, vol.~80, pp.~1183--1193, 1993.)}
+\end{figure}%
+% Source PDF 322
+\origpage{300}%
+constant in the given system depending on the nature of the boundary between the system and the reservoirs. The rigid, adiabatic, impermeable wall of system (\emph{a}) is replaced by boundaries that allow reversible processes to occur. If the rigid wall is replaced by a frictionless piston under an external pressure $P$, then the pressure of the new system is constrained, but the volume $V$ can vary. If the adiabatic wall is replaced by a diathermic wall in thermal contact with the temperature reservoir, then the temperature $T$ is held constant in the system, but not the entropy $S$. If the impermeable wall or piston is replaced by a porous rigid or movable boundary open to a reservoir of the same gaseous substance, then the chemical potential $\mu$ is held constant, but not the amount of substance $n$. Thus, the three reservoirs can be used separately or in combination to produce seven reversible processes from $U(V, S, n)$, as shown in Fig.~\fr{11-13}.
+
+As a result of the reversibility of the processes, the adiabatic processes are also isentropic. Furthermore, the streaming of material through the permeable wall (porous plug) shown in Fig.~\fr{11-13}(\emph{g}) is \emph{not} the Joule-Thomson expansion, which is an irreversible process.
+
+The octet of formulations of the law of the conservation of energy lays the groundwork for two important applications. The first application is in research on systems of condensed matter using molecular dynamics or Monte Carlo computer simulations, a rapidly growing field called \emph{numerical statistical mechanics.} The second application is to provide the macroscopic thermodynamic systems that correspond to microscopic systems in statistical mechanics.
+
+\problems
+
+\begin{problem}{11.1}
+\begin{parts}
+\item Show that in a Joule-Thomson expansion, no temperature change occurs if $(\partial v/\partial T)_P = v/T$.
+\item Show that
+\[
+\mu c_P = T\pdc{v}{T}{P} - v.
+\]
+\end{parts}
+In the region of moderate pressures, the equation of state of 1\,mol of gas may be written
+\[
+Pv = RT + B'P + C'P^2,
+\]
+where the second and third virial coefficients $B'$ and $C'$ are functions of $T$ only.
+\begin{parts}[resume]
+\item Show that, as the pressure approaches zero,
+\[
+\mu c_P \to T\,\frac{dB'}{dT} - B'.
+\]
+\item Show that the equation of the inversion curve is
+\[
+P = -\frac{B' - T(dB'/dT)}{C' - T(dC'/dT)}.
+\]
+\end{parts}
+\end{problem}
+
+% Source PDF 323
+\origpage{301}%
+\begin{problem}{11.2}
+The Joule-Thomson coefficient $\mu$ is a measure of the temperature change during a throttling process. A similar measure of the temperature change produced by an isentropic change of pressure is provided by the coefficient $\mu_S$, where
+\[
+\mu_S = \pdc{T}{P}{S}.
+\]
+Prove that
+\[
+\mu_S - \mu = \frac{V}{C_P}.
+\]
+\end{problem}
+
+\begin{problem}{11.3}
+According to Hill and Lounasmaa, the equation of the $^4$He inversion curve is
+\[
+P = -21.0 + 5.44T - 0.132T^2,
+\]
+where $P$ is given in atmospheres.
+\begin{parts}
+\item What is the maximum inversion temperature?
+\item What point on the inversion curve has the maximum pressure?
+\end{parts}
+\end{problem}
+
+\begin{problem}{11.4}
+Derive the Clausius-Clapeyron equation from the third Maxwell's relation, namely,
+\[
+(\partial P/\partial T)_V = (\partial S/\partial V)_T.
+\]
+\end{problem}
+
+\begin{problem}{11.5}
+Show that a substance with a negative slope for its fusion curve, such as ordinary ice or bismuth, contracts upon melting.
+\end{problem}
+
+\begin{problem}{11.6}
+Saturated liquid carbon dioxide at a temperature of 293\,K and a pressure of $5.72 \times 10^6\unit{Pa}$ experiences throttling to a pressure of $1.01 \times 10^5\unit{Pa}$. The temperature of the resulting mixture of solid and vapor is 195\,K. What fraction is vaporized? (The enthalpy of saturated liquid at the initial state is 24,200\,J/mol, and the enthalpy of saturated solid at the final state is 6750\,J/mol. The heat of sublimation at the final state is 25,100\,J/mol.)
+\end{problem}
+
+\begin{problem}{11.7}
+The latent heat of fusion for ice~I is $3.34 \times 10^5\unit{J/kg}$ at 0\degC{} and atmospheric pressure. If the change in specific volume on melting is $-9.05 \times 10^{-5}\unit{m^3/kg}$, then calculate the change of melting temperature due to change of pressure.
+\end{problem}
+
+\begin{problem}{11.8}
+Prove that, during a first-order phase transition:
+\begin{parts}
+\item The entropy of the entire system is a linear function of the total volume.
+\item The change of internal energy is given by
+\[
+\Delta U = \Delta H\left(1 - \frac{d\ln T}{d\ln P}\right).
+\]
+\end{parts}
+\end{problem}
+
+\begin{problem}{11.9}
+When lead is melted at atmospheric pressure, the melting point is 600\,K, the density decreases from 11.01 to 10.65\,g/cm$^3$, and the latent heat of fusion $\Delta H$ is 24.5\,J/g. What is the melting point at the pressure of $1.01 \times 10^7\unit{Pa}$?
+\end{problem}
+
+\begin{figure}[tp]
+  \begin{minipage}[b]{.62\linewidth}\input{figures/fig11-P1}\end{minipage}\hfill
+  \begin{minipage}[b]{.33\linewidth}
+    \figcaption{P11-1}{}
+  \end{minipage}
+\end{figure}
+
+\begin{problem}{11.10}
+Water at its freezing point $(T_i, P_i)$ completely fills a strong steel container. The temperature is reduced to $T_f$ at constant volume, with the pressure rising to $P_f$.
+% Source PDF 324
+\origpage{302}%
+\begin{parts}
+\item Show that the fraction $y$ of water that freezes is given by
+\[
+y = \frac{v''_f - v''_i}{v''_f - v'_f}.
+\]
+\item State explicitly the simplifying assumptions that must be made in order that $y$ may be written
+\[
+y = \frac{v''[\beta''(T_f - T_i) - \kappa''(P_f - P_i)]}{v''_f - v'_f}.
+\]
+\item Calculate $y$ for $i = 0\degC$, $1.01 \times 10^5\unit{Pa}$; $f = -5\degC$, $5.98 \times 10^7\unit{Pa}$; $\beta'' = -67 \times 10^{-6}\unit{K^{-1}}$; $\kappa'' = 12.04 \times 10^{-11}\unit{Pa^{-1}}$; $v''_f - v'_f = -1.02 \times 10^{-4}\unit{m^3/kg}$.
+\end{parts}
+\end{problem}
+
+\begin{problem}{11.11}
+\begin{parts}
+\item Prove that, for a single phase,
+\[
+\pdc{P}{T}{S} = \frac{c_P}{Tv\beta}.
+\]
+\item Calculate $(\partial P/\partial T)_S$ for ice at $-3$\degC, where $c_P = 2.01\unit{kJ/kg\cdot K}$, $v = 1.09 \times 10^{-3}\unit{m^3/kg}$, and $\beta = 1.58 \times 10^{-4}\unit{K^{-1}}$.
+\item Ice is initially at $-3$\degC{} and $1.01 \times 10^5\unit{Pa}$. The pressure is increased adiabatically until the ice reaches the melting point. At what temperature and pressure is this melting point? (\emph{Hint}: At what point does a line whose slope is $(\partial P/\partial T)_S$ cut a line whose slope is that of the fusion curve, $-1.35 \times 10^7\unit{Pa/K}$?)
+\end{parts}
+\end{problem}
+
+\begin{problem}{11.12}
+Figure~\fr{P11-1} shows the surface for the equation of state of water as viewed from the high-temperature end. Consider 1\,kg of ice in the state $i$ ($P_i = 1.01 \times 10^5\unit{Pa}$, $T_i = 273\unit{K}$).
+% Source PDF 325
+\origpage{303}%
+The ice experiences an isentropic compression to a state $f$:
+\begin{parts}
+\item Why is the state $f$ in the mixture region? In other words, why does some of the ice melt?
+\item Show that the fraction $x$ of ice that is melted is given by\ednote{The numerator should be $s'_i - s'_f$, in agreement with the minus sign in part (\emph{c}).}
+\[
+x = \frac{s'_f - s'_i}{s''_f - s'_f}.
+\]
+\item State explicitly the simplifying assumptions that must be made in order that $x$ may be written
+\[
+x = -\frac{c'_P(T_f - T_i) - T_fv'\beta'(P_f - P_i)}{\Delta h_F}.
+\]
+\item Calculate $x$ when $T_f = 272\unit{K}$, $P_f = 1.35 \times 10^7\unit{Pa}$, $c'_P = 2.01\unit{kJ/kg\cdot K}$, $v' = 1.09 \times 10^{-3}\unit{m^3/kg}$, $\beta' = 1.58 \times 10^{-4}\unit{K^{-1}}$, and $\Delta h_F = 334\unit{kJ/kg}$.
+\end{parts}
+\end{problem}
+\begin{problem}{11.13}
+A steel bar in the form of a rectangular parallelepiped of height $a$, breadth $b$, and length $c$ is embedded in a cake of ice as shown in Fig.~\fr{P11-2}. With the aid of an external magnetic field, a constant force $F$ is exerted downward on the bar. The whole system is at 0\degC.
+\begin{parts}
+\item Show that the \emph{decrease} in temperature of the ice directly below the bar is
+\[
+\Delta T = \frac{FT(v' - v'')}{bc\,\Delta h_F}.
+\]
+\item Ice melts (see Prob.~\probr{11.12}) under the bar, and all the water thus formed is forced to the top of the bar, where it refreezes. This phenomenon is known as \emph{regelation.} Heat, therefore, is liberated above the bar, is conducted through the metal and a layer of water under the metal, and is absorbed by the ice under
+% Source PDF 326
+\origpage{304}%
+the layer of water. Show that the speed with which the bar sinks through the ice is
+\[
+\frac{dy}{dt} = \frac{U'T(v' - v'')F}{\rho(\Delta h_F)^2bc},
+\]
+where $U'$ is the overall heat-transfer coefficient of the composite heat-conducting path consisting of the metal and the water layer. $U'$ is given by
+\[
+\frac{1}{U'} = \frac{x_m}{K_m} + \frac{x_w}{K_w},
+\]
+where $x_m$ and $x_w$ are the thicknesses of the metal and water layer, respectively, and $K_m$ and $K_w$ are their respective thermal conductivities.
+\item Assuming that the water layer has a thickness of about $10^{-5}\unit{m}$ and a thermal conductivity of about $0.6\unit{W/m\cdot K}$, and that the bar is 0.1\,m long, with $a$ and $b$ each equal to $10^{-3}\unit{m}$, with what speed will the bar descend when $F = 10^2\unit{N}$? (Thermal conductivity of steel is $60\unit{W/m\cdot K}$.)
+\end{parts}
+\end{problem}
+\begin{figure}[tp]
+  \centering\input{figures/fig11-P2}
+  \figcaption{P11-2}{}
+\end{figure}
+
+\begin{problem}{11.14}
+\begin{parts}
+\item From Eq.~\er{11.22} derive the relation
+\[
+\pdc{S}{P}{H,n} = -\frac{V}{T}.
+\]
+\item For the ideal gas, the entropy as a function of $H$, $P$, $n$ has the form
+\[
+S(H, P, n) = R\ln\frac{f(H, n)}{P^n},
+\]
+where $f(H, n)$ is a function of the enthalpy $H$ and the number of moles $n$. Using the result from part (\emph{a}), derive the ideal-gas equation of state. (From H.~W. Graben and J.~R. Ray, \emph{Physical Review}, Ser.~A, vol.~43, pp.~4100--4103, 1991.)
+\end{parts}
+\end{problem}

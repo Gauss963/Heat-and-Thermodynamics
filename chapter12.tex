@@ -1,0 +1,924 @@
+% Chapter 12 (book pages 307--336, source PDF 329--358)
+% Source PDF 329
+\chapter{Statistical Mechanics}\label{ch:12}
+\origpage{307}%
+
+\sect{Fundamental Principles}
+
+In the treatment of kinetic theory given in Sec.~\sr{5.9}, the particles of an ideal gas could not be regarded as completely independent of one another, for then they could not arrive at an equilibrium distribution of velocities. Therefore, it was assumed that interaction \emph{did} take place, but only during collisions with other particles and with the walls. To describe this limited form of interaction, we refer to the particles as ``weakly interacting'' or ``quasi-independent.'' The treatment of strongly interacting particles is beyond the scope of the present discussion.
+
+The particles of an ideal gas have another characteristic besides their quasi-independence. They are \emph{indistinguishable}, because they are not localized in space. It was emphasized in Sec.~\sr{5.9} that the particles have neither a preferred location nor a preferred velocity. The particles occupying regular lattice sites in a crystal are distinguishable, however, because they are constrained to oscillate about fixed positions; therefore, one particle can be distinguished from its neighbors by its location. The statistical treatment of an ideal crystal as a number of distinguishable, quasi-independent particles will be given in the next chapter. In this chapter, we shall confine our attention to the indistinguishable, quasi-independent atoms of an ideal gas.
+
+Suppose that a closed system contains a monatomic ideal gas consisting of $N$ weakly interacting atoms, where $N$ is an enormous number, say, about $10^{20}$. Let the gas be contained in an adiabatic cubical enclosure whose edge has a length $L$, which could be changed, and let the energy $\epsilon$ of any particle, as a first step, be entirely kinetic energy of translation. In the $x$-direction, the energy $\epsilon_x$ is given by
+% Source PDF 330
+\origpage{308}%
+\[
+\epsilon_x = \tfrac12 m\dot x^2 = \frac{(m\dot x)^2}{2m} = \frac{p_x^2}{2m},
+\]
+where $p_x$ is the $x$-component of the momentum. If the particle is assumed to move freely back and forth between two planes a distance $L$ apart, then the Bohr-Sommerfeld form of quantum mechanics provides that, in a complete cycle (from one wall to the other and back again, or a total distance of $2L$), the constant momentum $p_x$ multiplied by the total path $2L$ is an integer $n_x$ times Planck's constant $h$. Thus,
+\[
+p_x\cdot 2L = n_x h,
+\]
+where $n_x$ is the quantum number of a particle having momentum $p_x$. Substituting this result into the previous equation, we get
+\[
+\epsilon_x = n_x^2\,\frac{h^2}{8mL^2},
+\]
+\wordeq{or}{n_x = \frac{L}{h}\sqrt{8m\epsilon_x}.}
+The allowed values of kinetic energy $\epsilon_x$ are \emph{discrete}, corresponding to integer values of $n_x$; but, when $n_x$ changes by unity, the corresponding change in $\epsilon_x$ is very small, because $n_x$ itself is exceedingly large. To see that a typical value of $n_x$ is very large, consider a cubical box containing gaseous helium at 300\,K, whose edge is, say, 10\,cm. It was shown at the end of Chap.~\chr{5} [Eq.~\er{5.29}] that the average energy of a monatomic ideal gas is $\tfrac32 kT$. Since an atom has 3 degrees of freedom, and there is no preferred direction, it follows that the average energy associated with each translational degree of freedom is $\tfrac12 kT$. Then, for energy $\epsilon_x$,
+\begin{align*}
+\epsilon_x = \tfrac12 kT &= \tfrac12\left(1.4 \times 10^{-23}\,\frac{\mathrm{J}}{\mathrm{K}}\right)(300\unit{K})\\
+&= 2.1 \times 10^{-21}\unit{J},
+\end{align*}
+and the number of quantum states for the energy $\epsilon_x$ is
+\begin{align*}
+n_x = \frac{L}{h}\sqrt{8m\epsilon_x} &= \frac{0.1\unit{m}}{6.6 \times 10^{-34}\unit{J\cdot s}}\sqrt{8(6.6 \times 10^{-27}\unit{kg})(2.1 \times 10^{-21}\unit{J})}\\
+&\simeq 10^9;
+\end{align*}
+that is, there are approximately one billion quantum states for a helium atom moving in the $x$-direction at room temperature. Therefore, the change of energy when $n_x$ changes by unity is so small that, for most practical purposes, the energy may be assumed to vary continuously. This will be of advantage later, when it will be found useful to replace a sum by an integral.
+
+Taking into account all three components of momentum, we get for the \emph{total} kinetic energy of a particle in a cube of side $L$:
+% Source PDF 331
+\origpage{309}%
+\begin{equation}
+\epsilon = \frac{p_x^2 + p_y^2 + p_z^2}{2m} = \frac{h^2}{8mL^2}(n_x^2 + n_y^2 + n_z^2).
+\eqn{12.1}
+\end{equation}
+The specification of the three integers $n_x$, $n_y$, and $n_z$ is a specification of a \emph{quantum state} of a particle in a box. All states characterized by values of the $n$'s such that $n_x^2 + n_y^2 + n_z^2 = \text{const.}$ will have the same energy. To use an example given by Guggenheim,\fn{E. A. Guggenheim: \emph{Boltzmann's Distribution Law}, Interscience Publishers, Inc., New York, 1955.} the states corresponding to the values of $n_x$, $n_y$, and $n_z$ in Table~\tr{12.1} all have the energy $\epsilon_i = 66h^2/8mL^2$. There are twelve quantum states associated with the same \emph{energy level}, and, therefore, we refer to this energy level $\epsilon_i$ as having a \emph{degeneracy} $\gdeg_i$ of 12. In any actual case, $n_x^2 + n_y^2 + n_z^2$ is an enormous number, so that the degeneracy of an actual energy level is extremely large. Notice that Eq.~\er{12.1} could be written
+\begin{table}[tp]
+  \small
+  \tabcaption{12.1}{An example of 12 distinguishable states of $\bm{n_x}$, $\bm{n_y}$, and $\bm{n_z}$ having the same total kinetic energy $\bm{\epsilon}$ equal to $\bm{n_x^2 + n_y^2 + n_z^2 = 66}$ units of $\bm{h^2/8mL^2}$}
+  \begin{tabular*}{\linewidth}{@{\quad}l@{\extracolsep{\fill}}*{12}{c}@{\quad}}
+    \tablebar
+     & \textbf{1} & \textbf{2} & \textbf{3} & \textbf{4} & \textbf{5} & \textbf{6} & \textbf{7} & \textbf{8} & \textbf{9} & \textbf{10} & \textbf{11} & \textbf{12}\\
+    \tablerule
+    $n_x$ & 8 & 1 & 1 & 7 & 1 & 4 & 7 & 4 & 1 & 5 & 5 & 4\\
+    $n_y$ & 1 & 8 & 1 & 4 & 7 & 1 & 1 & 7 & 4 & 5 & 4 & 5\\
+    $n_z$ & 1 & 1 & 8 & 1 & 4 & 7 & 4 & 1 & 7 & 4 & 5 & 5\\
+    \tableend
+  \end{tabular*}
+\end{table}
+\begin{equation}
+\epsilon = \frac{h^2}{8mV^{2/3}}(n_x^2 + n_y^2 + n_z^2),
+\eqn{12.2}
+\end{equation}
+where $V^{2/3} = L^2$, so the total kinetic energy is a function of the thermodynamic variable volume.
+
+However close they may be, there is still only a finite number of discrete energy levels for the atoms of an ideal gas. It is the fundamental problem of statistical mechanics to determine, at equilibrium, the \emph{populations} of these energy levels --- that is, the number of particles $N_1$ having energy $\epsilon_1$, the number $N_2$ having energy $\epsilon_2$, and so on. It is a simple matter to show that (see Prob.~\probr{12.4}) the number of quantum states $\gdeg_i$ corresponding to an energy level $\epsilon_i$ (the degeneracy of the level) is very much larger than the number of particles $N_i$ occupying that level at room temperature. Thus,
+\begin{equation}
+\gdeg_i \gg N_i.
+\eqn{12.3}
+\end{equation}
+It is very unlikely, therefore, that, at room temperature, more than one particle will occupy the same quantum state at any one time.
+
+At any one moment, some particles are moving rapidly and some slowly, so that the particles are distributed among a large number of different quantum states. As time goes on, the particles collide with one another and with the
+% Source PDF 332
+\origpage{310}%
+walls, or emit and absorb photons, so that each particle undergoes many changes from one quantum state to another. The fundamental assumption of statistical mechanics is that \emph{all quantum states have equal likelihood of being occupied.} The probability that a particle may find itself in a given quantum state is the same for all states.
+
+Now, consider the $N_i$ particles in any of the $\gdeg_i$ quantum states associated with the energy $\epsilon_i$. Any one particle would have $\gdeg_i$ choices in occupying $\gdeg_i$ different quantum states. A second particle would have the same $\gdeg_i$ choices, and so on. The total number of ways in which $N_i$ \emph{distinguishable} particles could be distributed among $\gdeg_i$ quantum states would, therefore, be $\gdeg_i^{N_i}$. But, the quantity $\gdeg_i^{N_i}$ is much too large, since it holds for distinguishable particles such as $A$, $B$, and $C$ in Fig.~\fr{12-1}. This figure shows six different ways in which three distinguishable particles can occupy three quantum states. If the particles had no identity (were \emph{indistinguishable}), then there would be only one way to occupy these particular quantum states. That is, one must divide by 6 (the number of permutations), which is $3!$. The number of permutations of $N_i$ distinguishable objects is $N_i!$. If the quantity $\gdeg_i^{N_i}$ is divided by this factor, the resulting expression will then hold for indistinguishable particles. Therefore,
+\begin{figure}[tp]
+  \begin{minipage}[b]{.2\linewidth}\input{figures/fig12-01}\end{minipage}\hfill
+  \begin{minipage}[b]{.75\linewidth}
+    \figcaption{12-1}{The six ways in which three \emph{distinguishable} particles $A$, $B$, and $C$ can be permuted to occupy the three degenerate quantum states of energy $\epsilon_i$.}
+  \end{minipage}
+\end{figure}
+\begin{equation}
+\left.\begin{gathered}
+\text{No.\ of ways that $N_i$ \emph{indistinguishable}}\\
+\text{quasi-independent particles can be}\\
+\text{distributed among $\gdeg_i$ quantum states}
+\end{gathered}\right\} = \frac{\gdeg_i^{N_i}}{N_i!}.
+\eqn{12.4}
+\end{equation}
+
+It should be pointed out that the $N$ indistinguishable, quasi-independent particles were assumed to be contained within a cubical box only for the sake of simplicity. A rectangular box with three different dimensions could easily have been chosen, and Eq.~\er{12.4} would be unchanged.
+
+% Source PDF 333
+\sect{Equilibrium Distribution}
+\origpage{311}%
+
+We have seen that, in the case of an ideal gas, there are many quantum states corresponding to the same energy level and that the degeneracy $\gdeg_i$ of each level is much larger than the number of particles which would be found in any one level at any one time. The specification, at any one moment, that there are
+\[
+\begin{array}{l@{}l@{}l}
+N_1\text{ particles in } & \text{energy level }\epsilon_1\text{ with } & \text{degeneracy }\gdeg_i\\[.6ex]
+N_2\text{ particles in } & \text{energy level }\epsilon_2\text{ with } & \text{degeneracy }\gdeg_i\\
+\;\,\vdots & \hspace{5.2em}\vdots & \hspace{4.9em}\vdots\\[.6ex]
+N_i\text{ particles in } & \text{energy level }\epsilon_i\text{ with } & \text{degeneracy }\gdeg_i\\
+\;\,\vdots & \hspace{5.2em}\vdots & \hspace{4.9em}\vdots
+\end{array}
+\]
+in a container of volume $V$,\ednote{In the first two lines of the list the degeneracies are printed $\gdeg_i$; $\gdeg_1$ and $\gdeg_2$ are meant, as in Eq.~(12.5).} when the gas has a total number of particles $N$ and an energy $U$, is a description of a \emph{macrostate} of the gas. The number of ways $\Omega$ in which this macrostate may be achieved is given by a product of terms of the type of Eq.~\er{12.4}, or
+\begin{equation}
+\boxed{\;\Omega = \frac{\gdeg_1^{N_1}}{N_1!}\,\frac{\gdeg_2^{N_2}}{N_2!}{\cdots}.\;}
+\eqn{12.5}
+\end{equation}
+The quantity $\Omega$ is called the \emph{thermodynamic probability} of the particular macrostate. Another name for this quantity is the \emph{number of accessible microstates.} Whatever its name, the larger $\Omega$ is, the greater the probability of finding the system of $N$ particles in this state. It is assumed that, if $V$, $N$, and $U$ are kept constant, \emph{the equilibrium state of the gas will correspond to that macrostate in which $\Omega$ is a maximum.} To find the equilibrium populations of the energy levels, therefore, we look for the values of the individual $N$'s that render $\Omega$ (or, in anticipation of further results, $\ln\Omega$) a maximum.
+
+Since $\ln\Omega$ contains factorials of large numbers, it is convenient to use Stirling's approximation, which may be derived in the following way: the natural logarithm of $x$ factorial is
+\[
+\ln(x!) = \ln 2 + \ln 3 + \cdots + \ln x.
+\]
+If we draw a series of steps on a diagram, as shown in Fig.~\fr{12-2}, where the integers are plotted along the $x$-axis and $\ln x$ along the $y$-axis, the area under each step is exactly equal to the natural logarithm, since the width of each step equals unity. The area under the steps from $x = 1$ to $x = x$ is, therefore, $\ln(x!)$.
+% Source PDF 334
+\origpage{312}%
+\begin{figure}[tp]
+  \centering
+  \input{figures/fig12-02}
+  \figcaption{12-2}{The area under the dashed curve approximates the area under the steps ($\ln 2 + \ln 3 + \ln 4 + \cdots + \ln x$), when $x$ is large.}
+\end{figure}
+When $x$ is large, we may replace the steps by a smooth curve, shown as a dashed curve in Fig.~\fr{12-2}; therefore, approximately, when $x$ is large,
+\[
+\ln(x!) \approx \int_1^x \ln x\,dx.
+\]
+Integrating by parts, we get
+\[
+\ln(x!) \approx x\ln x - x + 1.
+\]
+Then, if we neglect 1 compared with $x$,
+\begin{equation}
+\boxed{\;\ln(x!) \approx x\ln x - x.\;}
+\eqn{12.6}
+\end{equation}
+This formula is \emph{Stirling's approximation.}
+
+Using Stirling's approximation in Eq.~\er{12.5}, we get for $\ln\Omega$,
+\begin{flalign*}
+&& \ln\Omega &= N_1\ln\gdeg_i - N_1\ln N_1 + N_1 + N_2\ln\gdeg_2 - N_2\ln N_2 + N_2 + \cdots &&\\
+&& &= \sum N_i\ln\gdeg_i - \sum N_i\ln N_i + \sum N_i, &&\\
+&\text{or}\phantom{(12.7)} & \ln\Omega &= \sum N_i\ln\frac{\gdeg_i}{N_i} + N, && \phantom{\text{or}}\eqn{12.7}
+\end{flalign*}
+where we have used the fact that $\sum N_i = N$.\ednote{In the first line of the preceding equation, $N_1\ln\gdeg_i$ is a misprint for $N_1\ln\gdeg_1$.} Our problem now is to render $\ln\Omega$ a maximum, subject to the conditions that
+\begin{flalign*}
+&& \sum N_i &= N = \text{const.}, && \eqn{12.8}\\
+&\text{and}\phantom{(12.9)} & \sum N_i\epsilon_i &= U = \text{const.} && \phantom{\text{and}}\eqn{12.9}
+\end{flalign*}
+
+% Source PDF 335
+\origpage{313}%
+Before we proceed to solve this problem by the method of Lagrangian multipliers, it is important to bear in mind that the $\epsilon$'s and $\gdeg$'s are constants. The only variables are the populations $N_i$ of the energy levels with the condition $\sum N_i = N$ is constant.
+
+Since $dN = 0$, the differential of $\ln\Omega$ is
+\begin{align*}
+d\ln\Omega &= \sum d\left(N_i\ln\frac{\gdeg_i}{N_i}\right) = \sum\ln\frac{\gdeg_i}{N_i}\,dN_i + \sum\frac{N_i^2}{\gdeg_i}\left(-\frac{\gdeg_i}{N_i^2}\right)dN_i\\
+&= \sum\ln\frac{\gdeg_i}{N_i}\,dN_i - d\sum N_i\\
+&= \sum\ln\frac{\gdeg_i}{N_i}\,dN_i. \eqn{12.10}
+\end{align*}
+Setting the differential of $\ln\Omega$ equal to zero in Eq.~\er{12.10}, in order to maximize the thermodynamic probability, and taking the differential of Eqs.~\er{12.8} and~\er{12.9}, we get
+\begin{flalign*}
+&& \ln\frac{\gdeg_i}{N_1}\,dN_1 + {}&\ln\frac{\gdeg_2}{N_2}\,dN_2 + \cdots + \ln\frac{\gdeg_i}{N_i}\,dN_i + \cdots = 0, &&\\
+&&  dN_1 + {}&\hphantom{\ln\frac{\gdeg_2}{N_2}}\,dN_2 + \cdots + \hphantom{\ln\frac{\gdeg_i}{N_i}}\,dN_i + \cdots = 0, &&\\
+&\text{and} & \epsilon_1\,dN_1 + {}&\hphantom{\ln\frac{\gdeg_2}{N_2}}\mathllap{\epsilon_2}\,dN_2 + \cdots + \hphantom{\ln\frac{\gdeg_i}{N_i}}\mathllap{\epsilon_i}\,dN_i + \cdots = 0. && \phantom{\text{and}}
+\end{flalign*}
+Multiplying the second equation by $\ln\lambda$ and the third by $-\beta$,\ednote{In the first equation, $\gdeg_i/N_1$ is a misprint for $\gdeg_1/N_1$; it is printed correctly below.} where $\ln\lambda$ and $-\beta$ are Lagrangian multipliers (see Appendix~\apr{B}), we get, for the three equations above,
+\begin{flalign*}
+&& \ln\frac{\gdeg_1}{N_1}\,dN_1 + {}&\ln\frac{\gdeg_2}{N_2}\,dN_2 + \cdots + \ln\frac{\gdeg_i}{N_i}\,dN_i + \cdots = 0, &&\\
+&& \ln\lambda\, dN_1 + {}&\hphantom{\ln\frac{\gdeg_2}{N_2}}\mathllap{\ln\lambda}\,dN_2 + \cdots + \hphantom{\ln\frac{\gdeg_i}{N_i}}\mathllap{\ln\lambda}\,dN_i + \cdots = 0, &&\\
+&\text{and} & -\beta\epsilon_1\,dN_1 - {}&\hphantom{\ln\frac{\gdeg_2}{N_2}}\mathllap{\beta\epsilon_2}\,dN_2 - \cdots - \hphantom{\ln\frac{\gdeg_i}{N_i}}\mathllap{\beta\epsilon_i}\,dN_i - \cdots = 0. && \phantom{\text{and}}
+\end{flalign*}
+If we add these equations, the coefficient of each $dN$ must equal zero, since the $dN_i$ can take any arbitrary value independently of any other $dN_j$. Taking the $i$th term,
+\begin{flalign*}
+&& \ln\frac{\gdeg_i}{N_i} + \ln\lambda - \beta\epsilon_i &= 0, &&\\
+&\text{or} & \ln\frac{N_i}{\gdeg_i} - \ln\lambda &= -\beta\epsilon_i, &&\\
+&\text{or}\phantom{(12.11)} & N_i &= \lambda\gdeg_i e^{-\beta\epsilon_i}. && \phantom{\text{or}}\eqn{12.11}
+\end{flalign*}
+The population $N_i$ of any energy level at equilibrium is, therefore, seen to be proportional to the degeneracy $\gdeg_i$ of the level and to vary exponentially with the energy of the level $\epsilon_i$.
+
+The next step is to determine the physical significance of the Lagrangian multipliers $\lambda$ and $\beta$.
+
+% Source PDF 336
+\sect{Significance of Lagrangian Multipliers \tmath{\lambda}{λ} and \tmath{\beta}{β}}
+\origpage{314}%
+
+The population $N_i$ of the $i$th energy level $\epsilon_i$ is given by
+\[
+N_i = \lambda\gdeg_i e^{-\beta\epsilon_i}.
+\]
+Summing over all the energy levels, we get
+\[
+\sum N_i = \lambda\sum\gdeg_i e^{-\beta\epsilon_i}
+\]
+\wordeqn{and}{12.12}{\lambda = \frac{N}{\sum\gdeg_i e^{-\beta\epsilon_i}}.}
+The sum in the denominator plays a fundamental role in statistical mechanics. It was first introduced by Boltzmann, who called it the \emph{Zustandsumme}, or ``sum over states.'' We retain the first letter of \emph{Zustandsumme} as a mathematical symbol, but the accepted English expression for this sum is the \emph{partition function.} Thus,
+\begin{equation}
+Z = \sum\gdeg_i e^{-\beta\epsilon_i},
+\eqn{12.13}
+\end{equation}
+and the Lagrangian multiplier $\lambda$ becomes
+\begin{equation}
+\lambda = \frac{N}{Z}.
+\eqn{12.14}
+\end{equation}
+Substituting this result into Eq.~\er{12.11}, we get, for the population $N_i$ of the $i$th energy level,
+\begin{equation}
+N_i = N\,\frac{\gdeg_i e^{-\beta\epsilon_i}}{Z}.
+\eqn{12.15}
+\end{equation}
+It will be shown later that $Z$ is proportional to the volume of the container.
+
+Since the properties of a gas depend on temperature as well as on volume, one would expect a relation between $\beta$ and the temperature. To introduce the concept of temperature into statistical mechanics, we must go back to the fundamental idea of thermal equilibrium between two systems. Consequently, let us consider a thermally insulated composite system consisting of two samples of ideal monatomic gas separated by a diathermic wall, as shown in Fig.~\fr{12-3}. Such a closed isothermal system is known as a \emph{canonical ensemble} in statistical mechanics; the conditions for the canonical ensemble are the same as for the Helmholtz function $A$ depicted in Fig.~\fr{11-3}(\emph{e}).\ednote{As printed; Fig.~\fr{11-13}(\emph{e}) is meant.} For the sample of gas in the second chamber, the symbols expressing energy levels, populations, etc., are distinguished from the first sample with a circumflex. The thermodynamic probability $\Omega$ of the composite system is the product of the separate thermodynamic probabilities, so that the logarithm of $\Omega$ is
+\[
+\ln\Omega = \sum N_i\ln\frac{\gdeg_i}{N_i} + N + \sum\hat N_j\ln\frac{\hat{\gdeg}_j}{\hat N_j} + \hat N.
+\]
+% Source PDF 337
+\origpage{315}%
+\begin{figure}[tp]
+  \centering
+  \input{figures/fig12-03}
+  \figcaption{12-3}{An isolated composite system of two samples of ideal monatomic gas separated by a diathermic wall. The total internal energy is constant.}
+\end{figure}%
+Each sample has a constant number of particles, so that
+\begin{flalign*}
+&& \sum N_i &= N = \text{const.} &&\\
+&\text{and} & \sum\hat N_j &= \hat N = \text{const.}; && \phantom{\text{and}}
+\end{flalign*}
+but the internal energy of each sample is \emph{not constant} because the samples can exchange heat through the diathermic wall in order to maintain the composite system at the same temperature. However, the total internal energy of the \emph{composite} system is constant; thus,
+\[
+\sum N_i\epsilon_i + \sum\hat N_j\hat\epsilon_j = U = \text{const.}
+\]
+
+To find equilibrium conditions that maximize the thermodynamic probability, we proceed as before, using the method of Lagrangian multipliers to obtain four equations instead of three:
+\begin{flalign*}
+&& \sum\ln\frac{\gdeg_i}{N_i}\,dN_i + {}&\sum\ln\frac{\hat{\gdeg}_j}{\hat N_j}\,d\hat N_j = 0, &&\\
+&& \mathrlap{\ln\lambda\sum dN_i}\hphantom{\sum\ln\frac{\gdeg_i}{N_i}\,dN_i + {}}&\hphantom{\sum\ln\frac{\hat{\gdeg}_j}{\hat N_j}\,d\hat N_j} = 0, &&\\
+&& &\hphantom{\sum\ln\frac{\hat{\gdeg}_j}{\hat N_j}\,d\hat N_j}\mathllap{\ln\hat\lambda\sum d\hat N_j} = 0, &&\\
+&\text{and} & -\beta\sum\epsilon_i\,dN_i - {}&\hphantom{\sum\ln\frac{\hat{\gdeg}_j}{\hat N_j}\,d\hat N_j}\mathllap{\beta\sum\hat\epsilon_j\,d\hat N_j} = 0. && \phantom{\text{and}}
+\end{flalign*}
+Adding and setting each coefficient of $dN_i$ and $d\hat N_j$ equal to zero, we get \emph{two} sets of equations,
+\begin{flalign*}
+&& N_i &= \lambda\gdeg_i e^{-\beta\epsilon_i} &&\\
+&\text{and} & \hat N_j &= \hat\lambda\hat{\gdeg}_j e^{-\beta\hat\epsilon_j}, && \phantom{\text{and}}
+\end{flalign*}
+where all quantities are different, \emph{except} $\beta$. When two systems separated by a diathermic wall come to equilibrium, the temperatures are the same and the $\beta$'s are the same. The conclusion that $\beta$ is connected with the temperature is inescapable.
+
+It was shown in Chap.~\chr{8} that the entropy of an isolated system increases when the system undergoes a spontaneous, irreversible process. At the
+% Source PDF 338
+\origpage{316}%
+conclusion of such a process, when equilibrium is reached, the entropy has the maximum value consistent with its internal energy and volume. The thermodynamic probability also increases and approaches a maximum as equilibrium is approached. Therefore, we look for some correlation between $S$ and $\Omega$. Consider two similar systems $A$ and $B$ in thermal contact --- one with entropy $S_A$ and thermodynamic probability $\Omega_A$, the other with values $S_B$ and $\Omega_B$. Since entropy is an extensive variable, the total entropy of the composite system is the sum
+\[
+S = S_A + S_B.
+\]
+The thermodynamic probability, however, is the product, or
+\[
+\Omega = \Omega_A\cdot\Omega_B.
+\]
+If we let the entropy be a function of the thermodynamic probability, that is
+\[
+S = f(\Omega),
+\]
+then the function of the product of the thermodynamic probabilities must equal the sum of the function of each probability,
+\[
+f(\Omega_A\Omega_B) = f(\Omega_A) + f(\Omega_B).
+\]
+The only function that satisfies this relation is the logarithm, which explains the reason for introducing $\ln\Omega$ following Eq.~\er{12.5}. Introducing an arbitrary constant $k'$, we may write for the entropy,
+\begin{equation}
+\boxed{\;S = k'\ln\Omega\;}
+\eqn{12.16}
+\end{equation}
+for the relation between entropy and thermodynamic probability.
+
+The first law of thermodynamics applied to any infinitesimal process of a hydrostatic system is
+\[
+\dbar Q = dU + P\,dV.
+\]
+If the process takes place between two neighboring equilibrium states, it may be performed reversibly, in which case $\dbar Q = T\,dS$, and
+\[
+dU = -P\,dV + T\,dS.
+\]
+If we now specify that the reversible process takes place at constant $V$, we have the important \emph{link between thermodynamics and statistical mechanics}:
+\begin{equation}
+\boxed{\;\frac{1}{T} = \pdc{S}{U}{V}.\;}
+\eqn{12.17}
+\end{equation}
+Since both $S$ and $U$ may be calculated by statistical mechanics, \emph{the derivative $(\partial S/\partial U)_V$ gives the reciprocal of the Kelvin temperature. This is the way in which the macroscopic concept of temperature is introduced into statistical mechanics.}
+
+% Source PDF 339
+\origpage{317}%
+In employing the method of Lagrangian multipliers to find the equilibrium values of the energy-level populations [Eqs.~\er{12.10} and~\er{12.11}], we found that
+\begin{flalign*}
+&& d\ln\Omega &= \sum\ln\frac{\gdeg_i}{N_i}\,dN_i, &&\\
+&\text{and} & \ln\frac{\gdeg_i}{N_i} &= \beta\epsilon_i - \ln\lambda. &&\\
+&\text{Therefore,} & d\ln\Omega &= \sum\beta\epsilon_i\,dN_i - \ln\lambda\sum dN_i &&\\
+&\phantom{\text{Therefore,}(12.18)} & &= \beta\,d\sum\epsilon_i N_i - \ln\lambda\,d\sum N_i. && \phantom{\text{Therefore,}}\eqn{12.18}
+\end{flalign*}
+
+For a closed system, $d\sum N_i = 0$ and $\sum N_i\epsilon_i$ is just $U$ by Eq.~\er{12.9}, yielding
+\[
+d\ln\Omega = \beta\,dU,
+\]
+where $U$ is the total internal energy of the system. Therefore, for constant volume,
+\[
+\beta = \left(\frac{d\ln\Omega}{dU}\right)_{\!V} = \frac{1}{k'}\,\frac{d}{dU}(k'\ln\Omega)_V = \frac{1}{k'}\pdc{S}{U}{V}.
+\]
+Since $(\partial S/\partial U)_V = 1/T$, we get the beautiful result
+\begin{equation}
+\boxed{\;\beta = \frac{1}{k'T}.\;}
+\eqn{12.19}
+\end{equation}
+When the actual values of the $\epsilon$'s appropriate to an ideal gas are introduced, it will be seen that $k'$ is none other than Boltzmann's constant $k$.
+
+\sect{Partition Function for Canonical Ensemble}
+
+We have seen that the population $N_i$ of the $i$th energy level is
+\[
+N_i = \lambda\gdeg_i e^{-\beta\epsilon_i}.
+\]
+Substituting $1/k'T$ for $\beta$ and $N/Z$ for $\lambda$, we get
+\begin{equation}
+\boxed{\;N_i = \frac{N}{Z}\,\gdeg_i e^{-\epsilon_i/k'T},\;}
+\eqn{12.20}
+\end{equation}
+\wordeqn{where}{12.21}{\boxed{\;Z(V, T) = \sum\gdeg_i e^{-\epsilon_i/k'T}.\;}}
+
+The partition function $Z$ contains the heart of the statistical information about the particles of the closed system. From Eq.~\er{12.21}, it is seen that the partition function $Z$ is an explicit function of temperature $T$ and an implicit
+% Source PDF 340
+\origpage{318}%
+function of volume $V$ [see Eq.~\er{12.2}]. The partition function $Z(V, T)$ for this system, the canonical ensemble, is the statistical mechanical analog of the Helmholtz function $A(V, T)$. It is worthwhile expressing other properties of the system, such as $U$, $S$, and $P$, in terms of $Z$. If we differentiate $Z$ with respect to $T$, holding $V$ constant, we get
+\begin{align*}
+\pdc{Z}{T}{V} &= \sum\gdeg_i\left(\frac{\epsilon_i}{k'T^2}\right)e^{-\epsilon_i/k'T}\\
+&= \frac{1}{k'T^2}\sum\epsilon_i\gdeg_i e^{-\epsilon_i/k'T}\\
+&= \frac{Z}{Nk'T^2}\sum\epsilon_i N_i\\
+&= \frac{ZU}{Nk'T^2}.
+\end{align*}
+It follows that
+\begin{equation}
+\boxed{\;U = Nk'T^2\pdc{\ln Z}{T}{V},\;}
+\eqn{12.22}
+\end{equation}
+and $U$ may be calculated once $\ln Z$ is known as a function of $T$ and $V$. Also,
+\[
+S = k'\ln\Omega,
+\]
+where, according to Eq.~\er{12.7},
+\[
+\ln\Omega = \sum N_i\ln\frac{\gdeg_i}{N_i} + N.
+\]
+\wordeq{Hence,}{S = -k'\sum N_i\ln\frac{N_i}{\gdeg_i} + k'N.}
+Substituting for $N_i/\gdeg_i$ the value given in Eq.~\er{12.20}, we get
+\[
+S = -k'\sum N_i\left(\ln\frac{N}{Z} - \frac{\epsilon_i}{k'T}\right) + k'N,
+\]
+\wordeqn{and, finally,}{12.23}{\boxed{\;S = Nk'\ln\frac{Z}{N} + \frac{U}{T} + Nk',\;}}
+which provides us with a method of calculating $S$ once $\ln Z$ is known.
+
+The Helmholtz function $A$ can also be evaluated in terms of the partition function $Z$ using $S$ from Eq.~\er{12.23}. Since
+\begin{flalign*}
+&& A &= U - TS, &&\\
+&\text{then} & A &= U - T\left(Nk'\ln\frac{Z}{N} + \frac{U}{T} + Nk'\right) && \phantom{\text{then}}\\
+&& &= -k'T(N\ln Z - N\ln N + N); &&
+\end{flalign*}
+% Source PDF 341
+\origpage{319}%
+\wordeqn{therefore,}{12.24}{\boxed{\;A = -k'T(N\ln Z - \ln N!).\;}}
+
+One more useful equation is the relation between pressure and the partition function. Since
+\begin{align*}
+dA &= dU - T\,dS - S\,dT\\
+&= -P\,dV - S\,dT,
+\end{align*}
+it follows that
+\[
+P = -\pdc{A}{V}{T}.
+\]
+Substituting the value for $A$ given in Eq.~\er{12.24}, we obtain
+\begin{equation}
+\boxed{\;P = Nk'T\pdc{\ln Z}{V}{T},\;}
+\eqn{12.25}
+\end{equation}
+so that again the pressure may be calculated once $\ln Z$ is known as a function of $T$ and $V$.
+
+This is the advantage of statistical mechanics. It provides us with a simple set of rules for obtaining the properties of a system of weakly interacting particles in a closed isothermal container:
+\begin{enumerate}
+\item Use quantum mechanics to find the $\epsilon$ values of the quantum states.
+\item Find the partition function $Z$ in terms of $T$ and $V$.
+\item Calculate the internal energy by differentiating $\ln Z$ with respect to $T$.
+\item Calculate the pressure by differentiating $\ln Z$ with respect to $V$.
+\item Calculate the entropy from $Z$ and $U$.
+\item Calculate the Helmholtz function $A$ directly from $\ln Z$.
+\end{enumerate}
+The Helmholtz function calculated from the theoretical partition function can be compared with the Helmholtz function obtained from experimental data for a real substance. In this way, the validity of the assumptions made in calculating the partition function can be tested.
+
+\sect{Partition Function of an Ideal Monatomic Gas}
+
+To apply the rules laid down in the preceding section to an ideal gas, we must first calculate the appropriate partition function. This was defined to be
+\[
+Z = \sum_{\text{levels}}\gdeg_i e^{-\epsilon_i/k'T},
+\]
+where the summation was over all the energy levels. Exactly the same result is obtained if we sum the expression
+% Source PDF 342
+\origpage{320}%
+\[
+Z = \sum_{\text{states}} e^{-\epsilon_j/k'T}
+\]
+over all quantum states. We at first take into account only the kinetic energy of translation of the particles confined to an adiabatic rectangular box whose $x$, $y$, and $z$ sides are, respectively, $a$, $b$, and $c$, which could be changed, thereby changing the volume. The energy of any quantum state $j$ is given by Eq.~\er{12.1} as
+\[
+\epsilon_j = \frac{h^2}{8m}\left(\frac{n_x^2}{a^2} + \frac{n_y^2}{b^2} + \frac{n_z^2}{c^2}\right),
+\]
+where $n_x$, $n_y$, $n_z$ are quantum numbers specifying the various quantum states. The partition function, therefore, is a threefold sum: thus,
+\[
+Z = \sum_{n_x=1}^{\infty}\sum_{n_y=1}^{\infty}\sum_{n_z=1}^{\infty} e^{-(h^2/8mk'T)(n_x^2/a^2 + n_y^2/b^2 + n_z^2/c^2)},
+\]
+\wordeq{or}{Z = \sum_{n_x=1}^{\infty} e^{-(h^2/8mk'T)(n_x^2/a^2)}\sum_{n_y=1}^{\infty} e^{-(h^2/8mk'T)(n_y^2/b^2)}\sum_{n_z=1}^{\infty} e^{-(h^2/8mk'T)(n_z^2/c^2)}.}
+Since the values of $n_x$, $n_y$, and $n_z$ that give rise to appreciable values of the energy are very large, and since a change of $n_x$ or $n_y$ or $n_z$ by unity produces a change of energy that is exceedingly small, no error is introduced by replacing each sum with an integral and by writing
+\begin{gather*}
+Z = \left[\int_0^{\infty} e^{-(h^2/8mk'T)(n_x^2/a^2)}\,dn_x\right]\left[\int_0^{\infty} e^{-(h^2/8mk'T)(n_y^2/b^2)}\,dn_y\right]\times\\
+\left[\int_0^{\infty} e^{-(h^2/8mk'T)(n_z^2/c^2)}\,dn_z\right].
+\end{gather*}
+Each integral is of the type (see Appendix~\apr{C})
+\[
+\int_0^{\infty} e^{-ax^2}\,dx = \tfrac12\sqrt{\frac{\pi}{a}}.
+\]
+\wordeq{Therefore,}{Z = \left(\frac{a}{2}\sqrt{\frac{8\pi mk'T}{h^2}}\right)\left(\frac{b}{2}\sqrt{\frac{8\pi mk'T}{h^2}}\right)\left(\frac{c}{2}\sqrt{\frac{8\pi mk'T}{h^2}}\right);}
+and since $abc = V$, the partition function for an ideal monatomic gas is given by
+\begin{equation}
+Z(V, T) = V\left(\frac{2\pi mk'T}{h^2}\right)^{3/2}.
+\eqn{12.26}
+\end{equation}
+\wordeqn{Thus,}{12.27}{\boxed{\;\ln Z(V, T) = \ln V + \tfrac32\ln T + \tfrac32\ln\left(\frac{2\pi mk'}{h^2}\right).\;}}
+
+% Source PDF 343
+\origpage{321}%
+1. \emph{Pressure of an ideal monatomic gas.} From Eq.~\er{12.25},
+\begin{align*}
+P &= Nk'T\pdc{\ln Z}{V}{T}\\
+&= Nk'T\left(\frac{1}{V}\right)\\
+&= \frac{N}{V}k'T. \eqn{12.28}
+\end{align*}
+Comparing this result with the expression for the pressure $P = NkT/V$ obtained with the kinetic theory of gases, given in Eq.~\er{5.30}, where $k$ is Boltzmann's constant, we see that the arbitrary constant $k'$ introduced in the equation $S = k'\ln\Omega$ is none other than the Boltzmann constant, or
+\begin{equation}
+\boxed{\;k' = k = \frac{R}{N_{\mathrm A}},\;}
+\eqn{12.29}
+\end{equation}
+where $N_{\mathrm A}$ is Avogadro's number.
+
+2. \emph{Internal energy of an ideal monatomic gas.} From Eq.~\er{12.22},
+\begin{align*}
+U &= NkT^2\pdc{\ln Z}{T}{V}\\
+&= NkT^2\left(\frac{3}{2T}\right)\\
+&= \tfrac32 NkT. \eqn{12.30}
+\end{align*}
+This is exactly the same result that was obtained by the kinetic theory of gases for a monatomic ideal gas and shows that, when particles each having three translational degrees of freedom come to statistical equilibrium, the energy per particle equals $\tfrac32 kT$.
+
+3. \emph{Entropy of an ideal monatomic gas.} From Eq.~\er{12.23},
+\begin{align*}
+S &= Nk\ln\frac{Z}{N} + \frac{U}{T} + Nk\\
+&= Nk\left[\ln\frac{V}{N} + \tfrac32\ln T + \ln\left(\frac{2\pi mk}{h^2}\right)^{3/2}\right] + \tfrac32 Nk + Nk\\
+&= Nk\left[\tfrac32\ln T + \ln\frac{V}{N} + \ln\left(\frac{2\pi mk}{h^2}\right)^{3/2} + \tfrac52\right].
+\end{align*}
+If we take 1\,mol of gas, then $N = N_{\mathrm A}$ and $N_{\mathrm A}k = R$. Therefore,
+\begin{equation}
+s = c_V\ln T + R\ln v + R\ln\frac{(2\pi mk/h^2)^{3/2}}{N_{\mathrm A}} + \tfrac52 R.
+\eqn{12.31}
+\end{equation}
+The expression is to be compared with Eq.~\er{8.9}, for constant $C_V$ and molar quantities, namely,
+% Source PDF 344
+\origpage{322}%
+\[
+s = c_V\ln T + R\ln v + s_0,
+\]
+and we see that not only were we able to arrive at this equation by the methods of statistical mechanics, but also we were able to calculate the constant $s_0$. Equation~\er{12.31}, which was first obtained by Sackur and Tetrode, usually bears their names.
+
+\sect{Equipartition of Energy}
+
+Both kinetic theory and statistical mechanics, when applied to the molecules of an ideal gas (each having three translational degrees of freedom), yield the result that, at equilibrium, the energy per particle associated with each degree of translational freedom is $\tfrac12 kT$. The methods of kinetic theory could not be applied to rotational and vibrational degrees of freedom, but the simple statistical method just developed is capable of dealing with all types of molecular energy, not just translational kinetic energy.
+
+The property of the partition function which makes it so useful is that, whenever the energy of a molecule is expressed as a sum of independent terms each referring to a different degree of freedom,\ednote{The third term of the sum that follows is printed $e'''$; $\epsilon'''$ is meant.}
+\begin{flalign*}
+&& \epsilon &= \epsilon' + \epsilon'' + e''' + {\cdots}; &&\\
+&\text{then,} & Z &= \sum e^{-\epsilon/kT} = \sum e^{-(\epsilon' + \epsilon'' + \epsilon''' + \cdots)/kT} &&\\
+&& &= \sum e^{-\epsilon'/kT}\sum e^{-\epsilon''/kT}\sum e^{-\epsilon'''/kT}\cdots &&\\
+&\phantom{\text{then,}(12.32)} & &= Z'Z''Z'''{\cdots}. && \phantom{\text{then,}}\eqn{12.32}
+\end{flalign*}
+
+If the various types of energy are calculated with classical physics, it is a simple matter to derive the \emph{classical} principle of the equipartition of energy. We take Eq.~\er{12.22}, namely,
+\[
+U = NkT^2\pdc{\ln Z}{T}{V},
+\]
+and rewrite it thus:
+\begin{align*}
+\langle\epsilon\rangle = \frac{U}{N} &= -\left[\frac{\partial\ln Z}{\partial(1/kT)}\right]_V\\
+&= -\pdc{\ln Z}{\beta}{V}.
+\end{align*}
+
+Suppose $\epsilon$ to consist of terms representing translational kinetic energy of the type $\tfrac12 mw^2$, those representing rotational kinetic energy of the type $\tfrac12 I\omega^2$, those representing vibrational energy $\tfrac12 m\dot\xi^2 + \tfrac12 k\xi^2$, etc. All these forms of energy are expressed as squared terms of the type $b_i p_i^2$. Let there be $f$ such terms, or
+% Source PDF 345
+\origpage{323}%
+\[
+\epsilon = b_1p_1^2 + b_2p_2^2 + \cdots + b_fp_f^2.
+\]
+Then, since the partition function is the product of the separate partition functions,
+\[
+Z = \int_0^{\infty} e^{-\beta b_1p_1^2}\,dp_1\int_0^{\infty} e^{-\beta b_2p_2^2}\,dp_2\cdots\int_0^{\infty} e^{-\beta b_fp_f^2}\,dp_f.
+\]
+\wordeq{Let}{y_i = \beta^{1/2}p_i \qquad\text{and}\qquad dy = \beta^{1/2}\,dp_i;}
+\begin{flalign*}
+&\text{then} & \int_0^{\infty} e^{-\beta b_ip_i^2}\,dp_i &= \int_0^{\infty} e^{-\beta b_iy_i^2/\beta}\,dy_i/\beta^{1/2} && \phantom{\text{then}}\\
+&& &= \beta^{-1/2}\int_0^{\infty} e^{-b_iy_i^2}\,dy_i &&\\
+&& &= \beta^{-1/2}K_i, &&
+\end{flalign*}
+where $K_i$ does \emph{not} contain $\beta$. The partition function now becomes
+\begin{align*}
+Z &= (\beta^{-1/2}K_1)(\beta^{-1/2}K_2)\cdots(\beta^{-1/2}K_f)\\
+&= \beta^{-f/2}K_1K_2\cdots K_f,
+\end{align*}
+where \emph{none of the $K$'s contains} $\beta$. Since $\langle\epsilon\rangle = -\partial[(\ln Z)/\partial\beta]_V$,
+\begin{align*}
+\langle\epsilon\rangle &= -\frac{\partial}{\partial\beta}\left(-\frac{f}{2}\ln\beta + \ln K_1 + \ln K_2 + \cdots + \ln K_f\right)_{\!V}\\
+&= \frac{f}{2\beta};
+\end{align*}
+and since $\beta = 1/kT$,
+\begin{equation}
+\boxed{\;\langle\epsilon\rangle = \frac{f}{2}kT.\;}
+\eqn{12.33}
+\end{equation}
+
+\emph{Therefore, it has been proposed that, when a large number of indistinguishable}, \textbf{quasi-independent} \emph{particles whose energy is expressed as the sum of squared terms come to equilibrium, the average internal energy per particle is $f$ times $\tfrac12 kT$.} This is the famous \emph{principle of the equipartition of energy.}
+
+A monatomic ideal gas has only three translational degrees of freedom; therefore, $N_{\mathrm A}$ atoms (1\,mol) will have a molar internal energy $u$ equal to
+\begin{flalign*}
+&& u &= N_{\mathrm A}(\tfrac32 kT) = \tfrac32 RT, &&\\
+&\text{and} & c_V &= \pdc{u}{T}{V} = \tfrac32 R. && \phantom{\text{and}}
+\end{flalign*}
+Since $c_P = c_V + R$, then $c_P = \tfrac52 R$ and $\gamma = \tfrac53$. These calculations are in agreement with the experimental results listed in Sec.~\sr{5.4}.
+
+The diatomic gases H$_2$, D$_2$, O$_2$, N$_2$, NO, and CO, in the neighborhood of \emph{room temperature}, are dumbbell-shaped molecules with three translational
+% Source PDF 346
+\origpage{324}%
+degrees of freedom and two rotational degrees of freedom. With five degrees of freedom, the molar internal energy is
+\begin{flalign*}
+&& u &= \tfrac52 RT, &&\\
+&\text{and} & c_V &= \tfrac52 R, \qquad c_P = \tfrac72 R, \qquad\text{and}\qquad \gamma = \tfrac75, && \phantom{\text{and}}
+\end{flalign*}
+also in agreement with the results of Sec.~\sr{5.4}.
+
+According to our assumption that particles of gas are quasi-independent, the vibrational degrees of freedom of each atom in the molecule should have been included, which would have increased $c_P$ by $R$, thereby disagreeing with experiment. But, in the quantum mechanics of interacting particles, various degrees of freedom are, so to speak, turned on as the temperature increases, as shown in Fig.~\fr{5-4} for hydrogen gas. At room temperature, only the translational and rotational degrees of freedom are activated; well above 1000\,K, the vibrational degrees of freedom are activated. When the principle of the equipartition of energy is applied to solids and liquids, the disagreement is still worse, and this principle must be abandoned in favor of including interactions between particles to calculate the partition function and, hence, the internal energy.
+
+\sect{Distribution of Speeds in an Ideal Monatomic Gas}
+
+Let us consider an ideal monatomic gas. If $w$ denotes the speed of an atom in an ideal gas consisting of $N$ atoms, it is often necessary to calculate the average speed $\langle w\rangle$ or the average square of the speed $\langle w^2\rangle$, where
+\begin{flalign*}
+&& \langle w\rangle &= \frac{1}{N}\int_0^{\infty} w\,dN_w, &&\\
+&\text{and} & \langle w^2\rangle &= \frac{1}{N}\int_0^{\infty} w^2\,dN_w, && \phantom{\text{and}}
+\end{flalign*}
+and $dN_w$ is the number of atoms with speeds between $w$ and $w + dw$. In order to evaluate these integrals, one must know the expression for $dN_w$ in terms of $w$ --- a relation known as the \emph{Maxwell's law of distribution of speeds} for particles (atoms or molecules) in a gas. In Maxwell's original derivation of this law, it was not necessary to use any physical laws governing the behavior of the particles when colliding with one another or with the wall. These physical laws are hidden within the fundamental assumption that, at or near equilibrium, the particles have no preferred direction of velocity and no preferred location within the container. Since these characteristics of random motion are the same as those involved in the simple treatment of statistical mechanics given in this chapter, we shall derive the Maxwell distribution law from statistical mechanics.
+
+% Source PDF 347
+\origpage{325}%
+We start with the equation expressing the equilibrium value of the number of atoms $N_\epsilon$ with energy $\epsilon$ (the equilibrium population of energy level $\epsilon$) given by Eq.~\er{12.20}, namely,
+\begin{equation}
+N_\epsilon = \frac{N}{Z}\,\gdeg_\epsilon e^{-\epsilon/kT},
+\tag{12.20}
+\end{equation}
+where $\gdeg_\epsilon$ is the number of quantum states available for atoms of energy $\epsilon$ (the degeneracy of the energy level $\epsilon$). These states correspond to positive integer values for each $n_x$, $n_y$, and $n_z$, according to Eq.~\er{12.1}, namely,
+\[
+n_x^2 + n_y^2 + n_z^2 = \frac{L^2}{h^2}8m\epsilon = r^2.
+\]
+In a three-dimensional Euclidian space with coordinates $n_x$, $n_y$, and $n_z$, each unit volume will contain one quantum state. Such a space is shown in Fig.~\fr{12-4}, where the space containing unit volume elements corresponding to the energy of a particle between $\epsilon$ and $\epsilon + d\epsilon$ lies between the positive octant of the spherical surface of radius $r = (L/h)(8m\epsilon)^{1/2}$ and the spherical surface of radius $r + dr$. The volume of this region is $d\gdeg_\epsilon$, where
+\begin{align*}
+d\gdeg_\epsilon &= \tfrac18(4\pi r^2\,dr)\\
+&= \tfrac18(4\pi)\left(\frac{L^2}{h^2}8m\epsilon\right)d\left[\frac{L}{h}(8m\epsilon)^{1/2}\right].
+\end{align*}
+\begin{figure}[tp]
+  \begin{minipage}[b]{.56\linewidth}\input{figures/fig12-04}\end{minipage}\hfill
+  \begin{minipage}[b]{.4\linewidth}
+    \figcaption{12-4}{Quantum number space. All particles contained in a cube of side $L$, whose energy lies between $\epsilon$ and $\epsilon + d\epsilon$, have quantum numbers lying within the spherical shell of inner radius $r$ and outer radius $r + dr$, where $r = (L/h)(8m\epsilon)^{1/2}$.}
+  \end{minipage}
+\end{figure}%
+% Source PDF 348
+\origpage{326}%
+Simplifying and setting $V = L^3$, we get
+\begin{equation}
+d\gdeg_\epsilon = \frac{2\pi V(2m)^{3/2}}{h^3}\,\epsilon^{1/2}\,d\epsilon.
+\eqn{12.34}
+\end{equation}
+
+The number of atoms $dN_\epsilon$ in the energy range between $\epsilon$ and $\epsilon + d\epsilon$ is clearly
+\begin{equation}
+dN_\epsilon = N\,\frac{d\gdeg_\epsilon}{Z}\,e^{-\epsilon/kT}.
+\eqn{12.35}
+\end{equation}
+
+We have shown in Eq.~\er{12.26} that the partition function of our ideal gas is
+\[
+Z = V\left(\frac{2\pi mkT}{h^2}\right)^{3/2}
+\]
+\wordeq{Hence,}{\frac{d\gdeg_\epsilon}{Z} = \frac{2}{\pi^{1/2}(kT)^{3/2}}\,\epsilon^{1/2}\,d\epsilon.}
+Substituting $d\gdeg_\epsilon/Z$ into Eq.~\er{12.35}, we get
+\[
+dN_\epsilon = \frac{2N}{\pi^{1/2}(kT)^{3/2}}\,\epsilon^{1/2}e^{-\epsilon/kT}\,d\epsilon.
+\]
+If the speed of an atom is $w$, then $\epsilon = \tfrac12 mw^2$, and
+\[
+dN_w = \frac{2N}{\pi^{1/2}(kT)^{3/2}}\left(\tfrac12 mw^2\right)^{1/2}mw\,dw\left(e^{-(1/2)mw^2/kT}\right).
+\]
+\wordeqn{Finally,}{12.36}{\boxed{\;\frac{dN_w}{dw} = \frac{2N}{\sqrt{2\pi}}\left(\frac{m}{kT}\right)^{3/2}w^2e^{-(1/2)mw^2/kT}.\;}}
+The expression on the right is the famous \emph{Maxwell's speed-distribution function} and is plotted in Fig.~\fr{12-5}. Figure~\fr{12-6} shows the function for three different temperatures. The higher the temperature, the wider is the spread of values of the speed.
+
+Maxwell's function for the distribution of speeds of the atoms of a gas has been experimentally verified directly as well as indirectly. One of the most convincing experiments was performed by Estermann, Simpson, and Stern in 1947, making use of the apparatus depicted schematically in Fig.~\fr{12-7}, in which atoms are deflected \emph{by gravity only}. Cesium atoms issue from a thin slit in an oven $O$ at the left of a long, highly evacuated chamber. Most of these atoms are stopped by the diaphragm $F$, and those which go through the slit constitute a narrow, almost horizontal beam. The slit $C$, called the \emph{collimating slit}, is halfway between $F$ and the detector $D$. The atoms are detected by the method of surface ionization, in which nearly every cesium atom striking a hot tungsten wire leaves the wire as a positive ion and is collected by a negatively
+% Source PDF 349
+\origpage{327}%
+\begin{figure}[tp]
+  \begin{minipage}[b]{.58\linewidth}\input{figures/fig12-05}\end{minipage}\hfill
+  \begin{minipage}[b]{.38\linewidth}
+    \figcaption{12-5}{Graph of Maxwell's speed-distribution function, where the speed $w_m$ is the most probable speed.}
+  \end{minipage}
+\end{figure}%
+\begin{figure}[tp]
+  \begin{minipage}[b]{.5\linewidth}\input{figures/fig12-06}\end{minipage}\hfill
+  \begin{minipage}[b]{.46\linewidth}
+    \figcaption{12-6}{Maxwell's speed-distribution function at various temperatures; $T_3 > T_2 > T_1$.}
+  \end{minipage}
+\end{figure}%
+\begin{figure}[tp]
+  \centering
+  \input{figures/fig12-07}
+  \figcaption{12-7}{Apparatus for measuring the deflection of an atomic beam by gravity. $O$, oven; $F$ and $C$, slits; $D$, detector.}
+\end{figure}%
+% Source PDF 350
+\origpage{328}%
+\begin{figure}[tp]
+  \centering
+  \input{figures/fig12-08}
+  \figcaption{12-8}{Distribution of speeds of cesium atoms in an atomic beam deflected by gravity. (The data points are experimental results of I. Estermann, O. C. Simpson, and O. Stern: \emph{Physical Review}, vol.~71, pp.~238--249, 1947. The smooth curve is Maxwell's function.)}
+\end{figure}%
+charged plate. The plate current is then a measure of the number of cesium atoms striking the detector wire per unit of time.
+
+A simple analysis of the parabolic paths of the atoms that pass through $F$ and $C$ provides a relation between the deflection $s$ and the speed $w$. The departure angle $\theta$ is practically zero. The experimental results are shown in Fig.~\fr{12-8}, where the smooth curve is a plot of Maxwell's function and the dots are experimental points.
+
+\sect{Statistical Interpretation of Work and Heat}
+
+We have been considering the statistical equilibrium of a large number $N$ of indistinguishable, quasi-independent particles in a cubical container of volume $V$. The container is a closed cylinder with a piston at one end, permitting variations in the volume. The energy levels $\epsilon_i$ of individual particles undergoing translational motion only were given by
+\[
+\epsilon_i = \frac{h^2}{8mL^2}(n_x^2 + n_y^2 + n_z^2).
+\]
+Since $L^3 = V$, then $L^2 = V^{2/3}$, and letting $B_i$ be the sum of the squares of the quantum numbers appropriate to the $i$th energy level, we get
+\[
+\epsilon_i = \frac{h}{8m}B_iV^{-2/3}.
+\]
+Given the set of quantum numbers that determines $B_i$,\ednote{In the preceding equation $h$ is a misprint for $h^2$; in the next one the denominator $2m$ is a misprint for $8m$. The differential is not affected.} we may say that the \emph{corresponding energy $\epsilon_i$ depends on volume only.} Taking the logarithm of $\epsilon_i$,
+% Source PDF 351
+\origpage{329}%
+\[
+\ln\epsilon_i = \ln\frac{h^2}{2m} + \ln B_i - \tfrac23\ln V.
+\]
+The effect of a small change of $V$ on $\epsilon$ is given by taking the differential of this equation; whence
+\begin{flalign*}
+&& \frac{d\epsilon_i}{\epsilon_i} &= -\tfrac23\,\frac{dV}{V}. &&\\
+&\text{Therefore,} & d\epsilon_i &= -\tfrac23\,\frac{\epsilon_i}{V}\,dV, &&\\
+&& N_id\epsilon_i &= -\tfrac23\,\frac{N\epsilon_i}{V}\,dV, &&\\
+&\text{and}\phantom{\text{Therefore,}} & \sum N_id\epsilon_i &= -\tfrac23\,\frac{U}{V}\,dV. && \phantom{\text{Theref}}\eqn{12.37}
+\end{flalign*}
+Now, it has been shown both by kinetic theory and by statistical mechanics\ednote{In the third of the preceding equations, $N\epsilon_i$ is a misprint for $N_i\epsilon_i$, as the summation in Eq.~(12.37) shows.} that the pressure of an ideal gas is given by
+\[
+P = \frac{NkT}{V}.
+\]
+Since the internal energy per particle is translational kinetic energy only, with three degrees of freedom,
+\[
+U = \tfrac32 NkT,
+\]
+it follows that
+\begin{equation}
+P = \tfrac23\,\frac{U}{V}.
+\eqn{12.38}
+\end{equation}
+Substituting this result into Eq.~\er{12.37}, we get
+\begin{equation}
+\sum N_id\epsilon_i = -P\,dV.
+\eqn{12.39}
+\end{equation}
+A change of volume, therefore, causes changes in the energy values of the energy levels, without producing changes in the populations of the levels. In other words, the performance of external work on a system changes \emph{only} the energy values of the energy levels.
+
+When the populations of particles $N_i$ change but the $\epsilon_i$ remain constant, we have from Eq.~\er{12.18},
+\[
+d\ln\Omega = \beta\sum\epsilon_i\,dN_i.
+\]
+Since $kd\ln\Omega = dS$, $k\beta\sum\epsilon_i\,dN_i = dS$, and setting $k\beta$ equal to $1/T$, we get, finally,
+\[
+\sum\epsilon_i\,dN_i = T\,dS.
+\]
+We see that a reversible heat transfer changes the populations of the energy levels \emph{without} changing the energy values of the levels themselves. Thus, the
+% Source PDF 352
+\origpage{330}%
+equation $dU = \sum N_i\,d\epsilon_i + \sum\epsilon_i\,dN_i$ expresses the first law of thermodynamics, with $\sum N_i\,d\epsilon_i = -P\,dV$ and $\sum\epsilon_i\,dN_i = T\,dS$.
+
+\sect{Entropy and Information}
+
+Whenever work or kinetic energy is dissipated within a system because of friction, viscosity, deformation, electric resistance, or magnetic hysteresis, the disorderly motions of molecules are increased. Whenever different substances are mixed or dissolved or diffused with one another, the spatial positions of the molecules constitute a more disorderly arrangement. Rocks crumble, iron rusts, some metals corrode, wood rots, leather disintegrates, paint peels, and people age. All these processes involve the transition from some sort of ``orderliness'' to a greater disorder. This transition is expressed in the language of classical thermodynamics by the statement that the entropy of the universe increases. Atomic disorder and entropy go together, and if we measure disorder by the number of ways a particular macrostate may be achieved, then the thermodynamic probability $\Omega$ is a measure of disorder. Thus, the equation $S = k\ln\Omega$ is the simple relation between entropy and disorder.
+
+The disordering of microscopic particles during irreversible processes arises from the fact that the motions of individual particles are free from the control of any human activity. However, it is intriguing to speculate on ways to control the particles. Suppose there were a small creature called \emph{Maxwell's demon}, who could control the particles. The demon was proposed by James Clerk Maxwell in 1871 as a challenge to the validity of the second law. The demon is an intelligent being who can supposedly operate a device in such a way that it \emph{reduces} the entropy of the universe, contrary to the second law. Suppose that the demon is situated in an isolated chamber consisting of two compartments connected by a gate that can be either opened or closed. Initially, one compartment is filled with particles and the other compartment is empty. The demon opens the gate only when fast particles approach, thus allowing the fast particles to collect in one compartment and the slow ones to remain in the other. The separation of mixed particles would result in the gas in one compartment becoming hotter and the gas in the other compartment becoming cooler, that is, heat transferred from a lower temperature to a higher temperature without the benefit of external work. This process violates Clausius' statement of the second law for refrigerators. Or, equivalently, the action of the demon would cause a transition from disorder to order in the gas, that is, a decrease in entropy, thus violating the mathematical expression for the second law. If the gate were left open and unattended by Maxwell's demon, then both fast and slow particles would pass through the gate and a separation of particles of different temperatures would not occur.
+
+Since the postulation of Maxwell's demon, there have been attempts to disprove the second law by proposing a perpetual motion machine of the
+% Source PDF 353
+\origpage{331}%
+second kind that incorporates the demon, but the attempts have generally failed. Szilard, in 1929, wrote about an ``intelligent being'' who was incorporated into a perpetual motion machine of the second kind. His intelligent being used a binary decision process, and attention was thereby focused on a fundamental amount of entropy, later known as ``information,'' which is another interpretation for the number of ways in which a particular macrostate may be achieved.
+
+Suppose that you are called upon to guess a person's first name. The number of choices of names of men and women is staggeringly large. With no hint or clue, the number of ways in which one can arrive at a name is very large, and the information at one's disposal is small. Suppose, now, that we are told that the person is a man. Immediately the number of choices of names is \emph{reduced}, whereas the information is \emph{increased.} Information is increased further if we are told that the man's name starts with H, for then the number of choices (or ways of picking a man's name) is reduced very greatly. It is clear that the \emph{fewer} the number of ways a particular situation or a particular state of a system may be achieved, the greater is the information.
+
+A convenient measure of the information $I$ conveyed when the number of choices is reduced from $\Omega_0$ to $\Omega_1$ is given by
+\[
+I = k\ln\frac{\Omega_0}{\Omega_1}.
+\]
+The more the reduction of entropy, the more the information. In other words, information can be defined as \emph{negentropy}. Since $k\ln\Omega$ is the entropy $S$, then
+\begin{flalign*}
+&& I &= S_0 - S_1, &&\\
+&\text{or} & S_1 &= S_0 - I, && \phantom{\text{or}}
+\end{flalign*}
+which can be interpreted to mean that the entropy of a system is reduced by the amount of information about the state of a system. In the words of Brillouin, ``Entropy measures the lack of information about the exact state of a system.''
+
+As an example of the connection between entropy and information, consider the isothermal compression of an ideal gas ($N$ atoms) from a volume $V_0$ to a volume $V_1$. We know that the reduction of entropy is equal to
+\[
+S_0 - S_1 = Nk\ln\frac{V_0}{V_1}.
+\]
+But, when we decrease the volume of the gas, we decrease the number of ways of achieving this state, because there are fewer microstates with position coordinates in the smaller volume. Before the compression, each atom is known to be in the volume $V_0$. The number of locations each atom could occupy is $V_0/\Delta V$, where $\Delta V$ is some arbitrary small volume. After the compression, each atom is to be found in volume $V_1$, with a smaller number of possible locations $V_1/\Delta V$. It follows that
+% Source PDF 354
+\origpage{332}%
+\[
+I = k\ln\frac{\Omega_0}{\Omega_1} = k\ln\frac{V_0/\Delta V}{V_1/\Delta V} = k\ln\frac{V_0}{V_1},
+\]
+and, for the entire gas of $N$ atoms,
+\[
+I = Nk\ln\frac{V_0}{V_1},
+\]
+in agreement with the result of classical thermodynamics. The increase of information as a result of the compression is seen to be identical with the corresponding entropy reduction.
+
+The connection between entropy and information can be applied to the problem of Maxwell's demon. According to Brillouin, the demon could not tell the difference between one kind of atom and another, because he and the atoms are in an enclosure at a uniform temperature and all are bathed in isotropic blackbody radiation. The demon could not see the individual atoms. However, suppose that we allow the demon, according to the analysis of Rodd,\fn{P. Rodd: \emph{American Journal of Physics}, vol.~32, pp.~333--335, 1964.} to use a flashlight whose radiation is not in equilibrium with the enclosure. Then, the demon can get information about the atoms and thereby decrease the entropy of the system. But, other phenomena come into the discussion: (1) the filament of the lamp in the flashlight undergoes an increase of entropy; (2) a photon scattered by an atom is absorbed by the demon and serves to increase his entropy; (3) the action of the demon in opening the trapdoor reduces the number of microstates available to the atoms. (The entropy change of the battery of the flashlight can be ignored.) If all these processes are taken into account and the corresponding entropy changes are calculated from the standpoint of the increase or decrease of information, then Rodd was able to demonstrate that the entropy change of the universe is positive. The second law is not violated.
+
+Advances in information theory were made by Wiener and Shannon in 1948. Subsequently, remarkable progress has been made in deepening the understanding and applicability of the concepts of information storage and information erasure, which are fundamental to computer science and cybernetics. For a fascinating discussion of the history of Maxwell's demon that includes reprints of all the seminal papers, see \emph{Maxwell's Demon: Entropy, Information, Computing}, edited by Leff and Rex (see Bibliography).
+
+\problems
+
+\noindent(Values of constants: $k = 1.38 \times 10^{-23}\unit{J/K}$ and $h = 6.63 \times 10^{-34}\unit{J\cdot s}$.)
+
+\begin{problem}{12.1}
+A mercury atom moves in a cubical box whose edge is 1\,m long. Its kinetic energy is equal to the average kinetic energy of an atom of an ideal gas at 1000\,K. If the quantum numbers $n_x$, $n_y$, and $n_z$ are all equal to $n$, calculate $n$.
+\end{problem}
+
+% Source PDF 355
+\origpage{333}%
+\begin{problem}{12.2}
+The quantum states available for gas atoms of energy $\epsilon$ in a cubical box of length $L$ correspond to integer values for each $n_x$, $n_y$, and $n_z$, according to Eq.~\er{12.1}. In a three-dimensional Euclidean space with coordinates $n_x$, $n_y$, and $n_z$, each unit volume will contain one quantum state. The total number of quantum states $\gdeg'$ with energy less than $\epsilon'$ is equal to the volume of the positive octant of a sphere of radius $r = L(8m\epsilon_i)^{1/2}/h$.\ednote{$\epsilon_i$ is a misprint for $\epsilon'$, as part (\emph{a}) shows.}
+\begin{parts}
+\item Show that
+\[
+\gdeg' = \frac{4\pi V(2m\epsilon')^{3/2}}{3h^3}.
+\]
+\item In a volume of 1\,cm$^3$ of helium gas at 300\,K and 1\,atm pressure, $\epsilon'$ is about $10^{-5}\unit{J}$.\ednote{As printed. At 300\,K, $\tfrac32 kT = 6.2 \times 10^{-21}\unit{J}$, so that a value of about $10^{-20}\unit{J}$ must be meant.} Calculate $\gdeg'$.
+\item Calculate the number $N$ of helium atoms.
+\item Show that $\gdeg' \gg N$.
+\end{parts}
+\end{problem}
+
+\begin{problem}{12.3}
+Take the expression for the kinetic energy of a particle in a cubical box and imagine a space defined by the cartesian coordinates $n_x$, $n_y$, and $n_z$. Note that a single quantum state occupies unit volume in this space.
+\begin{parts}
+\item Setting $n^2 = n_x^2 + n_y^2 + n_z^2$, show that the number of quantum states in the small interval $dn$ is $\tfrac18(4\pi n^2\,dn)$.
+\item Prove that the number of quantum states $d\gdeg_\epsilon$ in the energy interval $d\epsilon$ is $(2\pi/h^3)\allowbreak V(2m)^{3/2}\epsilon^{1/2}\,d\epsilon$.
+\item Show that the number of ideal-gas particles $dN_\epsilon$ occupying these quantum states is given by
+\[
+dN_\epsilon = \frac{2N}{\pi^{1/2}}\,\frac{1}{(kT)^{3/2}}\,\epsilon^{1/2}e^{-\epsilon/kT}\,d\epsilon.
+\]
+\item Derive the Maxwell's speed-distribution function, that is, Eq.~\er{12.36}.
+\end{parts}
+\end{problem}
+
+\begin{problem}{12.4}
+Show that, when $N$ ideal-gas atoms come to equilibrium,
+\[
+\frac{\gdeg_i}{N_i} = \frac{Z}{N}e^{\epsilon_i/kT},
+\]
+\wordeq{and}{\frac{Z}{N} = \frac{(kT)^{5/2}}{P}\left(\frac{2\pi m}{h^2}\right)^{3/2}.}
+Taking $\epsilon_i = \tfrac32 kT$, $T = 300\unit{K}$, $P = 10^3\unit{Pa}$, and $m = 10^{-26}\unit{kg}$, calculate $\gdeg_i/N_i$.
+\end{problem}
+
+\begin{problem}{12.5}
+Consider a function $f$ defined by the relation
+\[
+f(\Omega_A\Omega_B) = f(\Omega_A) + f(\Omega_B).
+\]
+First, differentiate partially with respect to $\Omega_B$, and then with respect to $\Omega_A$. Integrate twice to show
+\[
+f(\Omega) = \text{const.}\,\ln\Omega + \text{const.}
+\]
+\end{problem}
+
+\begin{problem}{12.6}
+In the case of $N$ \emph{distinguishable} particles, the number of ways $\Omega$, in which a macrostate defined by $N_1$ particles in $\gdeg_1$ quantum states with energy $\epsilon_1$, $N_2$ particles in $\gdeg_2$ quantum states with energy $\epsilon_2$, $\cdots$, may be achieved, is given by the Maxwell-Boltzmann expression
+% Source PDF 356
+\origpage{334}%
+\[
+\Omega_{\mathrm{MB}} = N!\,\frac{\gdeg_1^{N_1}\gdeg_2^{N_2}\cdots}{N_1!N_2!\cdots},
+\]
+when $\gdeg_i \gg N_i$.
+\begin{parts}
+\item Using the Stirling approximation, calculate $\ln\Omega$.
+\item Render $\ln\Omega$ a maximum, subject to the equations of constraint $\sum N_i = N = \text{const.}$ and $\sum N_i\epsilon_i = U = \text{const.}$, and explain why $U$ and $P$ should be the same as for indistinguishable particles, but $S$ should be different.
+\end{parts}
+\end{problem}
+
+\begin{problem}{12.7}
+Given $N$ indistinguishable, quasi-independent particles capable of existing in energy levels $\epsilon_1, \epsilon_2, \cdots$, with degeneracies $\gdeg_1$, $\gdeg_2$, $\cdots$, respectively; in any given macrostate in which there are $N_1$ particles in energy level $\epsilon_1$, $N_2$ particles in energy level $\epsilon_2$, $\cdots$, assume the thermodynamic probability to be given by the Bose-Einstein expression,
+\[
+\Omega_{\mathrm{BE}} = \frac{(\gdeg_1 + N_1)!(\gdeg_2 + N_2)!\cdots}{\gdeg_1!N_1!\gdeg_2!N_2!}.
+\]
+Using Stirling's approximation and the method of Lagrangian multipliers, render $\ln\Omega_{\mathrm{BE}}$ a maximum, subject to the equations of constraint $\sum N_i = N = \text{const.}$ and $\sum N_i\epsilon_i = U = \text{const.}$, and show that\ednote{With the multipliers $\ln\lambda$ and $-\beta$ of Sec.~12.2, where $\beta = 1/kT$, the denominators in this problem and the next are $\lambda^{-1}e^{\beta\epsilon_i} \mp 1$. The printed form results if the signs of both multipliers are reversed. Dots are missing at the end of the denominator of $\Omega_{\mathrm{BE}}$.}
+\[
+N_i = \frac{\gdeg_i}{\lambda e^{-\beta\epsilon_i} - 1}.
+\]
+\end{problem}
+
+\begin{problem}{12.8}
+Assume the same system as in Prob.~\probr{12.7}, except that the thermodynamic probability is given by the Fermi-Dirac expression,
+\[
+\Omega_{\mathrm{FD}} = \frac{\gdeg_1!\gdeg_2!\cdots}{N_1!(\gdeg_1 - N_1)!N_2!(\gdeg_2 - N_2)!\cdots}.
+\]
+Using Stirling's approximation and the method of Lagrangian multipliers, render $\ln\Omega_{\mathrm{FD}}$ a maximum, subject to the equations of constraint $\sum N_i = N = \text{const.}$ and $\sum N_i\epsilon_i = U = \text{const.}$, and show that
+\[
+N_i = \frac{\gdeg_i}{\lambda e^{-\beta\epsilon_i} + 1}.
+\]
+\end{problem}
+
+\begin{problem}{12.9}
+Given a gaseous system of $N_{\mathrm A}$ indistinguishable, weakly interacting diatomic molecules:
+\begin{parts}
+\item Each molecule may vibrate with the same frequency $\nu$, but with an energy $\epsilon_i$, given by
+\[
+\epsilon_i = (\tfrac12 + i)h\nu \qquad (i = 0, 1, 2, \cdots).
+\]
+Show that the vibrational partition function $Z_\nu$ is
+\[
+Z_\nu = \frac{e^{-h\nu/2kT}}{1 - e^{-h\nu/kT}}.
+\]
+\item Each molecule may rotate, and the rotational partition function $Z_r$ has the same form as that for translation, except that the volume $V$ is replaced by the total solid angle $4\pi$, the mass is replaced by the moment of inertia $I$, and the exponent $\tfrac32$ (referring to three translational degrees of freedom) is replaced by $\tfrac22$,
+% Source PDF 357
+\origpage{335}%
+since there are only two rotational degrees of freedom. Write the rotational partition function.
+\item Taking into account translation, vibration, and rotation, calculate the Helmholtz function.
+\item Calculate the pressure.
+\item Calculate the internal energy.
+\item Calculate the molar heat capacity at constant volume.
+\end{parts}
+\end{problem}
+
+\begin{problem}{12.10}
+Defining the average speed $\langle w\rangle$ by the equation
+\[
+\langle w\rangle = \frac{1}{N}\int_0^{\infty} w\,dN_w,
+\]
+\wordeq{show that}{\langle w\rangle = \sqrt{\frac{8kT}{\pi m}}.}
+\end{problem}
+
+\begin{problem}{12.11}
+\begin{parts}
+\item In Fig.~\fr{12-5}, let $w_m$ be the value of $w$ at which $dN_w/dw$ is a maximum. Calculate $w_m$.
+\item Choose a new variable $x = w/w_m$, and calculate $dN_x/N\,dx$. What is the maximum value of $dN_x/N\,dx$?
+\end{parts}
+\end{problem}
+
+\begin{problem}{12.12}
+\begin{parts}
+\item Calculate $\langle 1/w\rangle$ and compare the result with $1/\langle w\rangle$.
+\item Show that the number of particles striking a unit area of a wall per unit time is equal to
+\[
+\frac{P}{\sqrt{2\pi mkT}}.
+\]
+\end{parts}
+\end{problem}
+
+\begin{problem}{12.13}
+The Doppler broadening of a spectral line increases with the rms speed of the atoms in the source of light. What should give narrower spectral lines: a mercury-198 lamp at 300\,K or a krypton-86 lamp at 77\,K?
+\end{problem}
+
+\begin{problem}{12.14}
+At what temperature is the mean translational kinetic energy of an atom equal to that of a singly charged ion of the same mass which has been accelerated from rest through a potential difference of: (\emph{a}) 1\,V? (\emph{b}) 1,000\,V? (\emph{c}) 1,000,000\,V? (\emph{Note}: Neglect relativistic effects.)
+\end{problem}
+
+\begin{problem}{12.15}
+An oven contains cadmium vapor at a pressure of 2.28\,Pa and at a temperature of 550\,K. In one wall of the oven there is a slit with a width of $10^{-5}\unit{m}$ and a length of $10^{-2}\unit{m}$. On the other side of the wall is a very high vacuum. If one assumes that all the atoms arriving at the slit pass through, what is the atomic beam current?
+\end{problem}
+
+\begin{problem}{12.16}
+A vessel of volume $V$ contains a gas that is kept at constant temperature. The gas slowly leaks out of a small hole of area $A$. The outside pressure is so low that no atoms leak back.
+\begin{parts}
+\item Prove that the pressure at any time $t$ is given by
+\[
+P = P_0e^{-k't},
+\]
+where $P_0$ is the initial pressure.
+% Source PDF 358
+\origpage{336}%
+\item Calculate $k'$ in terms of $V$, $A$, and $\langle w\rangle$. (\emph{Note}: Assume that all the atoms arriving at the hole pass through.)
+\end{parts}
+\end{problem}
+
+\begin{problem}{12.17}
+A spherical glass bulb of 0.1\,m radius is maintained at 300\,K, except for an appendix with a cross-sectional area of $10^{-4}\unit{m^2}$ immersed in liquid nitrogen, as shown in Fig.~\fr{P12-1}. The bulb contains water vapor originally at a pressure of 13.3\,Pa. Assuming that every water molecule that enters the appendix condenses on the wall and stays there, find the time required for the pressure to decrease to $1.33 \times 10^{-4}\unit{Pa}$.
+\end{problem}
+\begin{figure}[tp]
+  \begin{minipage}[b]{.34\linewidth}\input{figures/fig12-P1}\end{minipage}\hfill
+  \begin{minipage}[b]{.62\linewidth}
+    \figcaption{P12-1}{}
+  \end{minipage}
+\end{figure}
+
+\begin{problem}{12.18}
+A vessel partially filled with mercury, and closed except for a hole of area $10^{-7}\unit{m^2}$ above the liquid level, is kept at 0\degC{} in a continuously evacuated enclosure. After 30 days, it is found that $2.4 \times 10^{-5}\unit{kg}$ of mercury has been lost. What is the vapor pressure of mercury at 0\degC?
+\end{problem}

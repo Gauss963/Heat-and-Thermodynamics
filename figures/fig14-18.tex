@@ -1,0 +1,52 @@
+% Figure 14-18 (scan page 402): phase diagram of 4He; the pressure axis is broken
+\begin{tikzpicture}[scan]
+\draw[thinline] (150.1,65.8) -- (150.1,161.3) (189.3,65.8) -- (189.3,161.3) (228.4,65.8) -- (228.4,161.3) (267.5,65.8) -- (267.5,161.3) (306.4,65.8) -- (306.4,161.3);
+\draw[thinline] (150.1,173) -- (150.1,270.7) (189.3,173) -- (189.3,270.7) (228.4,173) -- (228.4,270.7) (267.5,173) -- (267.5,270.7) (306.4,173) -- (306.4,270.7);
+\draw[thinline] (111,75.8) -- (312.8,75.8) (111,95.2) -- (312.8,95.2) (111,114.9) -- (312.8,114.9) (111,134.5) -- (312.8,134.5) (111,154) -- (312.8,154) (111,182.5) -- (312.8,182.5) (111,211.8) -- (312.8,211.8) (111,241) -- (312.8,241);
+\draw[thinline] (306.4,161.3) -- (300.3,165.6) -- (312.8,168.1) -- (306.4,173);
+\node[lab,anchor=base west,fill=white,draw=white,line width=2pt,outer sep=0pt] at (120,154.8) {Liquid II};
+\node[lab,anchor=base,fill=white,draw=white,line width=2pt,outer sep=0pt] at (229,128.1) {Liquid I};
+\node[lab,anchor=base west,fill=white,draw=white,line width=2pt,outer sep=0pt] at (116.3,207.2) {Liquid II (superfluid)};
+\node[lab,anchor=base,fill=white,draw=white,line width=2pt,outer sep=0pt] at (230.4,207.2) {Liquid I};
+\node[lab,anchor=base west,fill=white,draw=white,line width=2pt,outer sep=0pt] at (173.6,232.2) {$\lambda$-line};
+\node[lab,anchor=base west,fill=white,draw=white,line width=2pt,outer sep=0pt] at (227.8,235.1) {(NBP 4.222\,K)};
+\node[lab,anchor=base west,fill=white,draw=white,line width=2pt,outer sep=0pt] at (210.8,249.8) {($\lambda$-pt.};
+\node[lab,anchor=base west,fill=white,draw=white,line width=2pt,outer sep=0pt] at (205,259.1) {2.172\,K)};
+\node[lab,anchor=base west,fill=white,draw=white,line width=2pt,outer sep=0pt] at (282,197.3) {(Crit.\ pt.};
+\node[lab,anchor=base east,fill=white,draw=white,line width=2pt,outer sep=0pt] at (307.9,206.4) {5.20\,K)};
+% pressure axis with a break between 2 MPa and 300 kPa
+\draw[axis] (111.1,161.3) -- (111.1,50.2);
+\draw[thinline] (111.1,161.3) -- (104.9,165.6) -- (117.4,168.1) -- (111.1,173);
+\draw (111.1,173) -- (111.1,270.7); \draw[axis] (111.1,270.7) -- (322.2,270.7);
+\draw[line width=.9pt] (176.6,132.22) -- (184.7,161.7);
+\draw[line width=.6pt] (165.9,138.99) .. controls (168.6,134.4) and (170.6,131) .. (178.1,130.91);
+\draw[curve] (144.71,142.66) .. controls (151.81,143.14) and (159.12,141.96) .. (165.67,139.10) .. controls (172.22,136.23) and (178.02,131.68) .. (182.60,126.19) .. controls (187.18,120.71) and (190.56,114.29) .. (193.11,107.63) .. controls (195.67,100.97) and (197.40,94.05) .. (198.63,86.97);
+\draw[curve] (167.00,270.40) .. controls (176.01,269.71) and (185.21,269.22) .. (194.29,268.35) .. controls (203.37,267.49) and (212.34,266.24) .. (221.34,264.62) .. controls (230.34,263.00) and (239.38,261.01) .. (247.69,257.37) .. controls (256.01,253.74) and (263.60,248.45) .. (270.88,242.91) .. controls (278.16,237.37) and (285.12,231.57) .. (292.00,225.59) .. controls (298.88,219.61) and (305.68,213.46) .. (311.40,206.30);
+\draw[axis] (195.3,268.25) -- (195.3,169.2);
+\node[dot,minimum size=1.45mm] at (165.9,138.99) {};
+\node[dot,minimum size=1.45mm] at (195.3,268.25) {};
+\node[dot,minimum size=1.45mm] at (275,239.71) {};
+\node[dot,minimum size=1.45mm] at (311.4,206.3) {};
+\draw[pointer] (170.4,120.8) .. controls (166.4,124.6) and (166,128.2) .. (170.9,133.5);
+\node[lab,anchor=base west] at (171.2,122.9) {bcc};
+\node[lab,anchor=base] at (138.4,103.8) {Solid};
+\node[lab,anchor=base] at (137.5,127.7) {hcp};
+\node[lab,anchor=base west] at (239.5,170) {$^4$He};
+\node[lab,anchor=base] at (286.9,256.5) {Vapor};
+\node[lab,anchor=base east] at (106.2,78.9) {6 MPa};
+\node[lab,anchor=base east] at (106.2,98.3) {5 MPa};
+\node[lab,anchor=base east] at (106.2,118.1) {4 MPa};
+\node[lab,anchor=base east] at (106.2,137.6) {3 MPa};
+\node[lab,anchor=base east] at (106.2,157.1) {2 MPa};
+\node[lab,anchor=base east] at (106.2,185.6) {300 kPa};
+\node[lab,anchor=base east] at (106.2,215) {200 kPa};
+\node[lab,anchor=base east] at (106.2,244.9) {100 kPa};
+\node[lab,anchor=base] at (110.7,281) {0};
+\node[lab,anchor=base] at (150,281) {1};
+\node[lab,anchor=base] at (189,281) {2};
+\node[lab,anchor=base] at (228.6,281) {3};
+\node[lab,anchor=base] at (267.1,281) {4};
+\node[lab,anchor=base] at (305.7,281) {5};
+\node[lab,anchor=base] at (110.2,47.9) {Pressure};
+\node[lab,anchor=base] at (209.4,291) {Temperature, K};
+\end{tikzpicture}

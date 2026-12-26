@@ -1,0 +1,37 @@
+\begin{tikzpicture}[scan]
+% phase diagram of NaCl and water: x = 52.4 + 2.86 (percent NaCl), y = 439.8 - 5.8 (temperature)
+\coordinate (A) at (52.5,439.8); \coordinate (B) at (156.9,438.9); \coordinate (C) at (52.5,560.3); \coordinate (D) at (195.4,560.3); \coordinate (E) at (134.9,560.3);
+\foreach \y in {410.7,439.8,468.7,497.6,526.8,555.9} \draw[thinline] (52.5,\y) -- (202,\y);
+\begin{scope}[thinline,line cap=butt]
+\draw (80.7,403.5) -- (80.7,502.5) (80.7,522.5) -- (80.7,562.3) (80.7,571.7) -- (80.7,584.6);
+\draw (109.2,403.5) -- (109.2,448.5) (109.2,458) -- (109.2,562.3) (109.2,571.7) -- (109.2,584.6);
+\draw (137.9,403.5) -- (137.9,448.5) (137.9,458) -- (137.9,584.6);
+\draw (166.7,403.5) -- (166.7,502.5) (166.7,522.5) -- (166.7,584.6);
+\draw (195.4,403.5) -- (195.4,584.6);
+\end{scope}
+\draw[axis] (52.5,584.6) -- (52.5,397);
+\draw[axis] (52.5,584.6) -- (210,584.6);
+\draw[curve] (A) .. controls (91.42,466.3) and (124.01,514.81) .. (E);
+\draw[curve] (B) .. controls (141.59,475.9) and (139.08,520.79) .. (E);
+\draw[curve] (C) -- (D);
+\draw[curve] (156.9,410.7) -- (B);
+\draw[curve,line cap=butt] (B) -- (195.4,438.9);
+\draw[dashes] (E) -- (134.9,584.6);
+\foreach \p in {A,B,C,D,E} \node[dot,minimum size=2.1mm] at (\p) {};
+\node[lab,anchor=west] at (27.3,391) {Temperature, \degC};
+\foreach \y/\t in {410.7/5,440.9/0,468.9/$-$5,498/$-$10,527/$-$15,555.2/$-$20,564.4/$-$21,583.6/$-$25} \node[lab,anchor=east] at (47.8,\y) {\t};
+\foreach \x/\t in {52.5/0,80.7/10,109.2/20,137.9/30,166.7/40,195.4/50} \node[lab] at (\x,590) {\t};
+\node[lab] at (123.5,599) {Percent NaCl};
+\node[lab] at (58.8,435.7) {$A$};
+\node[lab] at (162.4,433.4) {$B$};
+\node[lab] at (57.3,566.7) {$C$};
+\node[lab] at (202.9,561) {$D$};
+\node[lab] at (142.1,566.4) {$E$};
+\node[lab] at (151.6,414.7) {$F$};
+\node[lab] at (181.6,433.4) {0.15 \degC};
+\node[lab] at (113,453.4) {Solution and vapor};
+\node[lab] at (82.6,509.2) {Solution}; \node[lab] at (82.6,518.1) {and ice};
+\node[lab] at (166.8,509.2) {Solution and}; \node[lab] at (166.8,518.4) {NaCl\,$\cdot$\,2H$_2$O};
+\node[lab] at (96.5,567) {Ice + NaCl\,$\cdot$\,2H$_2$O};
+\node[lab,anchor=east] at (132.7,580.6) {29};
+\end{tikzpicture}

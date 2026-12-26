@@ -1,0 +1,20 @@
+% Figure 11-12 (scan page 318): adiabatic container with a wall that is permeable to substance 1 only
+\begin{tikzpicture}[scan]
+% walls, hatched
+\begin{scope}[even odd rule]
+  \clip (39.3,39.5) rectangle (356,123.9) (43.9,44.3) -- (154.1,44.3) -- (154.1,46.3) -- (168.5,46.3) -- (168.5,44.3) -- (351.4,44.3) -- (351.4,119.2) -- (168.5,119.2) -- (168.5,117.2) -- (154.1,117.2) -- (154.1,119.2) -- (43.9,119.2) -- cycle
+    (154.1,48.9) rectangle (168.5,53.4) (154.1,57.7) rectangle (168.5,62.2) (154.1,66.5) rectangle (168.5,71) (154.1,75.3) rectangle (168.5,79.7) (154.1,84) rectangle (168.5,88.5) (154.1,92.7) rectangle (168.5,97.1) (154.1,101.4) rectangle (168.5,105.9) (154.1,110.2) rectangle (168.5,114.7);
+  \foreach \c in {79.4,84.5,...,480} \draw[line width=.55pt] (\c-39,39) -- (\c-124.4,124.4);
+\end{scope}
+\begin{scope}[line width=.8pt,line join=miter]
+\draw (39.3,39.5) rectangle (356,123.9);
+\draw (43.9,44.3) -- (154.1,44.3) -- (154.1,46.3) -- (168.5,46.3) -- (168.5,44.3) -- (351.4,44.3) -- (351.4,119.2) -- (168.5,119.2) -- (168.5,117.2) -- (154.1,117.2) -- (154.1,119.2) -- (43.9,119.2) -- cycle;
+\draw (154.1,48.9) rectangle (168.5,53.4) (154.1,57.7) rectangle (168.5,62.2) (154.1,66.5) rectangle (168.5,71) (154.1,75.3) rectangle (168.5,79.7) (154.1,84) rectangle (168.5,88.5) (154.1,92.7) rectangle (168.5,97.1) (154.1,101.4) rectangle (168.5,105.9) (154.1,110.2) rectangle (168.5,114.7);
+\end{scope}
+\node[lab] at (95.8,65.6) {$U^{(1)}, V^{(1)}, n_1^{(1)}, \cdots, n_1^{(1)}$};
+\node[lab] at (261.4,65.6) {$U^{(2)}, V^{(2)}, n_1^{(2)}, \cdots, n_1^{(2)}$};
+\node[lab,anchor=west] at (185.3,94.5) {Wall permeable to $n_1$};
+\draw[pointer] (182.4,94.5) -- (169,94.5);
+\node[lab] at (274.6,109.8) {Adiabatic container};
+\draw[pointer] (307.6,112.2) -- (317.6,118.7);
+\end{tikzpicture}

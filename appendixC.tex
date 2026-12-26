@@ -1,0 +1,29 @@
+% Appendix C (book pages 462--463, source PDF 484--485)
+% Source PDF 484
+\chapter{Evaluation of the Integral \tmath{\int_0^\infty e^{-ax^2}\,dx}{∫ exp(-ax²) dx}}\label{app:C}
+\origpage{462}%
+
+\begin{equation}
+  \int_0^\infty e^{-ax^2}\,dx = \tfrac12\sqrt{\frac{\pi}{a}} \aeqn{C}{1}
+\end{equation}
+To obtain Eq.~\aer{C}{1}, it must first be recognized that the indefinite integral $\int e^{-ax^2}\,dx$ cannot be evaluated in terms of elementary functions. An appropriate change of variables will allow the definite integral to be evaluated. Equation \aer{C}{1} could equally well be written
+\begin{equation}
+  I = \int_0^\infty e^{-ay^2}\,dy, \aeqn{C}{2}
+\end{equation}
+so that the product of Eqs.~\aer{C}{1} and \aer{C}{2} is
+\[I^2 = \int_0^\infty e^{-ax^2}\,dx \int_0^\infty e^{-ay^2}\,dy,\]
+\[\hbox to\displaywidth{\rlap{and}\hfil$\displaystyle
+  I^2 = \int_0^\infty\!\!\int_0^\infty e^{-a(x^2 + y^2)}\,dx\,dy.$\hfil
+  \llap{\phantomsection\label{eq:C.3}(3)}}\]
+Now, change the integration variables to polar coordinates $r$ and $\theta$. Then, $x^2 + y^2 = r^2$ and $dx\,dy = r\,dr\,d\theta$. The area being integrated is the first quadrant, so Eq.~\aer{C}{3} becomes
+% Source PDF 485
+\origpage{463}%
+\begin{align}
+  I^2 &= \int_0^\infty\!\!\int_0^{\pi/2} e^{-ar^2} r\,dr\,d\theta \notag\\
+      &= \frac{\pi}{2}\int_0^\infty e^{-ar^2} r\,dr \notag\\
+      &= \frac{\pi}{2}\int_0^\infty \left(-\frac{1}{2a}\right) d(e^{-ar^2}) \notag\\
+      &= -\frac{\pi}{4a}e^{-ar^2}\bigg|_0^\infty \notag\\
+      &= \frac{\pi}{4a}. \aeqn{C}{4}
+\end{align}
+Equation \aer{C}{4} is the square of the definite integral, which is thus\ednote{The $\alpha$ under the root is a misprint for $a$; compare Eq.~\aer{C}{1}.}
+\[I = \int_0^\infty e^{-ax^2}\,dx = \tfrac12\sqrt{\frac{\pi}{\alpha}}.\]

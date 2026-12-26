@@ -1,0 +1,733 @@
+% Chapter 16 (book pages 413--432, source PDF 435--454)
+% Source PDF 435
+\chapter{Ideal-Gas Reactions}\label{ch:16}
+\origpage{413}%
+
+\sect{Law of Mass Action}
+
+It has been shown that when four substances, which are capable of undergoing the reaction
+\[
+\nu_1 B_1 + \nu_2 B_2 \reacts \nu_3 B_3 + \nu_4 B_4,
+\]
+and which form a homogeneous phase at constant temperature and pressure, come to equilibrium, the equation of reaction equilibrium
+\[
+\nu_1\mu_1 + \nu_2\mu_2 = \nu_3\mu_3 + \nu_4\mu_4
+\]
+must be satisfied. If the constituents are ideal gases, then the chemical potentials are given by expressions of the type
+\[
+\mu_j = RT(\phi_j + \ln P + \ln x_j),
+\]
+where the $\phi_j$'s are functions of the temperature only. Substituting in the equation of reaction equilibrium, we get
+\begin{align*}
+\nu_1(\phi_1 + \ln P + \ln x_1) &+ \nu_2(\phi_2 + \ln P + \ln x_2)\\
+&= \nu_3(\phi_3 + \ln P + \ln x_3) + \nu_4(\phi_4 + \ln P + \ln x_4).
+\end{align*}
+Rearranging terms yields
+\begin{align*}
+\nu_3\ln x_3 + \nu_4\ln x_4 - \nu_1\ln x_1 - \nu_2\ln x_2 &+ (\nu_3 + \nu_4 - \nu_1 - \nu_2)\ln P\\
+&= -(\nu_3\phi_3 + \nu_4\phi_4 - \nu_1\phi_1 - \nu_2\phi_2),
+\end{align*}
+\wordeq{or}{\ln\frac{x_3^{\nu_3}x_4^{\nu_4}}{x_1^{\nu_1}x_2^{\nu_2}}\,P^{\nu_3+\nu_4-\nu_1-\nu_2} = -(\nu_3\phi_3 + \nu_4\phi_4 - \nu_1\phi_1 - \nu_2\phi_2).}
+% Source PDF 436
+\origpage{414}%
+The right-hand term is a quantity whose value depends only on the temperature. Denoting it by $\ln K$, where $K$ is known as the \emph{equilibrium constant},
+\begin{equation}
+\ln K = -(\nu_3\phi_3 + \nu_4\phi_4 - \nu_1\phi_1 - \nu_2\phi_2),
+\eqn{16.1}
+\end{equation}
+we get, finally,
+\begin{equation}
+\boxed{\;\left(\frac{x_3^{\nu_3}x_4^{\nu_4}}{x_1^{\nu_1}x_2^{\nu_2}}\right)_{\!\epsilon=\epsilon_e} P^{\nu_3+\nu_4-\nu_1-\nu_2} = K.\;}
+\eqn{16.2}
+\end{equation}
+This form of the equation of reaction equilibrium was first presented by two Norwegian chemists, Guldberg and Waage, in 1863. For some unknown reason, it is called the \emph{law of mass action}, a misnomer that is harmless. The fraction involving the equilibrium values of the $x_j$'s is a function of the equilibrium value of the degree of reaction $\epsilon$ --- that is, of $\epsilon_e$ --- and hence the law of mass action is seen to be a relation among $\epsilon_e$, $P$, and $T$.
+
+It is obvious that, if there are more than two initial constituents and two final constituents, then the law of mass action becomes
+\[
+\left(\frac{x_3^{\nu_3}x_4^{\nu_4}\cdots}{x_1^{\nu_1}x_2^{\nu_2}\cdots}\right)_{\!\epsilon=\epsilon_e} P^{\nu_3+\nu_4+\,\cdots\,-\nu_1-\nu_2-\,\cdots} = K,
+\]
+where $K$ is given by
+\[
+\ln K = -(\nu_3\phi_3 + \nu_4\phi_4 + \cdots - \nu_1\phi_1 - \nu_2\phi_2 - \cdots).
+\]
+
+\sect{Experimental Determination of Equilibrium Constants}
+
+It has been pointed out that a mixture of hydrogen and oxygen will remain indefinitely, without reacting, at atmospheric pressure and at room temperature. If the temperature is raised considerably, however, then water vapor forms and equilibrium takes place quickly. If the mixture is then cooled very suddenly so as not to disturb the equilibrium, then an analysis of the composition of the mixture yields the values of the mole fractions corresponding to equilibrium at the high temperature. The equilibrium has, so to speak, been ``frozen.'' Sometimes a flow method is used. The reacting gases are mixed in known proportions at a low temperature, and the mixture is caused to flow slowly through a long reacting tube at a desired temperature. The gases remain at this temperature a sufficient time for equilibrium to take place. The mixture is then allowed to flow through a capillary, where it is suddenly cooled. The equilibrium values of the mole fractions are then measured by the methods of chemical analysis.
+
+It is a consequence of the law of mass action that the equilibrium constant corresponding to a given temperature is independent of the amounts of
+% Source PDF 437
+\origpage{415}%
+products that are originally mixed. For example, in the case of the ``water-gas'' reaction,
+\[
+\mathrm{CO_2 + H_2 \reacts CO + H_2O},
+\]
+the law of mass action requires that, at equilibrium,
+\[
+\frac{x_{\mathrm{CO}}x_{\mathrm{H_2O}}}{x_{\mathrm{CO_2}}x_{\mathrm{H_2}}}\,P^{1+1-1-1} = K,
+\]
+\wordeq{or}{\frac{x_{\mathrm{CO}}x_{\mathrm{H_2O}}}{x_{\mathrm{CO_2}}x_{\mathrm{H_2}}} = \text{const.}}
+at a constant temperature, independent of the starting conditions. For conditions that involve starting with arbitrary amounts of CO$_2$ and H$_2$ and maintaining the temperature constant at 1259\,K, the equilibrium values of the mole fractions are given in Table~\tr{16.1},%
+\ednote{The original CO$_2$ fraction 0.310 in the second row of Table~16.1 is as printed. It should be 0.301: the equilibrium values give $0.0715 + 0.2296 = 0.3011$, and the two original fractions must add up to 1.}
+where it may be seen that $K$ is quite constant.
+\begin{table}[tp]
+  \tabcaption{16.1}{Equilibrium data for the water-gas reaction\\ CO$_{\mathbf 2}$ + H$_{\mathbf 2}$ $\bm{\reacts}$ CO + H$_{\mathbf 2}$O at 1259\,K}
+  \begin{tabular*}{\linewidth}{@{\extracolsep{\fill}}@{\quad}cc@{\hspace{1.5em}}cccc@{\quad}}
+    \tablebar
+    \multicolumn{2}{c}{\textbf{Original mixture}} & \multicolumn{3}{c}{\textbf{Equilibrium mixture}} & \\
+    \cmidrule(r{1em}){1-2}\cmidrule(l{1em}r{1em}){3-5}
+    $x_{\mathrm{CO_2}}$ & $x_{\mathrm{H_2}}$ & $x_{\mathrm{CO_2}}$ & $x_{\mathrm{CO}} = x_{\mathrm{H_2O}}$ & $x_{\mathrm{H_2}}$ & \smash{\raisebox{1.4ex}{$\displaystyle \bm{K} = \frac{x_{\mathrm{CO}}x_{\mathrm{H_2O}}}{x_{\mathrm{CO_2}}x_{\mathrm{H_2}}}$}}\\
+    \tablerule
+    0.101 & 0.899 & 0.0069 & 0.094\phantom{0} & 0.805\phantom{0} & 1.591\\
+    0.310 & 0.699 & 0.0715 & 0.2296 & 0.4693 & 1.571\\
+    0.491 & 0.509 & 0.2122 & 0.2790 & 0.2295 & 1.598\\
+    0.609 & 0.391 & 0.3443 & 0.2645 & 0.1267 & 1.604\\
+    0.703 & 0.297 & 0.4750 & 0.2282 & 0.0685 & 1.600\\
+    \tableend
+  \end{tabular*}
+\end{table}
+
+The water-gas reaction is an example of a reaction that does not involve a change in the total number of moles. If such a reaction were to take place at constant temperature and pressure, then there would be no change in volume. There are, however, many reactions in which the total number of moles varies. In such cases, it is possible to measure the value of the degree of reaction at equilibrium by merely measuring the volume (or the density) of the mixture at equilibrium. If $\epsilon_e$ is known, then the equilibrium constant can be calculated. As an example of this procedure, consider the dissociation of nitrogen tetroxide, according to the equation
+\[
+\mathrm{N_2O_4 \reacts 2NO_2}.
+\]
+
+If we start with $n_0$ moles of N$_2$O$_4$ at temperature $T$ and pressure $P$, then the initial volume is expressed as
+\[
+V_0 = n_0\frac{RT}{P}.
+\]
+% Source PDF 438
+\origpage{416}%
+If $V_e$ denotes the volume at equilibrium, with the temperature and pressure remaining the same, then
+\[
+V_e = [n_0(1 - \epsilon_e) + 2n_0\epsilon_e]\frac{RT}{P},
+\]
+where $\epsilon_e$ is the value of the degree of dissociation at equilibrium. This can be written as
+\[
+V_e = (1 + \epsilon_e)V_0,
+\]
+\wordeq{or}{\epsilon_e = \frac{V_e}{V_0} - 1.}
+Since the density $\rho$ is inversely proportional to the volume, we get, finally,
+\[
+\epsilon_e = \frac{\rho_0}{\rho_e} - 1.
+\]
+Now, at equilibrium,
+\[
+x_{\mathrm{N_2O_4}} = \frac{n_0(1 - \epsilon_e)}{n_0(1 + \epsilon_e)} \qquad\text{and}\qquad x_{\mathrm{NO_2}} = \frac{2n_0\epsilon_e}{n_0(1 + \epsilon_e)};
+\]
+therefore, the law of mass action becomes
+\[
+\frac{[2\epsilon_e/(1 + \epsilon_e)]^2}{(1 - \epsilon_e)/(1 + \epsilon_e)}\,P = K,
+\]
+\wordeq{or}{\frac{4\epsilon_e^2}{1 - \epsilon_e^2}\,P = K.}
+The pressure is, by custom, measured in atmospheres, even though the ``atmosphere'' is not an SI unit. Numerical data for this reaction are given in Table~\tr{16.2},%
+\ednote{The densities in Table~16.2 are as printed. They cannot be the actual ones: at 323\,K undissociated N$_2$O$_4$ has the density 3.47\,kg/m$^3$ at 1\,atm, and $\rho_0$ is proportional to $P$, so that $\rho_0 = 0.430$, 0.837, and 2.27\,kg/m$^3$ at the three pressures. Only the ratio $\rho_0/\rho_e$ enters $\epsilon_e$, and the last two columns agree with it.}
+where it is seen that, at the constant temperature of 323\,K, the equilibrium constant remains fairly constant for three different values of the pressure.
+\begin{table}[tp]
+  \tabcaption{16.2}{N$_{\mathbf 2}$O$_{\mathbf 4}$ $\bm{\reacts}$ 2NO$_{\mathbf 2}$}
+  \begin{tabular*}{\linewidth}{@{\extracolsep{\fill}}@{\quad}cccccc@{\quad}}
+    \tablebar
+    \begin{tabular}{@{}c@{}}\textbf{Temp.,}\\\textbf{K}\end{tabular} &
+    \begin{tabular}{@{}c@{}}$\bm{P}$\textbf{,}\\\textbf{atm}\end{tabular} &
+    \begin{tabular}{@{}c@{}}$\bm{\rho_0}$\textbf{,}\\\textbf{kg/m$^{\mathbf 3}$}\end{tabular} &
+    \begin{tabular}{@{}c@{}}$\bm{\rho_e}$\textbf{,}\\\textbf{kg/m$^{\mathbf 3}$}\end{tabular} &
+    $\displaystyle \bm{\epsilon_e = \frac{\rho_0}{\rho_e} - 1}$ &
+    \begin{tabular}{@{}c@{}}$\displaystyle \bm{K = \frac{4\epsilon^2}{1 - \epsilon^2}P}$\textbf{,}\\[1.6ex]\textbf{atm}\end{tabular}\\
+    \tablerule
+    323 & 0.124 & 1.093 & 0.615 & 0.777 & 0.756\\
+    323 & 0.241 & 1.093 & 0.651 & 0.679 & 0.825\\
+    323 & 0.655 & 1.093 & 0.737 & 0.483 & 0.797\\
+    \tableend
+  \end{tabular*}
+\end{table}
+
+There are many other methods of measuring equilibrium constants. For a complete account of this important branch of physical chemistry, the student is referred to an advanced treatise.
+
+% Source PDF 439
+\origpage{417}%
+\sect{Heat of Reaction}
+
+The equilibrium constant is defined by the equation
+\[
+\ln K = -(\nu_3\phi_3 + \nu_4\phi_4 - \nu_1\phi_1 - \nu_2\phi_2).
+\]
+Differentiating $\ln K$ with respect to $T$, we get
+\[
+\frac{d}{dT}\ln K = -\left(\nu_3\frac{d\phi_3}{dT} + \nu_4\frac{d\phi_4}{dT} - \nu_1\frac{d\phi_1}{dT} - \nu_2\frac{d\phi_2}{dT}\right).
+\]
+\wordeq{Since}{\phi_j = \frac{h_{0j}}{RT} - \frac{1}{R}\int\frac{\int c_{Pj}\,dT}{T^2}\,dT - \frac{s_{0j}}{R},}
+\wordeq{we have}{\begin{aligned}[t]
+\frac{d\phi_j}{dT} &= -\frac{h_{0j}}{RT^2} - \frac{\int c_{Pj}\,dT}{RT^2}\\
+&= -\frac{1}{RT^2}\left(h_{0j} + \int c_{Pj}\,dT\right),
+\end{aligned}}
+\wordeqn{and}{16.3}{\frac{d\phi_j}{dT} = -\frac{h_j}{RT^2}.}
+\wordeq{Therefore,}{\frac{d}{dT}\ln K = \frac{1}{RT^2}(\nu_3h_3 + \nu_4h_4 - \nu_1h_1 - \nu_2h_2),}
+where all the $h_j$'s refer to the same temperature $T$ and the same pressure $P$. The right-hand term has a simple interpretation. If $\nu_1$ moles of $B_1$ and $\nu_2$ moles of $B_2$ are converted at constant temperature and pressure into $\nu_3$ moles of $B_3$ and $\nu_4$ moles of $B_4$, the heat transferred will be equal to the final enthalpy $\nu_3h_3 + \nu_4h_4$ minus the initial enthalpy $\nu_1h_1 + \nu_2h_2$. Calling this heat the \emph{heat of reaction} and denoting it by $\Delta H$, we have
+\begin{equation}
+\Delta H = \nu_3h_3 + \nu_4h_4 - \nu_1h_1 - \nu_2h_2,
+\eqn{16.4}
+\end{equation}
+\wordeqn{and}{16.5}{\boxed{\;\frac{d}{dT}\ln K = \frac{\Delta H}{RT^2}.\;}}
+The preceding equation, called the \emph{van't Hoff isobar}, is one of the most important equations in chemical thermodynamics.
+
+Rewriting the equation as
+\[
+\frac{d\ln K}{dT/T^2} = \frac{\Delta H}{R},
+\]
+\wordeq{or}{\frac{d\ln K}{d(1/T)} = -\frac{\Delta H}{R},}
+\wordeqn{we get}{16.6}{\Delta H = -2.30R\,\frac{d\log K}{d(1/T)}.}
+
+The van't Hoff isobar enables one to calculate the heat of reaction at any desired temperature or within any desired temperature range, once the
+% Source PDF 440
+\origpage{418}%
+temperature variation of the equilibrium constant is known. The slope of the curve obtained by plotting $\log K$ against $1/T$, multiplied by $2.30R$,%
+\ednote{As printed. By Eq.~\er{16.6} the factor is $-2.30R$, as in the numerical example below.}
+is the heat of reaction at the temperature corresponding to the point chosen. As a rule, $\log K$ can be measured only within a small temperature range, in which case the curve is usually a straight line.
+
+As an example of this procedure, consider the dissociation of water vapor according to the reaction
+\[
+\mathrm{H_2O \reacts H_2 + \tfrac{1}{2}O_2}.
+\]
+Starting with $n_0$ moles of water vapor and no hydrogen or oxygen, the mole fractions corresponding to any value $\epsilon$ of the degree of dissociation are shown in Table~\tr{15.1}. At equilibrium,
+\[
+\left(\frac{x_3^{\nu_3}x_4^{\nu_4}}{x_1^{\nu_1}}\right)_{\!\epsilon=\epsilon_e} P^{\nu_3+\nu_4-\nu_1} = K,
+\]
+\wordeq{or}{\frac{\dfrac{\epsilon_e}{1 + \epsilon_e/2}\left(\dfrac{\epsilon_e/2}{1 + \epsilon_e/2}\right)^{\!1/2}}{\dfrac{1 - \epsilon_e}{1 + \epsilon_e/2}}\,P^{1/2} = K,}
+\wordeq{or}{\frac{\epsilon_e^{3/2}}{(2 + \epsilon_e)^{1/2}(1 - \epsilon_e)}\,P^{1/2} = K.}
+When the equilibrium value of the degree of reaction $\epsilon_e$ is very much smaller than unity, this equation reduces to
+\[
+K = \sqrt{\frac{\epsilon_e^3P}{2}}.
+\]
+
+In Table~\tr{16.3},%
+\ednote{The value $K = 4.48 \times 10^{-5}$ for 1561\,K in Table~16.3 is as printed. The exponent should be $-6$: $\epsilon_e = 3.4 \times 10^{-4}$ gives $K = 4.43 \times 10^{-6}$, and the printed $\log K = -5.36$ agrees with this.}
+experimental values of $\epsilon_e$ are given at a number of temperatures and at constant atmospheric pressure, along with the corresponding
+\begin{table}[tp]
+  \tabcaption{16.3}{H$_{\mathbf 2}$O $\bm{\reacts}$ H$_{\mathbf 2}$ + $\bm{\frac{1}{2}}$O$_{\mathbf 2}$ ($\bm{P = 1}$\,atm)}
+  \begin{tabular*}{\linewidth}{@{\extracolsep{\fill}}@{\quad}ccccc@{\quad}}
+    \tablebar
+    \begin{tabular}{@{}c@{}}\textbf{Temp.,}\\\textbf{K}\end{tabular} &
+    \begin{tabular}{@{}c@{}}$\bm{\epsilon_e}$\\\textbf{(measured)}\end{tabular} &
+    \begin{tabular}{@{}c@{}}$\displaystyle \bm{K = \frac{\epsilon^{3/2}P^{1/2}}{(2 + \epsilon_e)^{1/2}(1 - \epsilon_e)}}$\textbf{,}\\[1.8ex]\phantom{$\bm{K = {}}$}\textbf{(atm)}$^{\mathbf{1/2}}$\end{tabular} &
+    \textbf{Log} $\bm{K}$ &
+    $\displaystyle \bm{\frac{1}{T}}$\\
+    \tablerule
+    1500 & $1.97 \times 10^{-4}$ & $1.95 \times 10^{-6}$ & $-5.71$ & $6.67 \times 10^{-4}$\\
+    1561 & $\phantom{0}3.4 \times 10^{-4}$ & $4.48 \times 10^{-5}$ & $-5.36$ & $6.41 \times 10^{-4}$\\
+    1705 & $\phantom{0}1.2 \times 10^{-3}$ & $2.95 \times 10^{-5}$ & $-4.53$ & $5.87 \times 10^{-4}$\\
+    2155 & $\phantom{0}1.2 \times 10^{-2}$ & $\phantom{0}9.0 \times 10^{-4}$ & $-3.05$ & $4.64 \times 10^{-4}$\\
+    2257 & $1.77 \times 10^{-2}$ & $1.67 \times 10^{-3}$ & $-2.78$ & $4.43 \times 10^{-4}$\\
+    2300 & $\phantom{0}2.6 \times 10^{-2}$ & $2.95 \times 10^{-3}$ & $-2.53$ & $4.35 \times 10^{-4}$\\
+    \tableend
+  \end{tabular*}
+\end{table}
+% Source PDF 441
+\origpage{419}%
+values of $K$, $\log K$, and $1/T$. The graph of $\log K$ against $1/T$ is shown in Fig.~\fr{16-1}, where it is seen that the points lie on a straight line with a slope equal to $-13{,}100\unit{K}$. It follows, therefore, that the heat of dissociation at the average temperature of about 1900\,K is equal to
+\begin{align*}
+\Delta H &= -2.30R \times -13{,}100\unit{K}\\
+&= 251\unit{kJ/mol}.
+\end{align*}
+\begin{figure}[tp]
+  \centering
+  \input{figures/fig16-01}
+  \figcaption{16-1}{Graph of $\log K$ against $1/T$ for dissociation of water vapor.}
+\end{figure}
+
+It is rather difficult to measure the heat of reaction accurately by a direct calorimetric method. Most heats of reaction are obtained either with the aid of the van't Hoff isobar or by means of an electrochemical cell. In a few cases in which it is possible to measure the equilibrium constant over a very wide temperature range, the graph of $\log K$ against $1/T$ is found to have a variable slope, indicating that the heat of reaction depends on the temperature. Such a graph is impossible to obtain in most cases, however, since at low temperatures a reaction either does not proceed or, if it does, then the equilibrium value of the degree of reaction is too small to measure. Thus, in the case of the dissociation of water vapor, the degree of dissociation at room temperature and atmospheric pressure is about $10^{-27}$, which means that, under these conditions, not even one molecule of H$_2$O dissociates.
+
+% Source PDF 442
+\origpage{420}%
+To obtain the heat of reaction at any desired temperature, it is necessary to know the temperature dependence of the specific heats of all the reacting gases. Since
+\[
+\Delta H = \nu_3h_3 + \nu_4h_4 - \nu_1h_1 - \nu_2h_2
+\]
+\wordeq{and}{h_j = h_{0j} + \int c_{Pj}\,dT,}
+then
+\[
+\Delta H = \nu_3h_{03} + \nu_4h_{04} - \nu_1h_{01} - \nu_2h_{02} + \int(\nu_3c_{P3} + \nu_4c_{P4} - \nu_1c_{P1} - \nu_2c_{P2})\,dT.
+\]
+Denoting the constant part by $\Delta H_0$, thus:
+\begin{equation}
+\Delta H_0 = \nu_3h_{03} + \nu_4h_{04} - \nu_1h_{01} - \nu_2h_{02},
+\eqn{16.7}
+\end{equation}
+and defining
+\begin{equation}
+\Delta C_P = \nu_3c_{P3} + \nu_4c_{P4} - \nu_1c_{P1} - \nu_2c_{P2},
+\eqn{16.8}
+\end{equation}
+\wordeqn{we get}{16.9}{\boxed{\;\Delta H = \Delta H_0 + \int\Delta C_P\,dT.\;}}
+The integral can be determined by substituting for the $c_{Pj}$'s the empirical equations expressing their temperature dependence. If $\Delta H$ is known at one temperature, therefore, $\Delta H_0$ can be calculated and the equation may be used to provide $\Delta H$ at any temperature.
+
+\sect{Nernst's Equation}
+
+The equilibrium constant is defined by the equation
+\[
+\ln K = -(\nu_3\phi_3 + \nu_4\phi_4 - \nu_1\phi_1 - \nu_2\phi_2),
+\]
+\wordeq{where}{\phi_j = \frac{h_{0j}}{RT} - \frac{1}{R}\int\frac{\int c_{Pj}\,dT}{T^2}\,dT - \frac{s_{0j}}{R}.}
+We have, therefore,
+\begin{align*}
+\ln K = {}&{-}\frac{1}{RT}(\nu_3h_{03} + \nu_4h_{04} - \nu_1h_{01} - \nu_2h_{02})\\
+&{+}\,\frac{1}{R}\int\frac{\int(\nu_3c_{P3} + \nu_4c_{P4} - \nu_1c_{P1} - \nu_2c_{P2})\,dT}{T^2}\,dT\\
+&{+}\,\frac{1}{R}(\nu_3s_{03} + \nu_4s_{04} - \nu_1s_{01} - \nu_2s_{02}).
+\end{align*}
+\wordeq{Defining}{\Delta S_0 = \nu_3s_{03} + \nu_4s_{04} - \nu_1s_{01} - \nu_2s_{02},}
+the equation becomes
+% Source PDF 443
+\origpage{421}%
+\begin{equation}
+\boxed{\;\ln K = -\frac{\Delta H_0}{RT} + \frac{1}{R}\int\frac{\int\Delta C_P\,dT}{T^2}\,dT + \frac{\Delta S_0}{R},\;}
+\eqn{16.10}
+\end{equation}
+which is known as \emph{Nernst's equation.}
+
+An interesting application of Nernst's equation was made by Megh Nad Saha to the thermal ionization of a monatomic gas. If a monatomic gas is heated to a high enough temperature, then some ionization occurs and the atoms, ions, and electrons may be regarded as a mixture of three ideal monatomic gases undergoing the reaction
+\[
+B \reacts B^+ + e.
+\]
+Starting with $n_0$ moles of atoms alone, the state of affairs at equilibrium is shown in Table~\tr{16.4}. For this reaction,
+\begin{align*}
+\ln K &= \ln\frac{x_3^{\nu_3}x_4^{\nu_4}}{x_1^{\nu_1}}\,P^{\nu_3+\nu_4-\nu_1}\\
+&= \ln\frac{[\epsilon_e/(1 + \epsilon_e)][\epsilon_e/(1 + \epsilon_e)]}{(1 - \epsilon_e)/(1 + \epsilon_e)}\,P,
+\end{align*}
+\wordeq{or}{\ln K = \ln\frac{\epsilon_e^2}{1 - \epsilon_e^2}\,P.}
+\begin{table}[tp]
+  \tabcaption{16.4}{$\bm{B \reacts B^+ + e}$}
+  \renewcommand{\arraystretch}{1.25}
+  \begin{tabular*}{\linewidth}{@{\extracolsep{\fill}}@{\quad}cccc@{\quad}}
+    \tablebar
+    $\bm{B}$ & $\bm{\nu}$ & $\bm{n}$ & $\bm{x}$\\
+    \tablerule
+    $B_1 = B$\phantom{$^+$} & $\nu_1 = 1$ & $n_1 = n_0(1 - \epsilon_e)$ & $x_1 = \dfrac{1 - \epsilon_e}{1 + \epsilon_e}$\\[2.2ex]
+    $B_3 = B^+$ & $\nu_3 = 1$ & $n_3 = n_0\epsilon_e$\phantom{$(1-{})$} & $x_3 = \dfrac{\epsilon_e}{1 + \epsilon_e}$\\[2.2ex]
+    $B_4 = e$\phantom{$^+$} & $\nu_4 = 1$ & $n_4 = n_0\epsilon_e$\phantom{$(1-{})$} & $x_4 = \dfrac{\epsilon_e}{1 + \epsilon_e}$\\[1.4ex]
+     & $\nu_3 + \nu_4 - \nu_1 = 1$ & $\sum n_j = n_0(1 + \epsilon_e)$ & \\
+    \tableend
+  \end{tabular*}
+\end{table}
+
+$\Delta H_0$ is the amount of energy necessary to ionize 1\,mol of atoms. If we denote the \emph{ionization potential} of the atom in volts by $E$, then $\Delta H_0 = FE$, where $F$ is Faraday's constant. Since the three gases are monatomic, each $c_{Pj}$ is equal to $\frac{5}{2}R$. Therefore, $\Delta C_P = \frac{5}{2}R$, and
+\[
+\frac{1}{R}\int\frac{\int\Delta C_P\,dT}{T^2}\,dT = \tfrac{5}{2}\ln T.
+\]
+Let us put
+\[
+\frac{\Delta S_0}{R} = \ln D.
+\]
+% Source PDF 444
+\origpage{422}%
+Introducing these results into Nernst's equation, we get
+\[
+\ln\frac{\epsilon_e^2}{1 - \epsilon_e^2}\,P = -\frac{FE}{RT} + \tfrac{5}{2}\ln T + \ln D.
+\]
+Expressing $P$ in atmospheres, changing to common logarithms, and introducing the value of $D$ from statistical mechanics, Saha finally obtained the formula
+\begin{equation}
+\log\frac{\epsilon_e^2}{1 - \epsilon_e^2}\,P(\text{atm}) = -(5050\unit{K/V})\frac{E}{T} + \tfrac{5}{2}\log T + \log\frac{\omega_{\mathrm i}\omega_{\mathrm e}}{\omega_{\mathrm a}} - 6.491,
+\eqn{16.11}
+\end{equation}
+where $\omega_{\mathrm i}$, $\omega_{\mathrm e}$, and $\omega_{\mathrm a}$ are constants that refer, respectively, to the ion, the electron, and the atom.
+
+In order to apply Saha's equation to a specific problem, it is necessary to know the ionization potential and the $\omega_j$'s. A complete discussion of these quantities is beyond the scope of this book. Values of these constants for a few elements are listed in Table~\tr{16.5}. The constant $\omega_{\mathrm e}$ for an electron is 2.
+\begin{table}[tp]
+  \tabcaption{16.5}{Values of E and $\bm{\omega}$}
+  \begin{tabular*}{\linewidth}{@{\extracolsep{\fill}}@{\quad}cccc@{\quad}}
+    \tablebar
+    \textbf{Element} & $\bm{E}$\textbf{, V} & $\bm{\omega}_{\mathbf a}$ & $\bm{\omega}_{\mathbf i}$\\
+    \tablerule
+    Na & 5.139 & 2 & 1\\
+    Cs & 3.894 & 2 & 1\\
+    Ca & 6.113 & 1 & 2\\
+    Cd & 8.993 & 1 & 2\\
+    Zn & 9.394 & 1 & 2\\
+    Tl & 6.108 & 2 & 1\\
+    \tableend
+  \end{tabular*}
+\end{table}
+
+Saha applied his equation to the determination of the temperature of a stellar atmosphere. The spectrum of a star contains lines which originate from atoms (\emph{arc lines}) and also those which originate from ions (\emph{spark lines}). A comparison of the intensity of a spark line with that of an arc line, both referring to the same element, gives rise to a value of the degree of ionization $\epsilon_e$. When a star is treated as a sphere of ideal gas, it is possible to obtain an estimate of the pressure of a stellar atmosphere. Since all the other quantities are known, the temperature can be calculated.
+
+% Source PDF 445
+\origpage{423}%
+\sect{Affinity}
+
+It was shown in Sec.~\sr{15.5} that the molar Gibbs function of an ideal gas at temperature $T$ and pressure $P$ is equal to
+\[
+g = RT(\phi + \ln P).
+\]
+If we have four gases that can engage in the reaction
+\[
+\nu_1 B_1 + \nu_2 B_2 \reacts \nu_3 B_3 + \nu_4 B_4,
+\]
+then we define the change of Gibbs function of the reaction by the expression
+\begin{equation}
+\Delta G = \nu_3g_3 + \nu_4g_4 - \nu_1g_1 - \nu_2g_2,
+\eqn{16.12}
+\end{equation}
+where the $g_j$'s refer to the gases completely separated at $T$, $P$. It should be emphasized that $\Delta G$ is defined in terms of the separate Gibbs functions of the gases, not in terms of the mixture. Among American chemists, $\Delta G$ is known as the \emph{free-energy change}. The connection between $\Delta G$ and the behavior of the gases when mixed is shown by introducing the values of the $g_j$'s. Thus,
+\[
+\Delta G = RT(\nu_3\phi_3 + \nu_4\phi_4 - \nu_1\phi_1 - \nu_2\phi_2) + RT\ln P^{\nu_3+\nu_4-\nu_1-\nu_2}.
+\]
+\wordeq{But,}{\ln K = -(\nu_3\phi_3 + \nu_4\phi_4 - \nu_1\phi_1 - \nu_2\phi_2);}
+\wordeqn{therefore,}{16.13}{\Delta G = -RT\ln K + RT\ln P^{\nu_3+\nu_4-\nu_1-\nu_2}.}
+Recall that $K$ also contains the pressure $P$ raised to the $(\nu_3 + \nu_4 - \nu_1 - \nu_2)$th power. It follows, therefore, that the above equation will be satisfied when both $P$'s are measured in the same units, whatever the units are. If we express $P$ in atmospheres, as usual, and calculate $\Delta G$ when each gas is at a pressure of 1\,atm, then the second term on the right drops out. Under these conditions, $\Delta G$ is known as the \emph{standard Gibbs function change}, and is denoted by $\Delta G^\circ$. Therefore,
+\begin{equation}
+\boxed{\;\Delta G^\circ = -RT\ln K.\;}
+\eqn{16.14}
+\end{equation}
+
+Let us imagine that $\nu_1$ moles of gas $B_1$ and $\nu_2$ moles of gas $B_2$ are mixed at uniform temperature $T$ and pressure $P$ and that a chemical reaction occurs, thereby forming constituents $B_3$ and $B_4$. At any moment when the degree of reaction is $\epsilon$, the Gibbs function of the mixture is
+\[
+G = \mu_1n_1 + \mu_2n_2 + \mu_3n_3 + \mu_4n_4,
+\]
+\wordeq{where}{\begin{aligned}[t]
+n_1 &= \nu_1(1 - \epsilon), &\qquad n_3 &= \nu_3\,\epsilon,\\
+n_2 &= \nu_2(1 - \epsilon), &\qquad n_4 &= \nu_4\,\epsilon,
+\end{aligned}}
+and each chemical potential is a function of $T$, $P$, and $\epsilon$. It follows that $G$ is a function of $T$, $P$, and $\epsilon$; therefore, at constant $T$ and $P$, $G$ is a function of $\epsilon$ only. The graph of $G$ against $\epsilon$ has somewhat the form shown in Fig.~\fr{16-2}.
+
+At the equilibrium point where $\epsilon = \epsilon_e$, the curve has a minimum at which
+% Source PDF 446
+\origpage{424}%
+\[
+\pdc{G}{\epsilon}{T,P} = 0 \qquad (\text{at } \epsilon = \epsilon_e).
+\]
+The slopes of the curve at the points $\epsilon = 0$ and $\epsilon = 1$ may be calculated from Eq.~\er{15.26}, namely,
+\[
+dG_{T,P} = (n_0 + n_0')(\nu_3\mu_3 + \nu_4\mu_4 - \nu_1\mu_1 - \nu_2\mu_2)\,d\epsilon,
+\]
+which, in this case, becomes
+\begin{equation}
+\pdc{G}{\epsilon}{T,P} = \nu_3\mu_3 + \nu_4\mu_4 - \nu_1\mu_1 - \nu_2\mu_2.
+\eqn{16.15}
+\end{equation}
+\wordeq{Since}{\mu_j = RT(\phi_j + \ln P + \ln x_j)}
+\wordeq{and}{g_j = RT(\phi_j + \ln P),}
+the chemical potential may be written in convenient form:
+\[
+\mu_j = g_j + RT\ln x_j.
+\]
+Therefore,
+\begin{align*}
+\pdc{G}{\epsilon}{T,P} = {}&\nu_3g_3 + \nu_4g_4 - \nu_1g_1 - \nu_2g_2\\
+&\quad{}+ RT(\nu_3\ln x_3 + \nu_4\ln x_4 - \nu_1\ln x_1 - \nu_2\ln x_2),
+\end{align*}
+\wordeqn{or}{16.16}{\pdc{G}{\epsilon}{T,P} = \Delta G + RT\ln\frac{x_3^{\nu_3}x_4^{\nu_4}}{x_1^{\nu_1}x_2^{\nu_2}}.}
+It should be borne in mind that the $x_j$'s in this equation are not equilibrium values, but correspond to \emph{any} value of $\epsilon$. Now, when $\epsilon = 0$, there are no final constituents (products of the reaction) and, therefore, both $x_3$ and $x_4$ are zero. Hence,
+\[
+\pdc{G}{\epsilon}{T,P} = -\infty \qquad (\text{at } \epsilon = 0).
+\]
+On the other hand, when $\epsilon = 1$, there are no initial constituents (reactants) and, therefore, $x_1$ and $x_2$ are zero. Hence,
+\[
+\pdc{G}{\epsilon}{T,P} = +\infty \qquad (\text{at } \epsilon = 1).
+\]
+The graph in Fig.~\fr{16-2} has these properties.
+\begin{figure}[tp]
+  \begin{minipage}[b]{.65\linewidth}\input{figures/fig16-02}\end{minipage}\hfill
+  \begin{minipage}[b]{.31\linewidth}
+    \figcaption{16-2}{Graph of $G$ against $\epsilon$ at constant $T$ and $P$.}
+  \end{minipage}
+\end{figure}
+
+Consider the point $\epsilon = \frac{1}{2}$ at which there are $\nu_1/2$ moles of gas $B_1$, $\nu_2/2$ moles of gas $B_2$, $\nu_3/2$ moles of gas $B_3$, and $\nu_4/2$ moles of gas $B_4$. At this point, the constituents are present in proportion to their stoichiometric coefficients $\nu$, and the mole fractions are
+% Source PDF 447
+\origpage{425}%
+\begin{alignat*}{2}
+x_1 &= \frac{\nu_1}{\sum\nu_j}, &\qquad x_3 &= \frac{\nu_3}{\sum\nu_j},\\
+x_2 &= \frac{\nu_2}{\sum\nu_j}, &\qquad x_4 &= \frac{\nu_4}{\sum\nu_j}.
+\end{alignat*}
+
+The slope of the curve at this point indicates whether such a mixture is in equilibrium or not. If this slope is positive, then the equilibrium point is to the left; that is, when both the initial and final constituents are mixed, there will be a tendency for the reaction to proceed to the left, causing initial constituents to be formed. Conversely, if the slope of the curve at $\epsilon = \frac{1}{2}$ is negative, then the equilibrium point is to the right; or when both initial and final constituents are mixed, there will be a tendency for the reaction to proceed to the right, causing final constituents to be formed. Finally, if this slope is zero, a mixture of both initial and final constituents is in equilibrium, and there is no tendency for the reaction to proceed at all.
+
+It is seen, therefore, that the \emph{sign} of the slope of the $G\epsilon$-curve at $\epsilon = \frac{1}{2}$ is an indication of the behavior of a system composed of initial and final constituents mixed in proportion to their stoichiometric coefficients. Furthermore, it is obvious from the curve that the \emph{magnitude} of this slope is a measure of the departure from, or nearness to, equilibrium of such a mixture. We shall call the slope of the $G\epsilon$-curve at the point $\epsilon = \frac{1}{2}$ the \emph{affinity} of the reaction, which is equal to
+% Source PDF 448
+\origpage{426}%
+\begin{equation}
+\pdc{G}{\epsilon}{T,P}(\epsilon = \tfrac{1}{2}) = \Delta G + RT\ln\frac{(\nu_3/\sum\nu)^{\nu_3}(\nu_4/\sum\nu)^{\nu_4}}{(\nu_1/\sum\nu)^{\nu_1}(\nu_2/\sum\nu)^{\nu_2}}.
+\eqn{16.17}
+\end{equation}
+This equation is true at all temperatures and pressures. Let us choose $T = 298\unit{K}$ and $P = 1\unit{atm}$. The last term on the right is a constant for each reaction. When all the stoichiometric coefficients $\nu_j$ are unity, this term is zero. In general, its value is much less than $\Delta G^\circ_{298}$. Consequently, $\Delta G^\circ_{298}$ has more effect on the quantity $(\partial G/\partial\epsilon)_{T,P}$ than the other term. We may write, therefore,%
+\ednote{Equation (16.18) is as printed. The summation sign is superfluous: $\Delta G^\circ_{298}$ already is the change for the whole reaction, by Eq.~\er{16.12}.}
+\begin{equation}
+\boxed{\;\pd{G}{\epsilon}\left[\,\begin{array}{@{}l@{}}\;\epsilon = \frac{1}{2}\\ T = 298\unit{K}\\ P = 1\unit{atm}\end{array}\,\right] \sim \sum\Delta G^\circ_{298}.\;}
+\eqn{16.18}
+\end{equation}
+
+Therefore, \emph{the standard Gibbs function change at 298\,K is an indication of the direction and amount to which a reaction will proceed at this temperature.} For example $\Delta G^\circ_{298}$ for the water-vapor reaction is a large positive number, meaning that the equilibrium point is far to the left of $\epsilon = \frac{1}{2}$; therefore, $\epsilon_e$ is very small. Again, $\Delta G^\circ_{298}$ is a large negative number for the reaction $\mathrm{NO \reacts \frac{1}{2}N_2 + \frac{1}{2}O_2}$; therefore, the equilibrium point is far to the right of $\epsilon = \frac{1}{2}$, and $\epsilon_e$ is almost unity.
+
+\sect{Displacement of Equilibrium}
+
+The equilibrium value of the degree of reaction was obtained by setting $(\partial G/\partial\epsilon)_{T,P}$ equal to zero. This condition, however, is also the condition that $G$ be a maximum as well as a minimum. In order to verify that $G$ is a minimum, it is necessary to show that $(\partial^2G/\partial\epsilon^2)_{T,P}$ is positive at the equilibrium point. For a mixture of arbitrary amounts of four chemically active ideal gases, we have
+\[
+\pdc{G}{\epsilon}{T,P} = (n_0 + n_0')\left(\Delta G + RT\ln\frac{x_3^{\nu_3}x_4^{\nu_4}}{x_1^{\nu_1}x_2^{\nu_2}}\right)
+\]
+for all values of $\epsilon$. Therefore, since $\Delta G$ is a function of $T$ and $P$ only,
+\begin{equation}
+\left(\frac{\partial^2G}{\partial\epsilon^2}\right)_{\!T,P} = (n_0 + n_0')RT\,\frac{d}{d\epsilon}\ln\frac{x_3^{\nu_3}x_4^{\nu_4}}{x_1^{\nu_1}x_2^{\nu_2}}.
+\eqn{16.19}
+\end{equation}
+The right-hand member of this equation can be easily evaluated for any value of $\epsilon$ (the details of this calculation are found in Prob.~\probr{16.14}), and is found to be
+\begin{equation}
+\frac{d}{d\epsilon}\ln\frac{x_3^{\nu_3}x_4^{\nu_4}}{x_1^{\nu_1}x_2^{\nu_2}} = \frac{n_0 + n_0'}{\sum n_j}\left[\frac{\nu_1^2}{x_1} + \frac{\nu_2^2}{x_2} + \frac{\nu_3^2}{x_3} + \frac{\nu_4^2}{x_4} - (\Delta\nu)^2\right],
+\eqn{16.20}
+\end{equation}
+where $\Delta\nu = \nu_3 + \nu_4 - \nu_1 - \nu_2$. It may be proved rigorously that the expression in brackets is positive for all values of the $\nu_j$'s and $x_j$'s. The proof, however, is
+% Source PDF 449
+\origpage{427}%
+rather lengthy. If we do not insist on complete generality but choose as starting conditions $n_0\nu_1$ moles of $B_1$ and $n_0\nu_2$ moles of $B_2$, with no amount of $B_3$ and $B_4$, then the preceding equation reduces to the following simple form (also found in Prob.~\probr{16.14}):
+\begin{equation}
+\frac{d}{d\epsilon}\ln\frac{x_3^{\nu_3}x_4^{\nu_4}}{x_1^{\nu_1}x_2^{\nu_2}} = \frac{n_0}{\sum n_j}\,\frac{(\nu_1 + \nu_2)(\nu_3 + \nu_4)}{\epsilon(1 - \epsilon)}.
+\eqn{16.21}
+\end{equation}
+Since the right-hand term of this equation is always positive for all $\nu_j$'s and all values of $\epsilon$, it follows that $(\partial^2G/\partial\epsilon^2)_{T,P}$ is always positive; hence, when $\epsilon = \epsilon_e$, $G$ is a minimum and not a maximum. It will be seen that this result plays an important role in determining the displacement of equilibrium when the temperature or the pressure is changed.
+
+Let us consider, first, the effect on the equilibrium value of the degree of reaction of a change of temperature at constant pressure. We know that, at equilibrium, the law of mass action provides us with a relation among $T$, $\epsilon_e$, and $P$, which may be written in the form
+\[
+\ln K = \ln\left(\frac{x_3^{\nu_3}x_4^{\nu_4}}{x_1^{\nu_1}x_2^{\nu_2}}\right)_{\!\epsilon=\epsilon_0} + (\nu_3 + \nu_4 - \nu_1 - \nu_2)\ln P,
+\]
+where $\ln K$ is a function of $T$ only,%
+\ednote{As printed. The subscript in the preceding equation should be $\epsilon = \epsilon_e$, as in Eq.~\er{16.2}.}
+and the first term on the right is a function of $\epsilon_e$ only. Now,
+\begin{align*}
+\pdc{\epsilon_e}{T}{P} &= \pdc{\epsilon_e}{\ln K}{P}\pdc{\ln K}{T}{P}\\
+&= \frac{(d\ln K)/dT}{(\partial\ln K/\partial\epsilon_e)_P}.
+\end{align*}
+Using the van't Hoff isobar to evaluate the numerator, and the law of mass action to evaluate the denominator, we get
+\begin{equation}
+\boxed{\;\pdc{\epsilon_e}{T}{P} = \frac{\Delta H}{RT^2\,d[\ln(x_3^{\nu_3}x_4^{\nu_4}/x_1^{\nu_1}x_2^{\nu_2})]/d\epsilon_e}.\;}
+\eqn{16.22}
+\end{equation}
+Since we have already mentioned that the denominator on the right is positive, it follows that the sign of $(\partial\epsilon_e/\partial T)_P$ is determined by the sign of $\Delta H$. Therefore, \emph{an increase of temperature at constant pressure causes a displacement in the equilibrium value of the degree of reaction in the direction in which the heat of reaction is absorbed.}
+
+To determine the effect of a change of pressure at constant temperature, we write
+\begin{align*}
+\pdc{\epsilon_e}{P}{T} &= -\pdc{\epsilon_e}{\ln K}{P}\pdc{\ln K}{P}{\epsilon_e}\\
+&= -\frac{(\partial\ln K/\partial P)_{\epsilon_e}}{(\partial\ln K/\partial\epsilon_e)_P}.
+\end{align*}
+% Source PDF 450
+\origpage{428}%
+Using the law of mass action to evaluate both numerator and denominator, we get
+\begin{equation}
+\boxed{\;\pdc{\epsilon_e}{P}{T} = -\frac{\nu_3 + \nu_4 - \nu_1 - \nu_2}{P\,d[\ln(x_3^{\nu_3}x_4^{\nu_4}/x_1^{\nu_1}x_2^{\nu_2})]/d\epsilon_e}.\;}
+\eqn{16.23}
+\end{equation}
+The numerator on the right is proportional to the change in the number of moles of the constituents as the reaction proceeds to the right. If the numerator is positive, then the volume increases at constant $T$ and $P$. Therefore, \emph{an increase of pressure at constant temperature causes a displacement in the equilibrium value of the degree of reaction in the direction in which a decrease of volume takes place.}
+
+\sect{Heat Capacity of Reacting Gases in Equilibrium}
+
+Let us consider, as usual, a mixture of arbitrary amounts of four ideal gases capable of undergoing the reaction
+\[
+\nu_1 B_1 + \nu_2 B_2 \reacts \nu_3 B_3 + \nu_4 B_4.
+\]
+At equilibrium, the enthalpy of the mixture is
+\[
+H = \sum n_jh_j,
+\]
+\wordeq{where}{\begin{aligned}[t]
+n_1 &= (n_0 + n_0')\nu_1(1 - \epsilon_e), &\qquad n_3 &= (n_0 + n_0')\nu_3\epsilon_e,\\
+n_2 &= (n_0 + n_0')\nu_2(1 - \epsilon_e) + N_2, &\qquad n_4 &= (n_0 + n_0')\nu_4\epsilon_e + N_4,
+\end{aligned}}
+and $\epsilon_e$ is the equilibrium value of the degree of reaction. Suppose that an infinitesimal change of temperature occurs \emph{at constant pressure} in such a way that equilibrium is maintained. Then, $\epsilon_e$ will change to the value $\epsilon_e + d\epsilon_e$ and the enthalpy will change by the amount
+\[
+dH_P = \sum n_j\,dh_j + \sum h_j\,dn_j.
+\]
+Since $dh_j = c_{Pj}\,dT$ and $dn_j = \pm(n_0 + n_0')\nu_j\,d\epsilon_e$,
+\[
+dH_P = \sum n_jc_{Pj}\,dT + (n_0 + n_0')(\nu_3h_3 + \nu_4h_4 - \nu_1h_1 - \nu_2h_2)\,d\epsilon_e,
+\]
+and the heat capacity of the reacting gas mixture is
+\[
+C_P = \pdc{H}{T}{P} = \sum n_jc_{Pj} + (n_0 + n_0')\Delta H\pdc{\epsilon_e}{T}{P}.
+\]
+From the preceding section,
+\[
+\pdc{\epsilon_e}{T}{P} = \frac{\Delta H}{RT^2\,d[\ln(x_3^{\nu_3}x_4^{\nu_4}/x_1^{\nu_1}x_2^{\nu_2})]/d\epsilon_e};
+\]
+% Source PDF 451
+\origpage{429}%
+consequently,
+\begin{equation}
+\boxed{\;C_P = \sum n_jc_{Pj} + (n_0 + n_0')\frac{(\Delta H)^2}{RT^2\,d[\ln(x_3^{\nu_3}x_4^{\nu_4}/x_1^{\nu_1}x_2^{\nu_2})]/d\epsilon_e}.\;}
+\eqn{16.24}
+\end{equation}
+As an example, consider the equilibrium mixture of H$_2$O vapor, H$_2$, and O$_2$ caused by the dissociation of 1\,mol of H$_2$O at 1\,atm and 1900\,K. We have $n_0 = 1$, $n_0' = 0$, $\Delta H = 250\unit{kJ/mol}$, $R = 8.31\unit{J/mol\cdot K}$, $\epsilon_e = 3.2 \times 10^{-3}$, $\sum n_j = n_0(1 + \epsilon_e/2)$, $\nu_1 = 1$, $\nu_2 = 0$, $\nu_3 = 1$, $\nu_4 = \frac{1}{2}$, and%
+\ednote{The result 4.32\,J/K at the end of this example is as printed. The numbers of the line before it give 4.44\,J/K.}
+\[
+\frac{d}{d\epsilon_e}\ln\frac{x_3^{\nu_3}x_4^{\nu_4}}{x_1^{\nu_1}x_2^{\nu_2}} = \frac{n_0}{\sum n_j}\,\frac{(\nu_1 + \nu_2)(\nu_3 + \nu_4)}{\epsilon_e(1 - \epsilon_e)}.
+\]
+\begin{flalign*}
+\text{Hence,} && C_P - \sum n_jc_{Pj} &= \frac{(\Delta H)^2(1 + \epsilon_e/2)\epsilon_e(1 - \epsilon_e)}{RT^2(\nu_1 + \nu_2)(\nu_3 + \nu_4)} &&\\
+&& &= \frac{(250{,}000)^2 \times 3.2 \times 10^{-3}}{8.31 \times (1900)^2 \times \frac{3}{2}} &&\\
+&& &= 4.32\unit{J/K}. &&
+\end{flalign*}
+
+\problems
+
+\begin{problem}{16.1}
+Show that the law of mass action may be written
+\[
+\frac{p_3^{\nu_3}p_4^{\nu_4}}{p_1^{\nu_1}p_2^{\nu_2}} = K,
+\]
+where the $p$'s are the equilibrium values of the partial pressures.
+\end{problem}
+
+\begin{problem}{16.2}
+If we start with $n_0$ moles of NH$_3$, which dissociates according to the equation $\mathrm{NH_3 \reacts \frac{1}{2}N_2 + \frac{3}{2}H_2}$, show that, at equilibrium,
+\[
+K = \frac{\sqrt{27}}{4}\,\frac{\epsilon_e^2}{1 - \epsilon_e^2}\,P.
+\]
+\end{problem}
+
+\begin{problem}{16.3}
+Starting with $n_0$ moles of CO and $3n_0$ moles of H$_2$, which react according to the equation $\mathrm{CO + 3H_2 \reacts CH_4 + H_2O}$, show that, at equilibrium,
+\[
+K = \frac{4\epsilon_e^2(2 - \epsilon_e)^2}{27(1 - \epsilon_e)^4P^2}.
+\]
+\end{problem}
+
+\begin{problem}{16.4}
+A mixture of $n_0\,\nu_1$ moles of $B_1$ and $n_0\,\nu_2$ moles of $B_2$ at temperature $T$ and pressure $P$ occupies a volume $V_0$. When the reaction
+\[
+\nu_1 B_1 + \nu_2 B_2 \reacts \nu_3 B_3 + \nu_4 B_4
+\]
+has come to equilibrium at the same $T$ and $P$, the volume is $V_e$. Show that
+% Source PDF 452
+\origpage{430}%
+\[
+\epsilon_e = \frac{V_e - V_0}{V_0}\,\frac{\nu_1 + \nu_2}{\nu_3 + \nu_4 - \nu_1 - \nu_2}.
+\]
+\end{problem}
+
+\begin{problem}{16.5}
+At 35\degC{} and 1\,atm, the degree of dissociation of N$_2$O$_4$ at equilibrium is 0.27.
+\begin{parts}
+\item Calculate $K$.
+\item Calculate $\epsilon_e$ at the same temperature when the pressure is 100\,mm Hg.
+\item The equilibrium constant for the dissociation of N$_2$O$_4$ has the values 0.664 and 0.141 at the temperatures 318\,K and 298\,K, respectively. Calculate the average heat of reaction within this temperature range.
+\end{parts}
+\end{problem}
+
+\begin{problem}{16.6}
+The equilibrium constant of reaction $\mathrm{SO_3 \reacts SO_2 + \frac{1}{2}O_2}$ has the following values:
+
+\smallskip
+{\small\begin{tabular}{@{}l@{\hspace{3em}}l@{\hspace{2em}}l@{\hspace{2em}}l@{\hspace{2em}}l@{}}
+Kelvin temperature & 800 & 900 & 1000 & 1105\\
+Equilibrium constant & 0.0319 & 0.153 & 0.540 & 1.59
+\end{tabular}}
+
+\smallskip
+Determine the average heat of dissociation graphically.
+\end{problem}
+
+\begin{problem}{16.7}
+Calculate the degree of ionization of cesium vapor at $10^{-6}\unit{atm}$ at the two temperatures 2260\,K and 2520\,K.
+\end{problem}
+
+\begin{problem}{16.8}
+Calculate the degree of ionization of calcium vapor in the sun's chromosphere. The temperature and pressure of the sun's chromosphere are approximately 6000\,K and $10^{-10}\unit{atm}$, respectively.
+\end{problem}
+
+\begin{problem}{16.9}
+\begin{parts}[topsep=0pt]
+\item Show that
+\[
+\Delta G = \Delta H + T\left(\frac{\partial\,\Delta G}{\partial T}\right)_{\!P}.
+\]
+\item Show that
+\[
+\Delta G = -RT\ln\frac{x_3^{\nu_3}x_4^{\nu_4}}{x_1^{\nu_1}x_2^{\nu_2}},
+\]
+where the $x$'s are equilibrium values.
+\end{parts}
+\end{problem}
+
+\begin{problem}{16.10}
+Calculate the heat capacity of the equilibrium mixture of Prob.~\probr{16.7} at the temperature of 2260\,K.
+\end{problem}
+
+\begin{problem}{16.11}
+When 1\,mol of HI dissociates according to the reaction
+\[
+\mathrm{HI \reacts \tfrac{1}{2}H_2 + \tfrac{1}{2}I_2}
+\]
+at $T = 675\unit{K}$, $K = 0.132$ and $\Delta H = 2950\unit{J/mol}$. Calculate $(\partial\epsilon_e/\partial T)_P$ at this temperature.
+\end{problem}
+
+\begin{problem}{16.12}
+Starting with $\nu_1$ moles of $B_1$ and $\nu_2$ moles of $B_2$, show that:
+\begin{parts}[itemsep=.8ex]
+\item At any value of $\epsilon$,
+\[
+G = \epsilon(\nu_3\mu_3 + \nu_4\mu_4 - \nu_1\mu_1 - \nu_2\mu_2) + \nu_1\mu_1 + \nu_2\mu_2.
+\]
+\item At equilibrium,
+\[
+G(\text{min}) = \nu_1\mu_{1_e} + \nu_2\mu_{2_e},
+\]
+% Source PDF 453
+\origpage{431}%
+where the subscript $e$ denotes an equilibrium value.
+\item $\displaystyle \frac{G - G(\text{min})}{RT} = \epsilon\left(\ln\frac{x_3^{\nu_3}x_4^{\nu_4}}{x_1^{\nu_1}x_2^{\nu_2}} - \ln\frac{x_{3e}^{\nu_3}x_{4e}^{\nu_4}}{x_{1e}^{\nu_1}x_{2e}^{\nu_2}}\right) + \ln x_1^{\nu_1}x_2^{\nu_2} - \ln x_{1e}^{\nu_1}x_{2e}^{\nu_2}.$
+\item At $\epsilon = 0$,
+\[
+\frac{G_0 - G(\text{min})}{RT} = \ln\left(\frac{\nu_1}{\nu_1 + \nu_2}\right)^{\!\nu_1}\left(\frac{\nu_2}{\nu_1 + \nu_2}\right)^{\!\nu_2} - \ln x_{1e}^{\nu_1}x_{2e}^{\nu_2}.
+\]
+\item At $\epsilon = 1$,
+\[
+\frac{G_1 - G(\text{min})}{RT} = \ln\left(\frac{\nu_3}{\nu_3 + \nu_4}\right)^{\!\nu_3}\left(\frac{\nu_4}{\nu_3 + \nu_4}\right)^{\!\nu_4} - \ln x_{3e}^{\nu_3}x_{4e}^{\nu_4}.
+\]
+\end{parts}
+\end{problem}
+
+\begin{problem}{16.13}
+In the case of the ionization of a monatomic gas, show that:
+\begin{parts}[itemsep=.8ex,topsep=.8ex]
+\item $\displaystyle \frac{G - G(\text{min})}{RT} = \epsilon\left(\ln\frac{\epsilon^2}{1 - \epsilon^2} - \ln\frac{\epsilon_e^2}{1 - \epsilon_e^2}\right) + \ln\frac{1 - \epsilon}{1 + \epsilon} - \ln\frac{1 - \epsilon_e}{1 + \epsilon_e}.$
+\item At $\epsilon = 0$,
+\[
+\frac{G_0 - G(\text{min})}{RT} = -\ln\frac{1 - \epsilon_e}{1 + \epsilon_e}.
+\]
+\item At $\epsilon = 1$,
+\[
+\frac{G_1 - G(\text{min})}{RT} = \ln\tfrac{1}{4} - \ln\frac{\epsilon_e^2}{(1 + \epsilon_e)^2}.
+\]
+\item Plot $[G - G(\text{min})]/2.30\,RT$ against $\epsilon$ for the ionization of cesium vapor at 2260\,K and $10^{-6}\unit{atm}$, using the result of Prob.~\probr{16.7}.
+\end{parts}
+\end{problem}
+
+\begin{problem}{16.14}
+\begin{parts}[topsep=0pt]
+\item Prove that, for a mixture of reacting ideal gases,
+\[
+\frac{d}{d\epsilon}\ln\frac{x_3^{\nu_3}x_4^{\nu_4}}{x_1^{\nu_1}x_2^{\nu_2}} = \frac{n_0 + n_0'}{\sum n_j}\,\frac{1}{\psi},
+\]
+\wordeq{where}{\frac{1}{\psi} = \frac{\nu_1^2}{x_1} + \frac{\nu_2^2}{x_2} + \frac{\nu_3^2}{x_3} + \frac{\nu_4^2}{x_4} - (\Delta\nu)^2,}
+\wordeq{and}{\Delta\nu = \nu_3 + \nu_4 - \nu_1 - \nu_2.}
+\item If we start with $n_0\nu_1$ moles of $B_1$ and $n_0\nu_2$ moles of $B_2$, and no $B_3$ or $B_4$, show that
+\[
+\psi = \frac{\epsilon(1 - \epsilon)}{(\nu_1 + \nu_2)(\nu_3 + \nu_4)}.
+\]
+\end{parts}
+\end{problem}
+
+\begin{problem}{16.15}
+% Source PDF 454
+\origpage{432}%
+Prove that, for a mixture of reacting ideal gases \emph{in equilibrium},
+\begin{parts}[itemsep=1.2ex,topsep=.8ex]
+\item $\displaystyle \pdc{V}{P}{T} = -\frac{V}{P} - \frac{(n_0 + n_0')RT(\Delta\nu)^2}{P^2(d/d\epsilon_e)\ln(x_3^{\nu_3}x_4^{\nu_4}/x_1^{\nu_1}x_2^{\nu_2})}.$
+\item $\displaystyle \pdc{V}{T}{P} = \frac{V}{T} + \frac{(n_0 + n_0')\Delta\nu\,\Delta H}{PT(d/d\epsilon_e)\ln(x_3^{\nu_3}x_4^{\nu_4}/x_1^{\nu_1}x_2^{\nu_2})}.$
+\item $\displaystyle \pdc{P}{T}{\epsilon_e} = -\frac{P\,\Delta H}{RT^2\,\Delta\nu}.$%
+\ednote{As printed. The minus sign is wrong: at constant $\epsilon_e$, Eqs.~\er{16.2} and \er{16.5} give $\Delta\nu\,dP/P = \Delta H\,dT/RT^2$, or $(\partial P/\partial T)_{\epsilon_e} = +P\,\Delta H/(RT^2\,\Delta\nu)$.}
+\end{parts}
+\end{problem}
+
+\begin{problem}{16.16}
+Prove that, for a mixture of reacting ideal gases \emph{in equilibrium},
+\[
+dS = \sum n_j\left[\sum x_jc_{Pj} + \frac{\psi(\Delta H)^2}{RT^2}\right]\frac{dT}{T} - R\sum n_j\left[1 + \frac{\psi\,\Delta H\,\Delta\nu}{RT}\right]\frac{dP}{P},
+\]
+where $\psi$ is given in Prob.~\probr{16.14}.
+\end{problem}

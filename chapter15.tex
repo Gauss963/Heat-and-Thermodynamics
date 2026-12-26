@@ -1,0 +1,841 @@
+% Chapter 15 (book pages 386--412, source PDF 408--434)
+% Source PDF 408
+\chapter{Chemical Equilibrium}\label{ch:15}
+\origpage{386}%
+
+\sect{Dalton's Law}
+
+Imagine a homogeneous mixture of inert ideal gases at a temperature $T$, a pressure $P$, and a volume $V$. Suppose that there are $c$ chemical constituents: $n_1$ moles of gas $B_1$, $n_2$ moles of gas $B_2$, $\cdots$, up to $n_c$ moles of gas $B_c$. Since there is no chemical reaction, the mixture is in a state of equilibrium with the equation of state
+\[
+PV = (n_1 + n_2 + \cdots + n_c)RT,
+\]
+\wordeq{or}{P = \frac{n_1}{V}RT + \frac{n_2}{V}RT + \cdots + \frac{n_c}{V}RT.}
+It is clear that the expression
+\[
+\frac{n_j}{V}RT
+\]
+represents the pressure that the $j$th constituent of the mixture of gases would exert if it occupied the volume $V$ alone. This is called the \emph{partial pressure} of the $j$th gas and is denoted by $p_j$. Thus,
+\[
+p_1 = \frac{n_1}{V}RT, \qquad p_2 = \frac{n_2}{V}RT, \qquad \cdots, \qquad p_c = \frac{n_c}{V}RT,
+\]
+\wordeqn{and}{15.1}{P = p_1 + p_2 + \cdots + p_c.}
+
+Equation~\er{15.1} expresses the fact that the total pressure of a mixture of inert ideal gases is equal to the sum of the partial pressures. This is \emph{Dalton's law.}
+% Source PDF 409
+\origpage{387}%
+\wordeq{Now,}{\begin{aligned}
+V &= (n_1 + n_2 + \cdots + n_c)\frac{RT}{P}\\
+&= \sum n_j\frac{RT}{P},
+\end{aligned}}
+and the partial pressure of the $j$th gas is
+\[
+p_j = \frac{n_j}{V}RT.
+\]
+Substituting the value for $V$, we get
+\[
+p_j = \frac{n_j}{\sum n_j}P.
+\]
+The ratio $n_j/\sum n_j$ is called the \emph{mole fraction} of the $j$th gas and is denoted by $x_j$. Thus,
+\[
+x_1 = \frac{n_1}{\sum n_j}, \qquad x_2 = \frac{n_2}{\sum n_j}, \qquad \cdots, \qquad x_c = \frac{n_c}{\sum n_j},
+\]
+\wordeq{and}{p_1 = x_1P, \qquad p_2 = x_2P, \qquad \cdots, \qquad p_c = x_cP.}
+The mole fractions are convenient dimensionless quantities with which to express the composition of a mixture. It is clear that
+\begin{align*}
+x_1 + x_2 + \cdots + x_c &= \frac{n_1}{\sum n_j} + \frac{n_2}{\sum n_j} + \cdots + \frac{n_c}{\sum n_j}\\
+&= 1.
+\end{align*}
+Hence, if all but one mole fraction is determined, then the last mole fraction can be calculated from the preceding equation.
+
+\sect{Semipermeable Membrane}
+
+When a narrow tube of palladium is closed at one end and the open end is sealed into a glass tube, as shown in Fig.~\fr{15-1}, the system may be pumped to a very low pressure. While the palladium remains at room temperature, the pressure can be maintained indefinitely. If, however, an ordinary bunsen burner is placed so that the blue cone surrounds part of the tube, with the rest of the flame causing the palladium tube to become red-hot, then hydrogen gas present in the blue cone will pass through the tube, but other gases will not. Red-hot palladium is said to be a \emph{semipermeable membrane}, permeable to hydrogen only. This is the simplest laboratory method of obtaining pure dry hydrogen.
+
+Experiment shows that hydrogen continues to flow through the red-hot palladium until the pressure of hydrogen in the vessel reaches a value equal to the partial pressure of the hydrogen in the flame. When the flow stops, \emph{membrane equilibrium} is said to exist. Membrane equilibrium is achieved when the
+\begin{figure}[tp]
+  \begin{minipage}[b]{.5\linewidth}\input{figures/fig15-01}\end{minipage}\hfill
+  \begin{minipage}[b]{.46\linewidth}
+    \figcaption{15-1}{Palladium tube permeable to hydrogen.}
+  \end{minipage}
+\end{figure}
+% Source PDF 410
+\origpage{388}%
+partial pressure of the gas to which the membrane is permeable is the same on both sides of the membrane. We shall suppose that there exists a special membrane permeable to each gas with which we have to deal. Whether this is actually so is not important. We shall make use of the principle of the semipermeable membrane as an ideal device for theoretical purposes.
+
+\sect{Gibbs' Theorem}
+
+With the aid of a device equipped with two semipermeable membranes, it is possible to conceive of separating, in a reversible manner, a mixture of two inert ideal gases. The vessel depicted in Fig.~\fr{15-2} is divided into two equal compartments by a rigid wall, which is a membrane permeable only to the gas $B_1$. Two pistons coupled so that they move together at a constant distance apart are constructed of materials such that the right-hand piston is impermeable to all gases, and the left-hand piston is permeable only to the gas $B_2$.%
+\ednote{In Fig.~15-2, $B_1$ collects to the left of the left-hand piston and $B_2$ to the right of the fixed wall. As drawn, therefore, the wall is permeable only to $B_2$ and the left-hand piston only to $B_1$, the reverse of the text.}
+The initial state is depicted in Fig.~\fr{15-2}(\emph{a}). A mixture of $B_1$ and $B_2$ is in the left-hand chamber, and the right-hand chamber is evacuated.
+\begin{figure}[tp]
+  \begin{minipage}[b]{.54\linewidth}\input{figures/fig15-02}\end{minipage}\hfill
+  \begin{minipage}[b]{.43\linewidth}
+    \figcaption{15-2}{Reversible isothermal separation of two inert ideal gases.}
+  \end{minipage}
+\end{figure}
+
+Now, imagine pushing the coupled pistons to the right in such a manner that the following conditions are satisfied:
+\begin{enumerate}
+\item The motion is infinitely slow, so that membrane equilibrium exists at all times.
+\item There is no friction.
+\item The whole system is kept at constant temperature.
+\end{enumerate}
+These conditions define a \emph{reversible isothermal process.} Consider the system at any intermediate state such as that depicted in Fig.~\fr{15-2}(\emph{b}). If $p_1$ and $p_2$ are the partial pressures, respectively, of $B_1$ and $B_2$ in the mixture, $P_1$ is the pressure of $B_1$ alone, and $P_2$ is the pressure of $B_2$ alone, then the forces acting on the coupled pistons are the following:
+% Source PDF 411
+\origpage{389}%
+\[
+\text{Force to the left} = (p_1 + p_2) \times \text{area of piston},
+\]
+\wordeq{and}{\text{Sum of the forces to the right} = (P_1 + P_2) \times \text{area of piston}.}
+Since membrane equilibrium exists, $p_1 = P_1$ and $p_2 = P_2$; hence, the resultant force acting on the coupled pistons is zero. After the pistons have moved all the way to the right, the gases are completely separated as shown in Fig.~\fr{15-2}(\emph{c}).
+
+Since the resultant force was infinitesimal in the beginning and zero throughout the remainder of the process, $W = 0$. Also, since the process was isothermal and the internal energy of an ideal gas is a function of $T$ only, $U_f = U_i$. Finally, since the process was both reversible and isothermal, the heat transferred $Q$ is equal to $T(S_f - S_i)$. We have, therefore, the result that
+\[
+T(S_f - S_i) = 0,
+\]
+and, since $T$ is not zero,
+\[
+S_i = S_f.
+\]
+Now, $S_i$ is the entropy of the mixture at the temperature $T$ and the volume $V$, while $S_f$ is the sum of the entropies of the two gases, each at the same temperature and each occupying the volume $V$ alone. If we define the \emph{partial entropy} of one of the gases of a mixture as the entropy that the gas would have if it occupied the whole volume alone at the same temperature, then we obtain the result that the \emph{entropy of a mixture of ideal gases is the sum of the partial entropies.} This is known as \emph{Gibbs' theorem.} The generalization for any number of gases is obvious.
+
+% Source PDF 412
+\sect{Entropy of a Mixture of Inert Ideal Gases}
+\origpage{390}%
+
+Imagine a number of inert ideal gases separated from one another by suitable partitions, all the gases being at the same temperature $T$ and pressure $P$. Suppose, again, that there are $c$ chemical constituents: $n_1$ moles of gas $B_1$, $n_2$ moles of gas $B_2, \cdots$, up to $n_c$ moles of gas $B_c$. Before the partitions are removed, the entropy of the whole system $S_i$ is the sum of the separate entropies. The entropy of 1\,mol of the $j$th constituent of the mixture of gases at temperature $T$ and pressure $P$ is
+\[
+s_j = \int c_{P_j}\frac{dT}{T} + s_{0_j} - R\ln P;
+\]
+\wordeq{therefore,}{\begin{aligned}
+S_i &= \sum n_j\left(\int c_{P_j}\frac{dT}{T} + s_{0_j} - R\ln P\right)\\
+&= R\sum n_j\left(\frac{1}{R}\int c_{P_j}\frac{dT}{T} + \frac{s_{0_j}}{R} - \ln P\right).
+\end{aligned}}
+It is convenient to represent the first two terms within the parentheses by $\sigma$, thus:
+\begin{equation}
+\sigma_j = \frac{1}{R}\int c_{P_j}\frac{dT}{T} + \frac{s_{0_j}}{R}.
+\eqn{15.2}
+\end{equation}
+\wordeqn{Then,}{15.3}{S_i = R\sum n_j(\sigma_j - \ln P).}
+After the partitions are removed, the temperature and pressure remain the same because there is no chemical reaction, but the gases diffuse and, by Gibbs' theorem, the entropy of the mixture is the sum of the partial entropies. The partial entropy of the $j$th gas is the entropy that the $j$th gas would have if it occupied the whole volume alone at the same temperature, in which case it would exert a pressure equal to the partial pressure $p_j$. Therefore, the total entropy of the mixture is
+\[
+S_f = R\sum n_j(\sigma_j - \ln p_j).
+\]
+Since $p_j = x_jP$,
+\begin{equation}
+S_f = R\sum n_j(\sigma_j - \ln P - \ln x_j);
+\eqn{15.4}
+\end{equation}
+therefore, the change of entropy due to the diffusion of any number of inert gases is equal to
+\begin{equation}
+\boxed{\;S_f - S_i = -R\sum n_j\ln x_j.\;}
+\eqn{15.5}
+\end{equation}
+Each of the mole fractions is a number less than unity with a negative logarithm. Therefore, the whole expression is positive, as it should be. Since
+% Source PDF 413
+\origpage{391}%
+\[
+x_j = \frac{n_j}{\sum n_j} = \frac{n_jRT}{\sum n_jRT} = \frac{n_jPv}{PV} = \frac{n_jv}{V},
+\]
+we may write
+\[
+S_f - S_i = n_1R\ln\frac{V}{n_1v} + n_2R\ln\frac{V}{n_2v} + \cdots.
+\]
+
+The foregoing result shows that the entropy change due to the diffusion of any number of ideal gases is the same as that which would take place if each gas were caused to undergo a free expansion from the volume that it occupies alone at $T$ and $P$ to the volume of the mixture at the same $T$ and $P$. The validity of this result was assumed in Chap.~\chr{8} in order to calculate the entropy change of the universe when two ideal gases diffuse. The assumption is, therefore, seen to be justified.
+
+As an example, consider the diffusion of 1\,mol of helium and 1\,mol of neon. Then, from Eq.~\er{15.5}
+\begin{align*}
+S_f - S_i &= -R(1\ln\tfrac12 + 1\ln\tfrac12)\\
+&= 2R\ln 2.
+\end{align*}
+
+In this expression, there are no quantities such as heat capacities or entropy constants that distinguish one gas from another. The result is the same for the diffusion of any two inert ideal gases, no matter how similar or dissimilar they are. If the two gases are identical, however, then the concept of diffusion has no meaning, and there is no change of entropy. From the microscopic point of view, this result means that the diffusion of any two dissimilar gases brings about the same degree of disorder, whereas the diffusion of two identical gases introduces no element of disorder.
+
+The application of mathematics to the macroscopic processes of nature usually gives rise to continuous results. Our experience suggests that, as the two diffusing gases become more and more alike, the entropy change due to diffusion should get smaller and smaller, approaching zero as the gases become identical. The fact that this is not the case is known as \emph{Gibbs' paradox.} The paradox has been resolved by P.~W. Bridgman in the following way. To recognize that two gases are dissimilar requires a set of experimental operations. These operations become more and more difficult as the gases become more and more alike; but, at least in principle, the operations are possible. In the limit, when the gases become identical, there is a discontinuity in the instrumental operations inasmuch as no instrumental operation exists by which the gases may be distinguished. Hence, a discontinuity in a function, such as that of an entropy change, is to be expected.
+
+% Source PDF 414
+\sect{Gibbs Function of a Mixture of Inert Ideal Gases}
+\origpage{392}%
+
+The enthalpy and the entropy of 1\,mol of an ideal gas at temperature $T$ and pressure $P$ are, respectively,
+\[
+h = h_0 + \int c_P\,dT,
+\]
+\wordeq{and}{s = \int c_P\frac{dT}{T} + s_0 - R\ln P;}
+therefore, the molar Gibbs function $g = h - Ts$ is equal to
+\[
+g = h_0 + \int c_P\,dT - T\int c_P\frac{dT}{T} - Ts_0 + RT\ln P.
+\]
+Applying the formula for integration by parts,
+\[
+\int c_P\,dT - T\int c_P\frac{dT}{T} = -T\int\frac{\int c_P\,dT}{T^2}\,dT,
+\]
+\wordeq{we get}{\begin{aligned}
+g &= h_0 - T\int\frac{\int c_P\,dT}{T^2}\,dT - Ts_0 + RT\ln P\\
+&= RT\left(\frac{h_0}{RT} - \frac{1}{R}\int\frac{\int c_P\,dT}{T^2}\,dT - \frac{s_0}{R} + \ln P\right).
+\end{aligned}}
+It is convenient to denote the first three terms within the parentheses by $\phi$, thus:
+\begin{equation}
+\phi = \frac{h_0}{RT} - \frac{1}{R}\int\frac{\int c_P\,dT}{T^2}\,dT - \frac{s_0}{R}.
+\eqn{15.6}
+\end{equation}
+The molar Gibbs function of an ideal gas may, therefore, be written as
+\begin{equation}
+\boxed{\;g = RT(\phi + \ln P),\;}
+\eqn{15.7}
+\end{equation}
+where $\phi$ is a function of $T$ only.
+
+Consider a number of inert ideal gases separated from one another, all at the same $T$ and $P$. Suppose, again, that there are $c$ chemical constituents: $n_1$ moles of gas $B_1$, $n_2$ moles of gas $B_2, \cdots$, up to $n_c$ moles of gas $B_c$. Before the gases are mixed, the Gibbs function of the system $G$ is the sum of the separate Gibbs functions, or the initial Gibbs function $G_i$ is
+\begin{align*}
+G_i &= \sum n_jg_j\\
+&= RT\sum n_j(\phi_j + \ln P),
+\end{align*}
+% Source PDF 415
+\origpage{393}%
+where the summation extends from $j = 1$ to $j = c$. To express the Gibbs function after mixing $G_f$, it is necessary merely to replace the total pressure $P$ by the partial pressure $p_j$, because all the gases are at the same pressure before and after mixing. Thus,
+\begin{align*}
+G_f &= RT\sum n_j(\phi_j + \ln p_j)\\
+&= RT\sum n_j(\phi_j + \ln P + \ln x_j).
+\end{align*}
+\wordeq{Therefore,}{G_f - G_i = RT\sum n_j\ln x_j,}
+where the expression on the right is a negative quantity. It is seen, therefore, that the Gibbs function after diffusion is less than the Gibbs function before diffusion. This will be shown later to be an expression of a general law that holds for all irreversible processes which take place at constant $T$ and $P$.
+
+We have shown that the Gibbs function of a mixture of inert ideal gases at temperature $T$ and pressure $P$ is
+\begin{equation}
+\boxed{\;G = RT\sum n_j(\phi_j + \ln P + \ln x_j),\;}
+\eqn{15.8}
+\end{equation}
+where $\phi_j$ is given by Eq.~\er{15.6}.
+
+\sect{Chemical Equilibrium}
+
+Consider a homogeneous mixture of 1\,mol of hydrogen and 1\,mol of oxygen at room temperature and at atmospheric pressure. It is a well-known fact that this mixture will remain indefinitely at the same temperature, pressure, and composition. The most careful measurements over a long period of time will disclose no appreciable spontaneous change of state. One might be inclined to deduce from this that such a mixture represents a system in a state of thermodynamic equilibrium. However, this is not the case. If a small piece of platinum-coated asbestos is introduced or if an electric spark is created across two electrodes, then an explosion takes place involving a sudden change in the temperature, the pressure, and the composition. If, at the end of the explosion, the system is brought back to the same temperature and pressure, then it will be found that the composition is now $\tfrac12$\,mol of oxygen, no measurable amount of hydrogen, and 1\,mol of water vapor.
+
+The piece of material, such as platinum-coated asbestos, by whose agency a chemical reaction is started, is known as a \emph{catalyst.} If chemical combination is started in a mixture of 1\,mol of hydrogen and 1\,mol of oxygen with different amounts and different kinds of catalysts, and if the final composition of the mixture is measured in each case, then it is found that: (1) the final composition does not depend on the amount of catalyst used; (2) the final composition does not depend on the kind of catalyst used; and (3) the catalyst itself is the
+% Source PDF 416
+\origpage{394}%
+same at the end of the reaction as at the beginning. These results lead us to the following conclusions:
+\begin{enumerate}
+\item The initial state of the mixture is a state of mechanical and thermal equilibrium, but not of chemical equilibrium.
+\item The final state is a state of thermodynamic equilibrium.
+\item The transition from the initial nonequilibrium state to the final equilibrium state is accompanied by a chemical reaction that is too slow to be measured when it takes place spontaneously. Through the agency of the catalyst, the reaction is caused to take place more rapidly.
+\end{enumerate}
+
+Imagine a vessel divided into two compartments by a removable partition, as shown in Fig.~\fr{15-3}(\emph{a}). Suppose that one compartment contains a dilute solution of sodium chloride and water maintained at standard atmospheric pressure and at a temperature of 298\,K --- the mole fraction of the salt being, say, 0.01. Under these conditions, the solution is in thermodynamic equilibrium. Suppose that the other compartment contains solid salt in equilibrium, also at standard atmospheric pressure and a temperature of 298\,K. Now, imagine that the partition is removed, as shown in Fig.~\fr{15-3}(\emph{b}), and that the pressure and temperature of the whole system are kept constant at the original values. Experiment shows that some solid salt dissolves; that is, the mole fraction of the salt in the solution increases spontaneously at constant pressure and temperature. After a while, the change ceases and the mole fraction is found to be about 0.1.
+
+\begin{figure}[tp]
+  \begin{minipage}[b]{.62\linewidth}\input{figures/fig15-03}\end{minipage}\hfill
+  \begin{minipage}[b]{.35\linewidth}
+    \figcaption{15-3}{Transport of matter across the boundary between two phases.}
+  \end{minipage}
+\end{figure}
+
+% Source PDF 417
+\origpage{395}%
+Focusing our attention on the solution from the moment it was put in contact with the solid salt, we are led to the following conclusions:
+\begin{enumerate}
+\item The initial state of the solution (at the moment it was put in contact with the solid salt) is one of mechanical and thermal equilibrium, but not of chemical equilibrium.
+\item The final state of the solution is a state of thermodynamic equilibrium.
+\item The transition from the initial nonequilibrium state to the final equilibrium state is accompanied by a transport of a chemical constituent into the solution.
+\end{enumerate}
+
+\sect{Thermodynamic Description of Nonequilibrium States}
+
+A \emph{phase} is defined as a system or a portion of a system composed of any number of chemical constituents satisfying the requirements: (1) that it is homogeneous and (2) that it has a definite boundary. The hydrogen--oxygen mixture described in Sec.~\sr{15.6} is a gaseous phase of two chemical constituents and of constant mass. The salt solution is a liquid phase of two chemical constituents whose mass, when in contact with the solid-salt phase, is variable. Although the initial states of both these phases are nonequilibrium states, it is possible to describe them in terms of thermodynamic coordinates. Since each phase is in mechanical and thermal equilibrium, a definite $P$ and $T$ may be assigned to each; since each has a definite boundary, each has a definite volume; and, since each is homogeneous, the composition of each phase may be described by specifying the number of moles of each constituent. In general, a phase consisting of $c$ chemical constituents in mechanical and thermal equilibrium may be described with the aid of the thermodynamic coordinates $P$, $V$, $T$, $n_1$, $n_2$, $\cdots$, $n_c$.
+
+Under a given set of conditions, a phase may undergo a change of state in which some or all of these coordinates change. While this change is occurring, the phase passes through states not in thermodynamic equilibrium, but in mechanical and thermal equilibrium only. These states are connected by an equation of state that is a relation among $P$, $V$, $T$, and the $n_j$'s. Whether a phase is in chemical equilibrium or not, it has a definite energy. Since we wish to restrict ourselves to an energy formulation with $P$, $V$, $T$, and $n_j$ as the independent, easily measured, thermodynamic variables, it is appropriate to consider either the Helmholtz function $A(V, T, n)$ or Gibbs function $G(P, T, n)$, given in differential form in Eqs.~\er{11.23} and~\er{11.24}, respectively, for a single substance.
+
+During a change of state, the $n_j$'s, which determine the composition of the phase, change either because of a chemical reaction or because of a transport
+% Source PDF 418
+\origpage{396}%
+of matter across the boundaries between phases, or both.\fn{During a chemical reaction, the system is no longer closed, but \emph{open} to a change in the number of moles of each constituent. Sections~\sr{11.6} and~\sr{11.7} considered a change of state due to transport of matter, rather than a chemical reaction.} In general, under given conditions, there is a set of values of the $n_j$'s for which the phase is in chemical and, therefore, thermodynamic equilibrium. The functions that express the properties of a phase when it is not in chemical equilibrium must obviously reduce to those for thermodynamic equilibrium when the equilibrium values of the $n_j$'s are substituted. We are, therefore, led to assume that \emph{any property of a phase in mechanical and thermal equilibrium can be represented by a function of any two of $P$, $V$, $T$, and the $n_j$'s of the same form as that used to denote the same property when the phase is in thermodynamic equilibrium.}
+
+Consider, for example, a phase consisting of a mixture of ideal gases. When the gases are inert, the equation of state is
+\[
+PV = \sum n_jRT,
+\]
+the entropy is
+\[
+S = R\sum n_j(\sigma_j - \ln P - \ln x_j),
+\]
+and the Gibbs function is
+\[
+G = RT\sum n_j(\phi_j + \ln P + \ln x_j).
+\]
+According to the assumption just made, these same equations may be used in connection with an ideal-gas phase in mechanical and thermal equilibrium when the gases are chemically active, when the phase is in contact with other phases, or under both conditions, whether chemical equilibrium exists or not. Under these conditions, the $n_j$'s and $x_j$'s are variables. Whether the $n_j$'s and $x_j$'s are all independent variables or not is a question that cannot be answered until the conditions under which a change of state takes place are specified. It is clear that, if the mass of the phase remains constant and the gases are inert, then the $n_j$'s and $x_j$'s are constants. If the mass of the phase remains constant and the gases are chemically active, then it will be shown that each $n_j$ (and, therefore, each $x_j$) is a function of only one independent variable, the degree of reaction. If the mass of the phase is variable, then the number of $n_j$'s that are independent depends on the number of other phases in contact with the original phase and on the chemical constituents of these other phases.
+
+A system composed of two or more phases is called a \emph{heterogeneous system.} Any extensive property, such as $V$, $U$, $S$, $H$, $A$, or $G$ of any one of the phases, may be expressed as a function of thermodynamic coordinates, say, $T$, $P$, and the $n$'s of that phase. Thus, for the Gibbs function of the first phase,
+% Source PDF 419
+\origpage{397}%
+\[
+G^{(1)} = \text{function of } (T, P, n_1^{(1)}, n_2^{(1)}, \cdots);
+\]
+for the second phase,
+\[
+G^{(2)} = \text{function of } (T, P, n_1^{(2)}, n_2^{(2)}, \cdots);
+\]
+and so on. The Gibbs function of the whole heterogeneous system $\vect{G}$ is, therefore,
+\[
+\vect{G} = G^{(1)} + G^{(2)} + \cdots.
+\]
+This result holds for any extensive property of a heterogeneous system.
+
+\sect{Conditions for Chemical Equilibrium}
+
+Consider any hydrostatic system of constant mass, either homogeneous or heterogeneous, in mechanical and thermal equilibrium, but not in chemical equilibrium. Suppose that the system is in contact with a reservoir at temperature $T$ and undergoes an infinitesimal irreversible process involving an exchange of heat $\dbar Q$ from the reservoir. The process may involve a chemical reaction or a transport of matter between phases, or both. Let $dS$ denote the entropy change of the system and $dS_0$ the entropy change of the reservoir. The total entropy change of the universe is, therefore, $dS_0 + dS$; and, since the performance of an irreversible process is attended by an increase in the entropy of the universe, we may write
+\[
+dS_0 + dS > 0.
+\]
+\wordeq{Since}{dS_0 = -\frac{\dbar Q}{T},}
+\wordeq{we have}{-\frac{\dbar Q}{T} + dS > 0,}
+\wordeq{or}{\dbar Q - T\,dS < 0.}
+
+During the infinitesimal irreversible process, the internal energy of the system changes by an amount $dU$, and an amount of work $P\,dV$ is performed. The first law for a hydrostatic system can, therefore, be written in its usual form,
+\[
+\dbar Q = dU + P\,dV,
+\]
+and the inequality becomes
+\begin{equation}
+\boxed{\;dU + P\,dV - T\,dS < 0.\;}
+\eqn{15.9}
+\end{equation}
+This inequality holds during any infinitesimal portion and, therefore, during all infinitesimal portions of the irreversible process. According to the
+% Source PDF 420
+\origpage{398}%
+assumption made in the preceding section, $U$, $V$, and $S$ may all be regarded as functions of thermodynamic coordinates.
+
+During the irreversible process for which the inequality in Eq.~\er{15.9} holds, some, or all, of the coordinates may change. If we restrict the irreversible process by imposing the condition that two of the thermodynamic coordinates remain constant, then the inequality can be reduced to a simpler form. Suppose, for example, that the internal energy and the volume remain constant. Then, the inequality reduces to $dS > 0$, which means that the entropy of a system at constant $U$ and $V$ increases during an irreversible process, approaching a maximum at the final state of equilibrium. This result, however, is obvious from the second law, since a system at constant $U$ and $V$ is isolated and is, therefore, so to speak, its own universe. The two most important sets of conditions for chemical equilibrium are the following:
+\begin{enumerate}
+\item \emph{If $T$ and $V$ are constant}, then the inequality reduces to
+\[
+d(U - TS) < 0,
+\]
+\wordeqn{or}{15.10}{dA < 0,}
+expressing the result that \emph{the Helmholtz function $A$ of a system at constant $T$ and $V$ decreases during an irreversible process} and becomes a minimum at the final equilibrium state.
+\item \emph{If $T$ and $P$ are constant}, then the inequality reduces to
+\[
+d(U + PV - TS) < 0,
+\]
+\wordeqn{or}{15.11}{dG < 0,}
+expressing the result that \emph{the Gibbs function $G$ of a system at constant $T$ and $P$ decreases during an irreversible process} and becomes a minimum at the final equilibrium state.
+\end{enumerate}
+
+The student will recall that the condition for equilibrium of a conservative mechanical system is that the potential energy shall be a minimum. The Helmholtz and Gibbs functions, therefore, are seen to play a similar role in thermodynamics. For this reason, J.~W. Gibbs called the function $A$ the \emph{thermodynamic potential at constant volume} and the function $G$ the \emph{thermodynamic potential at constant pressure.}
+
+\sect{Condition for Mechanical Stability}
+
+In discussing the important equation
+\[
+C_P - C_V = -T\left(\pd{V}{T}\right)_{\!P}^{\!2}\pdc{P}{V}{T}
+\]
+% Source PDF 421
+\origpage{399}%
+in Sec.~\sr{10.8}, the remark was made that $(\partial P/\partial V)_T$ is always negative. This will now be proved for any system of constant mass. Consider the system depicted symbolically in Fig.~\fr{15-4}. At first, each half of the system is in equilibrium as well as the entire system. Suppose, now, that the left half is compressed by an amount $\delta V$ and the right half is expanded by the same amount, with each half remaining at constant temperature and the \emph{total} volume remaining constant.
+
+The Helmholtz function $A_L$ of the left half may now be expanded in a Taylor series about its equilibrium value $A_{\min}/2$ as follows:
+\[
+A_L = \frac{A_{\min}}{2} - \pdc{A_L}{V}{T}\delta V + \tfrac12\left(\frac{\partial^2A_L}{\partial V^2}\right)_{\!T}(\delta V)^2 - \cdots,
+\]
+which may be terminated after the squared term if $\delta V$ is small enough. But, there is no difference between the behavior of half the system and that of the whole system, that is
+\[
+\pdc{A_L}{V}{T} = \pdc{A}{V}{T}.
+\]
+\wordeq{Hence,}{A_L = \frac{A_{\min}}{2} - \pdc{A}{V}{T}\delta V + \tfrac12\left(\frac{\partial^2A}{\partial V^2}\right)_{\!T}(\delta V)^2.}
+Similarly, for the right half,
+\[
+A_R = \frac{A_{\min}}{2} + \pdc{A}{V}{T}\delta V + \tfrac12\left(\frac{\partial^2A}{\partial V^2}\right)_{\!T}(\delta V)^2.
+\]
+Adding these two equations, the total Helmholtz function of the system \emph{in the nonequilibrium state} is%
+\ednote{In the next formula the last factor is printed $(\partial V)^2$; $(\delta V)^2$ is meant, as in the lines before and after it.}
+\[
+A_L + A_R = A_{\min} + \left(\frac{\partial^2A}{\partial V^2}\right)_{\!T}(\partial V)^2,
+\]
+\begin{figure}[tp]
+  \begin{minipage}[b]{.62\linewidth}\input{figures/fig15-04}\end{minipage}\hfill
+  \begin{minipage}[b]{.33\linewidth}
+    \figcaption{15-4}{Transition from a state of thermodynamic equilibrium to a state characterized by a lack of mechanical equilibrium.}
+  \end{minipage}
+\end{figure}%
+% Source PDF 422
+\begin{figure}[tp]
+  \begin{minipage}[b]{.6\linewidth}\input{figures/fig15-05}\end{minipage}\hfill
+  \begin{minipage}[b]{.36\linewidth}
+    \figcaption{15-5}{Dependence of the Helmholtz function of the entire system on the volume of half of it, when the total volume and the temperature are constant.}
+  \end{minipage}
+\end{figure}%
+\wordeq{\origpage{400}or}{A_L + A_R - A_{\min} = \delta A_{T,V} = \left(\frac{\partial^2A}{\partial V^2}\right)_{\!T}(\delta V)^2.}
+The relation between $A$ and the volume $V$ of either half of the system at constant $T$ and $V$ is shown in Fig.~\fr{15-5}. Since $\delta A_{T,V}$ is positive, it follows that
+\[
+\left(\frac{\partial^2A}{\partial V^2}\right)_{\!T} > 0.
+\]
+\wordeq{But}{\pdc{A}{V}{T} = -P,}
+and hence, finally,
+\[
+\pdc{P}{V}{T} < 0.
+\]
+This is \emph{the condition for mechanical stability.}
+
+\sect{Thermodynamic Equations for a Phase}
+
+Consider a phase composed of $c$ chemical constituents, of which there are $n_1$ moles of substance $B_1$, $n_2$ moles of $B_2, \cdots$, $n_c$ moles of $B_c$; the phase is in thermal equilibrium at temperature $T$ and in mechanical equilibrium at pressure $P$. The Gibbs function of the phase, which is open to changes in $n_j$, can be written as follows:
+% Source PDF 423
+\origpage{401}%
+\[
+G = \text{function of } (T, P, n_1, n_2, \cdots, n_c).
+\]
+
+If the constituents are inert, then the phase is in chemical and, therefore, thermodynamic equilibrium. Imagine the performance of an infinitesimal \emph{reversible} process in which the temperature and pressure are changed by $dT$ and $dP$, respectively, and the numbers of moles of the various constituents are altered by the amounts $dn_1$, $dn_2, \cdots, dn_c$. Since we have assumed that the constituents are inert, the changes in the $n$'s are to be regarded as accomplished by the reversible addition or withdrawal of the constituents with the aid of suitable semipermeable membranes. The resulting change in the Gibbs function of the phase is given by
+\[
+dG = \pd{G}{T}dT + \pd{G}{P}dP + \pd{G}{n_1}dn_1 + \pd{G}{n_2}dn_2 + \cdots + \pd{G}{n_c}dn_c,
+\]
+where it is understood that $G$ is a function of $T$, $P$, and the $n$'s, and that each partial derivative implies that all variables other than the one indicated are to be kept constant.
+
+As a special case, consider an infinitesimal reversible process in which all the $dn$'s are zero. Under these conditions, the composition and the mass of the phase remain constant, and the equation becomes
+\[
+dG = \pd{G}{T}dT + \pd{G}{P}dP \qquad \text{(for constant composition and mass)}.
+\]
+But, for this case, it has already been shown in Chap.~\chr{10} that
+\[
+dG = -S\,dT + V\,dP.
+\]
+It follows, therefore, that
+\begin{gather}
+\pd{G}{T} = \pdc{G}{T}{P,n_1,n_2,\cdots,n_c} = -S, \eqn{15.12}\\
+\pd{G}{P} = \pdc{G}{P}{T,n_1,n_2,\cdots,n_c} = V, \eqn{15.13}
+\end{gather}
+\wordeq{and}{dG = -S\,dT + V\,dP + \pd{G}{n_1}dn_1 + \pd{G}{n_2}dn_2 + \cdots + \pd{G}{n_c}dn_c.}
+
+Now, consider the effect upon the Gibbs function when a small amount of one of the constituents (say, the $j$th constituent, $B_j$) is introduced into the phase, $T$, $P$, and the other $n_j$'s remain constant. If $dn_j$ moles of $B_j$ are introduced into the system, then the effect on the Gibbs function is expressed by the partial derivative
+\begin{equation}
+\mu_j = \pd{G}{n_j},
+\eqn{15.14}
+\end{equation}
+where $\mu_j$ is the \emph{chemical potential} of the $j$th constituent of the phase in question, as discussed also in Eq.~\er{11.14}. A chemical potential of one constituent is a function of $T$, $P$, and \emph{all} the $n_j$'s. If a substance is not present in a phase,
+% Source PDF 424
+\origpage{402}%
+then it does not follow that its chemical potential is zero. The chemical potential is a measure of the effect on the Gibbs function when a substance \emph{is} introduced. Even though the substance is not present in the phase, there is always the possibility of introducing it, in which case the Gibbs function would be altered and the value of $\mu_j$ would be finite. We may now write
+\[
+dG = -S\,dT + V\,dP + \mu_1\,dn_1 + \mu_2\,dn_2 + \cdots + \mu_c\,dn_c
+\]
+for an infinitesimal change in the Gibbs function of any phase consisting of inert constituents.
+
+Suppose, now, that the constituents are chemically active. Changes in the $n_j$'s may then take place because of a chemical reaction. Although the phase is always considered to be in thermal and mechanical equilibrium, an infinitesimal process involving a change in $T$, $P$, and the $n_j$'s will, in general, be irreversible, since chemical equilibrium may not exist. According to our previous assumption as to the form of the expressions denoting properties of a phase in thermal and mechanical equilibrium but not in chemical equilibrium, \emph{we shall assume that the equation}
+\begin{equation}
+\boxed{\;dG = -S\,dT + V\,dP + \sum\mu_j\,dn_j\;}
+\eqn{15.15}
+\end{equation}
+\emph{correctly expresses the change in the Gibbs function for \textbf{any} infinitesimal process in which the $n_j$'s may be caused to change, either by the transfer of constituents to or from the phase or by the agency of a chemical reaction, or both.} Equation~\er{15.15} is the same as Eq.~\er{11.13}, except that the present application is a chemical reaction. The third term is the reversible chemical work $\dbar W_C$ introduced in Eq.~\er{11.10}.
+
+Imagine a phase at constant $T$ and $P$ in which all constituents are increased in the same proportion. Since the Gibbs function is an extensive quantity, it also will be increased in the same proportion. Infinitesimal changes in the mole numbers in the same proportion are represented by
+\[
+dn_1 = n_1\,d\lambda, \qquad dn_2 = n_2\,d\lambda, \qquad \ldots, \qquad dn_c = n_c\,d\lambda,
+\]
+and the corresponding change in $G$ is
+\[
+dG = G\,d\lambda,
+\]
+where $d\lambda$ is the proportionality factor. Since
+\[
+dG_{T,P} = \mu_1\,dn_1 + \mu_2\,dn_2 + \cdots + \mu_c\,dn_c,
+\]
+\wordeq{we have}{G\,d\lambda = \mu_1n_1\,d\lambda + \mu_2n_2\,d\lambda + \cdots + \mu_cn_c\,d\lambda,}
+\wordeqn{or}{15.16}{\boxed{\;\begin{aligned}
+G &= \mu_1n_1 + \mu_2n_2 + \cdots + \mu_cn_c\\
+&= \sum\mu_jn_j.
+\end{aligned}\;}}
+Equation~\er{15.16} shows that \emph{the chemical potentials are intensive quantities}, because, if all the $n$'s are increased in the same proportion at constant $T$ and
+% Source PDF 425
+\origpage{403}%
+$P$, then the $\mu$'s must remain constant in order that $G$ increase in the same proportion.
+
+\sect{Chemical Potentials}
+
+The chemical potentials play a fundamental role in chemical thermodynamics. The chemical potential of the $j$th constituent of a phase was defined in Eq.~\er{11.14} as
+\[
+\mu_j = \pd{G}{n_j},
+\]
+and is a function of $T$, $P$, and all the $n_j$'s. In order that $\mu_j$ may be an intensive quantity, it is clear that the $n_j$'s must be combined in such a way that, when all of them are multiplied by the same factor, the value of $\mu_j$ remains the same. The mole fraction of the $j$th constituent,
+\[
+x_j = \frac{n_j}{\sum n_j},
+\]
+satisfies that requirement; hence, it is to be expected that $\mu_j$ is a function of $T$, $P$, and $x_j$. The actual form of the function depends, of course, on the nature of the phase. Consider the following phases:
+\begin{enumerate}
+\item \emph{Phase consisting of only one constituent.} In this simple, but not trivial case,
+\[
+G = \mu n
+\]
+\wordeqn{and}{15.17}{\mu = \frac{G}{n} = g;}
+that is, the chemical potential $\mu$ is the molar Gibbs function $g$ and is a function of $T$ and $P$ only.
+\item \emph{Phase consisting of a mixure of ideal gases.} In this case, we have, from Sec.~\sr{15.5},
+\[
+G = RT\sum n_j(\phi_j + \ln P + \ln x_j),
+\]
+which, when compared with the general equation
+\[
+G = \sum n_j\mu_j,
+\]
+shows that the chemical potential of one ideal gas in a mixture of ideal gases is
+\begin{equation}
+\mu = RT(\phi + \ln P + \ln x),
+\eqn{15.18}
+\end{equation}
+which may be written in the two alternative forms
+\[
+\mu = RT(\phi + \ln p),
+\]
+% Source PDF 426
+\wordeqn{\origpage{404}and}{15.19}{\mu = g + RT\ln x.}
+\item \emph{Phase consisting of an ideal solution.} An ideal solution is defined as one in which the chemical potential of each constituent has the form
+\begin{equation}
+\mu_j = g_j + RT\ln x_j,
+\eqn{15.20}
+\end{equation}
+where $g_j$ is the Gibbs function of 1\,mol of the $j$th constituent in the pure state, expressed as a function of $T$ and $P$.
+\item \emph{Phase consisting of a dilute solution.} In the case of a dilute solution in which the mole fraction of the solvent $x_0$ is very much larger than each of the mole fractions of the solutes $x_1, x_2, \ldots$, it can be shown that, for the solvent,
+\begin{equation}
+\mu_0 = g_0 + RT\ln x_0,
+\eqn{15.21}
+\end{equation}
+where $g_0$ is the molar Gibbs function of the solvent in the pure state, expressed as a function of $T$ and $P$. For any one of the solutes,
+\begin{equation}
+\mu_j = g_{0j} + RT\ln x_j,
+\eqn{15.22}
+\end{equation}
+where $g_{0j}$ is a function of $T$ and $P$ only, but depends upon the nature of the solvent as well as upon the solute.
+\item \emph{Other phases.} By defining functions known as \emph{fugacity} and \emph{activity coefficients}, it is possible to express the chemical potentials of constituents of a mixture of real gases and also of concentrated solutions. This is beyond the scope of this book.
+\end{enumerate}
+
+\emph{We shall assume that it is always possible to express the chemical potential of any constituent of any phase as a function of $T$, $P$, and the $x_j$ of that constituent.} It will be a surprise to the student to discover how much valuable information can be obtained with the aid of this assumption, without knowing the exact expressions for the chemical potentials of the constituents of a phase.
+
+\sect{Degree of Reaction}
+
+If we introduce into a vessel a mixture of any arbitrary number of moles of water vapor, hydrogen, and oxygen, the chemical reaction capable of taking place is indicated by the notation
+\[
+\mathrm{H_2O} \reacts \mathrm{H_2} + \tfrac12\mathrm{O_2},
+\]
+where the quantity on the left is called an \emph{initial constituent} and those on the right are \emph{final constituents.} The numbers which precede the chemical symbols and which ``balance'' the equation (it is understood that both H$_2$O and H$_2$ are preceded by unity) are called the \emph{stoichiometric coefficients} and are proportional to the number of moles of the constituents that \emph{change} during the reaction. Thus, if the reaction proceeds to the right to the extent that 1\,mol of water vapor dissociates, then 1\,mol of hydrogen and $\tfrac12$\,mol of oxygen are
+% Source PDF 427
+\origpage{405}%
+formed; or if 0.1\,mol of water vapor dissociates, then 0.1\,mol of hydrogen and 0.05\,mol of oxygen are formed; or, if $n_0$ moles of water vapor dissociate ($n_0$ being any number whatever), then $n_0$ moles of hydrogen and $n_0/2$ moles of oxygen are formed. Similarly, if the reaction proceeds to the left to the extent that $n_0'$ moles of hydrogen combine with $n_0'/2$ moles of oxygen, then $n_0'$ moles of water vapor are formed.
+
+In general, suppose that we have a mixture of four substances whose chemical symbols are $B_1$, $B_2$, $B_3$, and $B_4$. Let $B_1$ and $B_2$ be the initial constituents (reactants) and $B_3$ and $B_4$ the final constituents (products), with the reaction being represented by
+\[
+\nu_1B_1 + \nu_2B_2 \reacts \nu_3B_3 + \nu_4B_4.
+\]
+We have chosen four substances only for convenience. The equations to be developed have such a character that they can be applied to reactions in which any number of substances participate. The $\nu_j$'s are the stoichiometric coefficients, which are always positive integers or fractions.
+
+Let us start with arbitrary amounts of \emph{both} initial and final constituents. If we imagine the reaction to proceed completely to the right, then at least one of the initial constituents (say, $B_1$) will completely disappear. Next, it is possible to find a positive number $n_0$ such that the original number of moles of each of the initial constituents is expressed in the form:
+\[
+n_1(\text{original}) = n_0\nu_1,
+\]
+\wordeq{and}{n_2(\text{original}) = n_0\nu_2 + N_2,}
+where $N_2$ is a constant representing the number of moles of $B_2$ that cannot combine. If we imagine the reaction to proceed completely to the left, then at least one of the final constituents (say, $B_3$) will completely disappear. In this event, another positive number $n_0'$ may be found such that the original number of moles of each final constituent is expressed in the form:
+\[
+n_3(\text{original}) = n_0'\nu_3,
+\]
+\wordeq{and}{n_4(\text{original}) = n_0'\nu_4 + N_4.}
+
+If the reaction is imagined to proceed completely to the \emph{left}, then there is the maximum amount possible of each initial constituent and the minimum amount of each final constituent:
+\begin{align*}
+n_1(\max) &= (n_0 + n_0')\nu_1, & n_3(\min) &= 0,\\
+n_2(\max) &= (n_0 + n_0')\nu_2 + N_2, & n_4(\min) &= N_4,
+\end{align*}
+If the reaction is imagined to proceed completely to the \emph{right}, then there is the minimum amount possible of each initial constituent and the maximum amount of each final constituent:
+\begin{align*}
+n_1(\min) &= 0, & n_3(\max) &= (n_0 + n_0')\nu_3,\\
+n_2(\min) &= N_2, & n_4(\max) &= (n_0 + n_0')\nu_4 + N_4.
+\end{align*}
+
+% Source PDF 428
+\origpage{406}%
+Suppose that the reaction proceeds partially either to the right or to the left to such an extent that there are $n_1$ moles of $B_1$, $n_2$ moles of $B_2$, $n_3$ moles of $B_3$, and $n_4$ moles of $B_4$ present at a given moment. We define the \emph{degree of reaction} $\epsilon$ in terms of any one of the initial constituents (say, $B_1$) as the fraction,
+\begin{equation}
+\boxed{\;\epsilon = \frac{n_1(\max) - n_1}{n_1(\max) - n_1(\min)}.\;}
+\eqn{15.23}
+\end{equation}
+It follows from this definition that $\epsilon = 0$ when the reaction is completely to the left, and $\epsilon = 1$ when the reaction is completely to the right. When the reaction consists in the dissociation of one initial constituent, $\epsilon$ is called the \emph{degree of dissociation}; when the reaction consists in the ionization of one initial constituent, $\epsilon$ is called the \emph{degree of ionization.} Expressing $n_1(\max)$ and $n_1(\min)$ in terms of the constants that express the original amounts of the constituents, we get
+\[
+\epsilon = \frac{(n_0 + n_0')\nu_1 - n_1}{(n_0 + n_0')\nu_1};
+\]
+and, solving for $n_1$,
+\[
+n_1 = (n_0 + n_0')\nu_1(1 - \epsilon).
+\]
+The number of moles of each of the constituents is, therefore, given by the following expressions:
+\begin{equation}
+\begin{aligned}
+n_1 &= (n_0 + n_0')\nu_1(1 - \epsilon), &\qquad n_3 &= (n_0 + n_0')\nu_3\epsilon,\\
+n_2 &= (n_0 + n_0')\nu_2(1 - \epsilon) + N_2, &\qquad n_4 &= (n_0 + n_0')\nu_4\epsilon + N_4.
+\end{aligned}
+\eqn{15.24}
+\end{equation}
+When a chemical reaction takes place, all the $n_j$'s change, but not independently. The restrictions imposed on the $n_j$'s are given by the relations in Eq.~\er{15.24}. These equations, therefore, are examples of \emph{equations of constraint.}
+
+The equations of constraint are equally valid whether the system is heterogeneous or homogeneous. If each constituent is present in, say, $\varphi$ different phases, with $n_1^{(1)}$ moles of constituent $B_1$ in phase 1 and $n_1^{(2)}$ moles of the same constituent in phase 2, etc., then the total number of moles of constituent $B_1$ is
+\[
+n_1 = n_1^{(1)} + n_1^{(2)} + \cdots + n_1^{(\varphi)} = (n_0 + n_0')\nu_1(1 - \epsilon),
+\]
+and similarly for the other constituents. For the present, however, we shall limit ourselves to homogeneous systems, reserving heterogeneous systems for Chap.~\chr{17}.
+
+Since all the $n_j$'s are functions of $\epsilon$ only, it follows that in a homogeneous system all the mole fractions are functions of $\epsilon$ only. An example will show how simple these expressions are when the starting conditions are simple. Consider a vessel containing $n_0$ moles of water vapor only, with no hydrogen or oxygen present. If dissociation occurs until the degree of dissociation is $\epsilon$, then the $n_j$'s and $x_j$'s are shown as functions of $\epsilon$ in Table~\tr{15.1}. Since the
+\begin{table}[tp]
+  \tabcaption{15.1}{\boldmath H$_2$O $\reacts$ H$_2$ + $\tfrac12$O$_2$}
+  \renewcommand{\arraystretch}{1.2}
+  \begin{tabular*}{\linewidth}{@{\extracolsep{\fill}}@{}llll@{}}
+    \tablebar
+    \multicolumn{1}{@{}c}{$\bm{B}$} & \multicolumn{1}{c}{$\bm{\nu}$} & \multicolumn{1}{c}{$\bm{n}$} & \multicolumn{1}{c@{}}{$\bm{x}$}\\
+    \tablerule
+    $B_1 = \mathrm{H_2O}$ & $\nu_1 = 1$ & $n_1 = n_0(1 - \epsilon)$ & $x_1 = \dfrac{1 - \epsilon}{1 + \epsilon/2}$\\[3ex]
+    $B_3 = \mathrm{H_2}$ & $\nu_3 = 1$ & $n_3 = n_0\epsilon$ & $x_3 = \dfrac{\epsilon}{1 + \epsilon/2}$\\[3ex]
+    $B_4 = \mathrm{O_2}$ & $\nu_4 = \tfrac12$ & $n_4 = \dfrac{n_0\epsilon}{2}$ & $x_4 = \dfrac{\epsilon/2}{1 + \epsilon/2}$\\[2.6ex]
+     & & $\displaystyle\sum n = n_0(1 + \epsilon/2)$ & \\[1.6ex]
+    \tableend
+  \end{tabular*}
+\end{table}
+% Source PDF 429
+\origpage{407}%
+chemical potential of each gas in the mixture is a function of $T$, $P$, and $x_j$, it follows that every chemical potential is a function of $T$, $P$, and $\epsilon$.
+
+If the reaction is imagined to proceed to an infinitesimal extent, the degree of reaction changing from $\epsilon$ to $\epsilon + d\epsilon$, the various $n_j$'s will change by the following amounts:
+\begin{align*}
+dn_1 &= -(n_0 + n_0')\nu_1\,d\epsilon, & dn_3 &= (n_0 + n_0')\nu_3\,d\epsilon,\\
+dn_2 &= -(n_0 + n_0')\nu_2\,d\epsilon, & dn_4 &= (n_0 + n_0')\nu_4\,d\epsilon.
+\end{align*}
+These equations show that the changes in the $n_j$'s are proportional to the $\nu_j$'s, with the factor of proportionality being, for the initial constituents, $-(n_0 + n_0')d\epsilon$, and, for the final constituents, $+(n_0 + n_0')d\epsilon$. Another way of writing these changes is as follows:
+\begin{equation}
+\frac{dn_1}{-\nu_1} = \frac{dn_2}{-\nu_2} = \frac{dn_3}{\nu_3} = \frac{dn_4}{\nu_4} = (n_0 + n_0')\,d\epsilon,
+\eqn{15.25}
+\end{equation}
+which shows perhaps more clearly that the $dn_j$'s are proportional to the $\nu_j$'s.
+
+\sect{Equation of Reaction Equilibrium}
+
+Consider a homogeneous phase consisting of arbitrary amounts of the four constituents $B_1$, $B_2$, $B_3$, and $B_4$, and represent the reaction as follows:
+\[
+\nu_1B_1 + \nu_2B_2 \reacts \nu_3B_3 + \nu_4B_4.
+\]
+Suppose that the phase is at uniform temperature $T$ and pressure $P$. If $n_1, n_2, n_3$, and $n_4$ denote the numbers of moles of each constituent that are present at any moment and $\mu_1, \mu_2, \mu_3$, and $\mu_4$ are the respective chemical potentials, then the Gibbs function of the mixture is
+\[
+G = \mu_1n_1 + \mu_2n_2 + \mu_3n_3 + \mu_4n_4.
+\]
+% Source PDF 430
+\origpage{408}%
+The $n_j$'s are given by the equations of constraint:
+\begin{align*}
+n_1 &= (n_0 + n_0')\nu_1(1 - \epsilon), & n_3 &= (n_0 + n_0')\nu_3\epsilon,\\
+n_2 &= (n_0 + n_0')\nu_2(1 - \epsilon) + N_2, & n_4 &= (n_0 + n_0')\nu_4\epsilon + N_4.
+\end{align*}
+The $\mu_j$'s are functions of $T$, $P$, and $\epsilon$. Therefore, it follows that $G$ is a function of $T$, $P$, and $\epsilon$.
+
+Let us imagine that the reaction is allowed to take place at constant $T$ and $P$. Under these conditions, the Gibbs function decreases; that is, during an infinitesimal change in $\epsilon$ from $\epsilon$ to $\epsilon + d\epsilon$,
+\[
+dG_{T,P} < 0.
+\]
+We have shown that, for any infinitesimal change to which a phase in thermal and mechanical equilibrium is subjected,
+\[
+dG = -S\,dT + V\,dP + \mu_1\,dn_1 + \mu_2\,dn_2 + \cdots.
+\]
+Therefore, for this mixture of four constituents,
+\[
+dG_{T,P} = \mu_1\,dn_1 + \mu_2\,dn_2 + \mu_3\,dn_3 + \mu_4\,dn_4,
+\]
+with the equations of constraint in differential form:
+\begin{align*}
+dn_1 &= -(n_0 + n_0')\nu_1\,d\epsilon, & dn_3 &= (n_0 + n_0')\nu_3\,d\epsilon,\\
+dn_2 &= -(n_0 + n_0')\nu_2\,d\epsilon, & dn_4 &= (n_0 + n_0')\nu_4\,d\epsilon.
+\end{align*}
+Substituting, we obtain a general expression for an infinitesimal change of the Gibbs function at constant $T$ and $P$. Thus,
+\begin{equation}
+dG_{T,P} = (n_0 + n_0')(-\nu_1\mu_1 - \nu_2\mu_2 + \nu_3\mu_3 + \nu_4\mu_4)\,d\epsilon.
+\eqn{15.26}
+\end{equation}
+It follows from this equation that when the reaction proceeds spontaneously to the right, so that $d\epsilon$ is positive, then, in order that $dG_{T,P} < 0$,
+\[
+\nu_1\mu_1 + \nu_2\mu_2 > \nu_3\mu_3 + \nu_4\mu_4 \qquad \text{(reaction to right)}.
+\]
+Conversely, if the reaction proceeds spontaneously to the left,
+\[
+\nu_1\mu_1 + \nu_2\mu_2 < \nu_3\mu_3 + \nu_4\mu_4 \qquad \text{(reaction to left)}.
+\]
+The mixture will be in equilibrium at the given $T$ and $P$ when the Gibbs function is a minimum at which an infinitesimal change in $\epsilon$ will produce no change in the Gibbs function. Therefore, for $dG_{T,P} = 0$ at equilibrium, we have
+\begin{equation}
+\boxed{\;\nu_1\mu_1 + \nu_2\mu_2 = \nu_3\mu_3 + \nu_4\mu_4\;} \quad \text{(at equilibrium)},
+\eqn{15.27}
+\end{equation}
+which is called the \emph{equation of reaction equilibrium.} It should be noted that this equation contains only intensive variables. Evidently, to determine the composition of a homogeneous mixture after the reaction has come to equilibrium, it is necessary merely to substitute the appropriate expressions for the chemical potentials into the equation of reaction equilibrium. This will be done in the case of ideal gases in the next chapter.
+
+% Source PDF 431
+\problems
+\origpage{409}%
+
+\begin{problem}{15.1}
+Prove Gibbs' theorem by using the apparatus depicted in Fig.~\fr{15-2} in such a way that the gases are separated reversibly and adiabatically.
+\end{problem}
+
+\begin{problem}{15.2}
+What is the minimum amount of work required to separate 1\,mol of air at 27\degC{} and 1\,atm pressure (assumed to be composed of $\tfrac15$ O$_2$ and $\tfrac45$ N$_2$) into O$_2$ and N$_2$, each at 27\degC{} and 1\,atm pressure?
+\end{problem}
+
+\begin{problem}{15.3}
+Calculate the entropy change of the universe due to the diffusion of two ideal gases (1\,mol of each) at the same temperature and pressure, by calculating $\int\dbar Q/T$ over a series of reversible processes involving the use of the apparatus depicted in Fig.~\fr{15-2}.
+\end{problem}
+
+\begin{problem}{15.4}
+There are $n_1$ moles of an ideal monatomic gas at temperature $T_1$ and pressure $P$ in one compartment of an insulated container. In an adjoining compartment separated by an insulating partition are $n_2$ moles of another ideal monatomic gas at temperature $T_2$ and pressure $P$. When the partition is removed:
+\begin{parts}
+\item Show that the final pressure of the mixture is $P$.
+\item Calculate the entropy change when the gases are identical.
+\item Calculate the entropy change when the gases are different.
+\end{parts}
+\end{problem}
+
+\begin{problem}{15.5}
+There are $n_1$ moles of an ideal gas at pressure $P_1$ and temperature $T$ in one compartment of an insulated container. In an adjoining compartment separated by a partition are $n_2$ moles of an ideal gas at pressure $P_2$ and temperature $T$. When the partition is removed:
+\begin{parts}
+\item Calculate the final pressure of the mixture.
+\item Calculate the entropy change when the gases are identical.
+\item Calculate the entropy change when the gases are different.
+\item Prove that the entropy change in part (\emph{c}) is the same as that which would be produced by two independent free expansions.
+\end{parts}
+\end{problem}
+
+\begin{problem}{15.6}
+Suppose that we have 1\,mol of a monatomic gas $B_1$, whose nuclei are in their lowest energy state, and 1\,mol of a monatomic gas $B_2$ consisting of exactly the same atoms as $B_1$, except that the nuclei are in an excited state whose energy $\epsilon$ is much larger than $kT$ and whose lifetime is much larger than the time for diffusion to occur. Both gases are at the same pressure and are maintained at the same temperature $T$ by a heat reservoir.
+\begin{parts}
+\item Immediately after the nuclei of gas $B_2$ have been excited, diffusion takes place. Calculate the entropy change of the universe.
+\item After the nuclei of gas $B_2$ have been excited, a time much larger than the lifetime of the excited state is allowed to elapse, and then diffusion takes place. Calculate the entropy change of the universe.
+\item Show that the answer to part (\emph{b}) is larger than that to part (\emph{a}). (This problem is due to M.~J. Klein.)
+\end{parts}
+\end{problem}
+
+\begin{problem}{15.7}
+Consider the system depicted in Fig.~\fr{P15-1}, where the whole system and also each half are in equilibrium. Consider a process to take place in which each half of the system remains at the constant volume $V/2$, but a small amount of heat $\delta U$ (at
+% Source PDF 432
+\origpage{410}%
+constant volume, $\dbar Q = dU$) is extracted from the left half and transferred to the right half, as shown in Fig.~\fr{P15-1}. Realizing that
+\[
+\pdc{S_L}{U}{V} = \pdc{S}{U}{V}
+\]
+\begin{parts}
+\item Expand the entropy $S_L$ of the left half by means of a Taylor series about the equilibrium value $S_{\max}/2$, terminating the series after the squared term. Do the same for $S_R$.
+\item Show that
+\[
+\delta S_{U,V} = S_L + S_R - S_{\max} = \left(\frac{\partial^2S}{\partial U^2}\right)_{\!V}(\delta U)^2.
+\]
+\item Show that $C_V > 0$, which is the \emph{condition for thermal stability.}
+\end{parts}
+\end{problem}
+\begin{figure}[tp]
+  \begin{minipage}[b]{.63\linewidth}\input{figures/fig15-P1}\end{minipage}\hfill
+  \begin{minipage}[b]{.33\linewidth}
+    \figcaption{P15-1}{}
+  \end{minipage}
+\end{figure}
+
+\begin{problem}{15.8}
+\begin{parts}
+\item Show that the molar Helmholtz function $a$ of an ideal gas is
+\[
+a = u_0 - T\int\frac{\int c_V\,dT}{T^2}\,dT - Ts_0 - RT\ln v.
+\]
+\item Show that the Helmholtz function of a mixture of inert ideal gases is
+\[
+A = \sum n_j(a_j + RT\ln x_j).
+\]
+\item Show that the change in the Helmholtz function due to diffusion is
+\[
+A_f - A_i = RT\sum n_j\ln x_j.
+\]
+\end{parts}
+\end{problem}
+
+\begin{problem}{15.9}
+Consider a hydrostatic system of constant mass maintained in thermal and mechanical equilibrium. It is not in chemical equilibrium, however, because of chemical reactions and transport of matter between phases. Under these circumstances, the system undergoes an irreversible cycle. Prove that
+\[
+\Roint{I}\frac{\dbar Q}{T} < 0.
+\]
+\end{problem}
+
+\begin{problem}{15.10}
+By means of the equations $dG = -S\,dT + V\,dP + \sum\mu_j\,dn_j$ and $G = \sum\mu_jn_j$, prove that:
+% Source PDF 433
+\origpage{411}%
+\begin{parts}
+\item $-S\,dT + V\,dP = \sum n_j\,d\mu_j$.
+\item $-s\,dT + v\,dP = \sum x_j\,d\mu_j$.
+\end{parts}
+\end{problem}
+
+\begin{problem}{15.11}
+Show that, if the internal energy of a phase is expressed as a function of $S$, $V$, $n_1$, $n_2, \ldots, n_c$, then:
+\begin{parts}
+\item $dU = T\,dS - P\,dV + \sum\mu_j\,dn_j$, \qquad where $\mu_j = (\partial U/\partial n_j)_{S,V,\,\text{other }n\text{'s}}$.
+\item $U = TS - PV + \sum\mu_jn_j$.
+\item $-S\,dT + V\,dP = \sum n_j\,d\mu_j$.
+\end{parts}
+\end{problem}
+
+\begin{problem}{15.12}
+Show that, if the Helmholtz function of a phase is expressed as a function of $T, V, n_1, n_2, \ldots, n_c$, then:
+\begin{parts}
+\item $dA = -S\,dT - P\,dV + \sum\mu_j\,dn_j$, \qquad where $\mu_j = (\partial A/\partial n_j)_{T,V,\,\text{other }n\text{'s}}$.
+\item $A = -PV + \sum\mu_jn_j$.
+\item $-S\,dT + V\,dP = \sum n_j\,d\mu_j$.
+\end{parts}
+\end{problem}
+
+\begin{problem}{15.13}
+Prove that:%
+\ednote{In part (\emph{b}) the second term is printed $V\,dP$; $P\,dV$ is meant. From Prob.~15.10(\emph{a}), $V\,dP = S\,dT + \sum n_j\,d\mu_j$, so that $d(PV) = S\,dT + P\,dV + \sum n_j\,d\mu_j$.}
+\wordeq{(\emph{a})}{T\,d\!\left(\frac{A}{T}\right) = -\frac{U}{T}\,dT - P\,dV + \sum\mu_j\,dn_j.}
+\wordeq{(\emph{b})}{d(PV) = S\,dT + V\,dP + \sum n_j\,d\mu_j.}
+\end{problem}
+
+\begin{problem}{15.14}
+Show that, for an ideal gas in a mixture of ideal gases,
+\[
+d\mu_j = \frac{\mu_j - h_j}{T}\,dT + v_j\,dP + RT\,d\ln x_j.
+\]
+\end{problem}
+
+\begin{problem}{15.15}
+Consider a uniform substance of variable mass. Suppose that, at any moment, there are $n$ moles of substance and that the system undergoes an infinitesimal reversible process in which $n$ changes by $dn$. For any 1\,mol of substance,
+\[
+\dbar q = T\,ds = du + P\,dv,
+\]
+and the total heat transfer $\dbar Q = n\,\dbar q = nT\,ds$.
+\begin{parts}
+\item Prove that
+\[
+\dbar Q = dU + P\,dV - h\,dn,
+\]
+where $U$ and $V$ refer to the entire system, but $h$ is the molar enthalpy.
+\item From Prob.~\probr{15.11}(\emph{a}) show that
+\[
+T\,dS = dU + P\,dV - g\,dn.
+\]
+\item How does $T\,dS$ differ from $\dbar Q$?
+\item Show that, if $T$ and $P$ remain constant, then $\dbar Q = 0$ but $T\,dS$ does not.
+\end{parts}
+\end{problem}
+
+\begin{problem}{15.16}
+Starting with $n_0$ moles of CO and $n_0$ moles of H$_2$O capable of undergoing the reaction
+\[
+\mathrm{CO} + \mathrm{H_2O} \reacts \mathrm{CO_2} + \mathrm{H_2}
+\]
+in the gaseous phase, set up a table of values of $A, \nu, n$, and $x$, similar to that of Table~\tr{15.1}.%
+\ednote{As printed, here and in Prob.~15.17. The constituents are denoted by $B$, not $A$, in Table~15.1.}
+\end{problem}
+
+% Source PDF 434
+\begin{problem}{15.17}
+\origpage{412}%
+Starting with $n_0$ moles of H$_2$S and $2n_0$ moles of H$_2$O, capable of undergoing the reaction
+\[
+\mathrm{H_2S} + 2\mathrm{H_2O} \reacts 3\mathrm{H_2} + \mathrm{SO_2}
+\]
+in the gaseous phase, set up a table of values of $A, \nu, n$, and $x$, similar to that of Table~\tr{15.1}.
+\end{problem}

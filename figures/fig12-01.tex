@@ -1,0 +1,10 @@
+% Fig. 12-1: the six permutations of A, B, C
+\begin{tikzpicture}[scan]
+\draw[line width=.8pt] (26.1,467.3) rectangle (86.2,587.9);
+\foreach \x in {46.2,66.2} \draw[line width=.8pt] (\x,467.3) -- (\x,587.9);
+\foreach \y in {487.4,507.5,527.6,547.7,567.8} \draw[line width=.8pt] (26.1,\y) -- (86.2,\y);
+\foreach \y/\a/\b/\c in {477.3/A/B/C, 497.4/A/C/B, 517.5/B/A/C, 537.6/B/C/A, 557.7/C/A/B, 577.8/C/B/A} {
+  \node[lab] at (36.15,\y) {$\a$};
+  \node[lab] at (56.2,\y) {$\b$};
+  \node[lab] at (76.2,\y) {$\c$};}
+\end{tikzpicture}

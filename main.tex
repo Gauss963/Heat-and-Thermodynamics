@@ -82,9 +82,10 @@
 % Running heads as in the book: "4  PART I: Fundamental Concepts" on the left-hand page,
 % "CHAPTER 1: Temperature and the Zeroth Law of Thermodynamics  5" on the right-hand page.
 \newcommand{\parthead}{}
+\newcommand{\chapterword}{CHAPTER}     % APPENDIX in the appendices
 \fancypagestyle{main}{\fancyhf{}%
   \fancyhead[LE]{\small\thepage\quad\parthead}%
-  \fancyhead[RO]{\small{\footnotesize CHAPTER} \thechapter: \leftmark\quad\thepage}%
+  \fancyhead[RO]{\small{\footnotesize\chapterword} \thechapter: \leftmark\quad\thepage}%
   \renewcommand{\headrulewidth}{0pt}}
 \fancypagestyle{front}{\fancyhf{}%
   \fancyhead[LE]{\small\thepage\quad\leftmark}\fancyhead[RO]{\small\leftmark\quad\thepage}%
@@ -101,7 +102,7 @@
 \newcommand{\headbar}{\rule{\linewidth}{6pt}}
 \newcommand{\belowbar}{\headbar\par\vspace{1.6ex}\Huge}
 \titleformat{\chapter}[display]
-  {\normalfont\raggedright}{\large\bfseries\spaced{CHAPTER \thechapter}}{1ex}{\belowbar}
+  {\normalfont\raggedright}{\large\bfseries\spaced{\chapterword{} \thechapter}}{1ex}{\belowbar}
 \titleformat{name=\chapter,numberless}[display]
   {\normalfont\raggedright}{}{0pt}{\belowbar}
 \titlespacing*{\chapter}{0pt}{0pt}{16ex}
@@ -125,6 +126,13 @@
   \vspace*{2cm}\noindent{\large\bfseries\spaced{PART #1}}\par\vspace{1ex}
   \noindent\headbar\par\vspace{1.6ex}\noindent{\Huge #2\par}\clearpage}
 
+% \bookappendices: from here on the chapters are "APPENDIX A", "APPENDIX B", ...; the
+% appendices have the same head on both pages, and their equations are numbered (1), (2), ...
+\newcommand{\bookappendices}{%
+  \clearpage\appendix\renewcommand{\chapterword}{APPENDIX}%
+  \renewcommand{\parthead}{{\footnotesize APPENDIX} \thechapter: \leftmark}%
+  \addtocontents{toc}{\protect\addvspace{2ex}\noindent{\large\bfseries Appendices}\par}}
+
 % ---------- Numbered equations and references ----------
 % All numbers are given as printed.
 %   \eqn{1.2}      tags and labels an equation;  \er{1.2} prints "(1.2)", linked
@@ -140,6 +148,10 @@
 \newcommand{\sr}[1]{\reflink{sec:#1}{#1}}
 \newcommand{\chr}[1]{\reflink{ch:#1}{#1}}
 \newcommand{\probr}[1]{\reflink{prob:#1}{#1}}
+\newcommand{\apr}[1]{\reflink{app:#1}{#1}}        % appendix: Appendix~\apr{B}
+% Equation (1) of an appendix: \aeqn{C}{1}, and \aer{C}{1} for a reference to it.
+\newcommand{\aeqn}[2]{\tag{#2}\label{eq:#1.#2}}
+\newcommand{\aer}[2]{\textup{(\reflink{eq:#1.#2}{#2})}}
 % Displays with a word at the left margin ("or", "and", "hence,"):
 %   \wordeq{or}{formula}    \wordeqn{or}{1.6}{formula} with the number 1.6
 \newcommand{\wordeq}[2]{\[\hbox to\displaywidth{\rlap{#1}\hfil$\displaystyle #2$\hfil}\]}
@@ -161,6 +173,13 @@
      \setlength{\listparindent}{0pt}\renewcommand{\makelabel}[1]{\hfil\textbf{##1}}}%
    \item[#1.]\phantomsection\label{prob:#1}\ignorespaces}
   {\end{list}}
+
+% Examples in small print (Sec. 17.5): \begin{exampletext}\examplehead{EXAMPLE 1.} ... \end{exampletext}
+\newenvironment{exampletext}
+  {\begin{list}{}{\setlength{\leftmargin}{1.5em}\setlength{\topsep}{1.2ex plus .4ex}\setlength{\partopsep}{0pt}%
+     \setlength{\parsep}{0pt}\setlength{\listparindent}{1.5em}}\small\item\relax\ignorespaces}
+  {\end{list}}
+\newcommand{\examplehead}[1]{{\footnotesize\bfseries #1}}
 
 % ---------- Notation ----------
 \newcommand{\vect}[1]{\bm{#1}}                    % vectors: bold italic, as in the book
@@ -185,11 +204,15 @@
 % \Roint{R}: a closed integral with R at the lower left.
 \newcommand{\Roint}[1]{\mathop{{\vphantom{\int}}_{#1}\mkern-4mu\oint}\nolimits}
 \newcommand{\vectw}{\text{\usefont{T1}{qhv}{b}{it}w}} % velocity vector: bold sans serif, as in the book
+\newcommand{\gdeg}{\mathord{\text{\usefont{T1}{qhv}{b}{it}g}}} % degeneracy g_i: bold sans serif, as in the book
+\newcommand{\reacts}{\rightleftharpoons}          % chemical reaction, in either direction
 \newcommand{\degC}{\ensuremath{{}^\circ}C}
 \newcommand{\degF}{\ensuremath{{}^\circ}F}
 \newcommand{\unit}[1]{\,\mathrm{#1}}              % units in formulas
 \newcommand{\TP}{\mathit{TP}}                     % subscripts: triple point, normal boiling point
 \newcommand{\NBP}{\mathit{NBP}}
+\newcommand{\NMP}{\mathit{NMP}}% subscripts: normal melting point, normal sublimation point
+\newcommand{\NSP}{\mathit{NSP}}
 
 % ---------- Notes and page anchors ----------
 % The book marks its footnotes with a dagger, starting afresh on every page;
@@ -205,6 +228,12 @@
   \renewcommand{\thefootnote}{\ifcase\value{ednote}\or *\or **\or ***\else ****\fi}%
   \footnote[0]{\normalfont\footnotesize\emph{Transcription note.} #1}%
   \endgroup}
+% In a table or an alignment: \ednotemark at the place, \ednotetext{...} after it.
+\newcommand{\ednotemark}{\stepcounter{ednote}\begingroup
+  \renewcommand{\thefootnote}{\ifcase\value{ednote}\or *\or **\or ***\else ****\fi}\footnotemark[0]\endgroup}
+\newcommand{\ednotetext}[1]{\begingroup
+  \renewcommand{\thefootnote}{\ifcase\value{ednote}\or *\or **\or ***\else ****\fi}%
+  \footnotetext[0]{\normalfont\footnotesize\emph{Transcription note.} #1}\endgroup}
 % Anchors at the folios of the printed edition (for the index).
 \newcommand{\origpage}[1]{\hypertarget{original.#1}{}}
 
@@ -274,11 +303,18 @@
 \input{chapter9}
 \input{chapter10}
 \input{chapter11}
+\bookpart{II}{Applications of Fundamental Concepts}
 \input{chapter12}
 \input{chapter13}
 \input{chapter14}
 \input{chapter15}
 \input{chapter16}
 \input{chapter17}
+\bookappendices
+\input{appendixA}
+\input{appendixB}
+\input{appendixC}
+\input{appendixD}
+\input{appendixE}
 
 \end{document}

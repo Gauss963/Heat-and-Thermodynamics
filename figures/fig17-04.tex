@@ -1,0 +1,27 @@
+\begin{tikzpicture}[scan,line width=.9pt,ion/.style={-{Stealth[length=2.9mm,width=1.5mm,inset=.4mm]}}]
+% multiple dissociation of NaH2PO4: (a) water not dissociated, (b) water dissociated
+\draw (81.4,383.4) rectangle (307,526.7) (194.3,383.4) -- (194.3,526.7);
+\foreach \s/\dx in {a/0,b/114.1} {
+  \coordinate (N\s) at (104.1+\dx,399.7); \coordinate (P\s) at (127.9+\dx,432.6); \coordinate (Q\s) at (151.2+\dx,465.4);
+  \draw[ion] (N\s) -- (104.1+\dx,431.2);
+  \draw[ion,shorten >=1.4pt] (N\s) -- (P\s);
+  \draw[ion] (P\s) -- (127.9+\dx,486.6);
+  \draw[ion,shorten >=1.4pt] (P\s) -- (Q\s);
+  \draw[ion] (Q\s) -- (128.8+\dx,487.6);
+  \draw[ion] (Q\s) -- (174+\dx,496.7);
+  \foreach \p in {N,P,Q} \node[dot,minimum size=2.1mm] at (\p\s) {};
+  \node[lab] at (108.7+\dx,392.8) {NaH$_2$PO$_4$};
+  \node[lab] at (104.8+\dx,435.8) {Na$^+$};
+  \node[lab,anchor=west] at (132.3+\dx,428.6) {$\mathrm{H_2PO_4^-}$};
+  \node[lab,anchor=west] at (155.4+\dx,461.3) {$\mathrm{HPO_4^{2-}}$};
+  \node[lab] at (179+\dx,501.9) {$\mathrm{PO_4^{3-}}$};
+}
+\node[lab] at (129.3,492.7) {H$^+$};
+\node[lab,anchor=west] at (243.6,492.7) {H$^+$};
+\draw[ion] (218,512) -- (218,481);
+\draw[ion] (218,512) -- (241.9,488);
+\node[lab] at (219.8,475) {OH$^-$};
+\node[lab] at (218.8,518.7) {H$_2$O};
+\node[lab] at (134.3,537.4) {(\textit{a})};
+\node[lab] at (248.6,537.4) {(\textit{b})};
+\end{tikzpicture}

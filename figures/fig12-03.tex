@@ -1,0 +1,15 @@
+% Fig. 12-3: two samples of gas in an adiabatic enclosure, separated by a diathermic wall
+\begin{tikzpicture}[scan]
+\begin{scope}[even odd rule]
+\clip (77.8,54.9) rectangle (320,114.1) (87.1,64.7) rectangle (310.7,104.5);
+\foreach \x in {82.4,87.52,...,440} \draw[line width=.6pt] (\x,54.9) -- ++(-59.2,59.2);
+\end{scope}
+\draw[line width=.9pt] (77.8,54.9) rectangle (320,114.1) (87.1,64.7) rectangle (310.7,104.5);
+\draw[line width=.9pt] (198.5,64.7) -- (198.5,104.5);
+\node[lab] at (141.2,72.4) {$\epsilon_1,\epsilon_2,\ldots,\epsilon_i,\ldots$};
+\node[lab] at (141.2,83.9) {$N_1,N_2,\ldots,N_i,\ldots$};
+\node[lab] at (137.2,96) {$\sum N_i=N$};
+\node[lab] at (254.8,71.6) {$\hat\epsilon_1,\hat\epsilon_2,\ldots,\hat\epsilon_j,\ldots$};
+\node[lab] at (254.8,83.4) {$\hat N_1,\hat N_2,\ldots,\hat N_j,\ldots$};
+\node[lab] at (250.6,95.6) {$\sum\hat N_j=\hat N$};
+\end{tikzpicture}

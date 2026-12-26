@@ -1,0 +1,185 @@
+% Appendix E (book pages 466--470, source PDF 488--492)
+% The tables of this appendix are set in place, not as floats; Tables E.4 and E.5 consist of
+% text and formulas between rules and may break over a page.
+% Source PDF 488
+\chapter[Thermodynamic Definitions and Formulas]{Thermodynamic Definitions\\ and Formulas}\label{app:E}
+\origpage{466}%
+\chaptermark{Thermodynamic Definitions and Formulas}
+
+\begin{center}\captionsetup{type=table,skip=4pt}
+  \tabcaption{E.1}{Thermodynamic systems and coordinates}
+  \small
+  \begin{tabular*}{\linewidth}{@{}l@{\extracolsep{\fill}}ll@{}}
+    \tablebar
+    \textbf{System} & \textbf{Intensive coordinate} & \textbf{Extensive coordinate}\\
+    \tablerule
+    Hydrostatic system & Pressure $P$ & Volume $V$\\
+    Stretched wire & Force $\tension$ & Length $L$\\
+    Surface film & Surface tension $\gamma$ & Area $A$\\
+    Electrochemical cell & Electromotive force (emf) $\emf$ & Charge $Z$\\
+    Dielectric slab & Electric field $E$ & Polarization $\Ptot$\\
+    Paramagnetic rod & Magnetic field $\mu_0\Hfield$ & Magnetization $\Mtot$\\
+    \tableend
+  \end{tabular*}
+\end{center}
+
+\begin{center}\captionsetup{type=table,skip=4pt}
+  \tabcaption{E.2}{Work done on thermodynamic systems}
+  \small
+  \begin{tabular*}{\linewidth}{@{}l@{\extracolsep{\fill}}lll@{}}
+    \tablebar
+    \textbf{System} & \textbf{Intensive coordinate} & \textbf{Extensive coordinate} & \textbf{Work}\\
+     & \textbf{(generalized force)} & \textbf{(generalized displacement)} & \\
+    \tablerule
+    Hydrostatic system & $P$ in pascal & $V$ in meter$^3$ & $-P\,dV$ in joule\\
+    Stretched wire & $\tension$ in newton & $L$ in meter & $\tension\,dL$ in joule\\
+    Surface film & $\gamma$ in newton/meter & $A$ in meter$^2$ & $\gamma\,dA$ in joule\\
+    Electrochemical cell & $\emf$ in volt & $Z$ in coulomb & $\emf\,dZ$ in joule\\
+    Dielectric slab & $E$ in volt/meter & $\Ptot$ in coulomb\,$\cdot$\,meter & $E\,d\Ptot$ in joule\\
+    Paramagnetic rod & $\mu_0\Hfield$ in newton/amp\,$\cdot$\,meter & $\Mtot$ in amp\,$\cdot$\,meter$^2$ & $\mu_0\Hfield\,d\Mtot$ in joule\\
+    \tableend
+  \end{tabular*}
+\end{center}
+
+\clearpage
+% Source PDF 489
+\origpage{467}%
+\begin{center}\captionsetup{type=table,skip=4pt}
+  \tabcaption{E.3}{Symbols and definitions for a closed hydrostatic system (constant mass)}
+  \small
+  \begin{tabular*}{\linewidth}{@{}l@{\extracolsep{\fill}}cc@{}}
+    \tablebar
+    \textbf{Thermal quantity} & \textbf{Symbol} & \textbf{Definition}\\
+    \tablerule
+    Temperature & $T$ & \\
+    Heat & $Q$ & \\
+    Internal energy & $U$ & \\
+    Entropy & $S$ & \\
+    Enthalpy & $H$ & $U + PV$\\
+    Helmholtz function & $A$ & $U - TS$\\
+    Gibbs function & $G$ & $H - TS$\\[1ex]
+    Volume expansivity & $\beta$ & $\displaystyle\frac1V\pdc{V}{T}{P}$\\[2.4ex]
+    Isothermal bulk modulus & $B$ & $\displaystyle -V\pdc{P}{V}{T}$\\[2.4ex]
+    Adiabatic (reversible) bulk modulus & $B_S$ & $\displaystyle -V\pdc{P}{V}{S}$\\[2.4ex]
+    Isothermal compressibility & $\kappa$ & $\displaystyle -\frac1V\pdc{V}{P}{T}$\\[2.4ex]
+    Adiabatic (reversible) compressibility & $\kappa_S$ & $\displaystyle -\frac1V\pdc{V}{P}{S}$\\[2.4ex]
+    Heat capacity at constant volume & $C_V$ & $\displaystyle\left(\frac{\dbar Q}{dT}\right)_{\!V} = T\pdc{S}{T}{V}$\\[2.4ex]
+    Heat capacity at constant pressure & $C_P$ & $\displaystyle\left(\frac{\dbar Q}{dT}\right)_{\!P} = T\pdc{S}{T}{P}$\\[2.4ex]
+    Ratio of heat capacities & $\gamma$ & $\displaystyle\frac{C_P}{C_V}$\\[2.4ex]
+    Joule coefficient & $\eta$ & $\displaystyle\pdc{T}{V}{U}$\\[2.4ex]
+    Joule-Thomson coefficient & $\mu$ & $\displaystyle\pdc{T}{P}{H}$\\[2.4ex]
+    Linear expansivity & $\alpha$ & $\displaystyle\frac1L\pdc{L}{T}{\tension}$\\[2.4ex]
+    Isothermal Young's modulus & $Y$ & $\displaystyle\frac LA\pdc{\tension}{L}{T}$\\[2.4ex]
+    Adiabatic (reversible) Young's modulus & $Y_S$ & $\displaystyle\frac LA\pdc{\tension}{L}{S}$\\[2ex]
+    \tableend
+  \end{tabular*}
+\end{center}
+
+\clearpage
+% Source PDF 490
+\origpage{468}%
+% The rules of Tables E.4 and E.5 when the table is running text.
+\newcommand{\formulabar}{\par\nobreak\vspace{.6ex}\noindent\rule{\linewidth}{3.2pt}\par\nobreak\vspace{.8ex}}
+\newcommand{\formularule}{\par\nobreak\vspace{1ex}\noindent\rule{\linewidth}{.5pt}\par\vspace{1ex}}
+\begingroup\small % as in the tables above
+{\captionsetup{type=table,skip=0pt}\tabcaption{E.4}{Thermodynamic formulas for a closed hydrostatic system (constant mass)}}
+\formulabar
+\noindent Zeroth law of thermodynamics for three systems in thermal equilibrium:
+\[T_A = T_B = T_C.\]
+First law of thermodynamics, where heat and work are positive when added to the system:
+\begin{align*}
+  U_2 - U_1 &= Q + W,\\
+  dU &= \dbar Q + \dbar W.
+\end{align*}
+Second law of thermodynamics, where the equality applies to reversible processes and the inequality to irreversible processes:
+\[\Delta S \ge 0.\]
+Third law of thermodynamics:
+\[\lim_{T \to 0} \Delta S_T = 0.\]
+\formularule
+\vspace*{-\baselineskip}
+\begin{align*}
+  dU &= T\,dS - P\,dV,\\
+  dH &= T\,dS + V\,dP,\\
+  dA &= -S\,dT - P\,dV,\\
+  dG &= -S\,dT + V\,dP.
+\end{align*}
+\formularule
+\noindent Maxwell's relations:
+\begin{align*}
+  \pdc{T}{V}{S} &= -\pdc{P}{S}{V},\\
+  \pdc{T}{P}{S} &= \pdc{V}{S}{P},\\
+  \pdc{S}{V}{T} &= \pdc{P}{T}{V},\\
+  \pdc{S}{P}{T} &= -\pdc{V}{T}{P}.
+\end{align*}
+\formularule
+\begingroup\allowdisplaybreaks[4]
+\noindent Basic thermodynamic equations:
+\begin{align*}
+  C_V &= \pdc{U}{T}{V} = T\pdc{S}{T}{V} = -T\pdc{P}{T}{V}\pdc{V}{T}{S},\\
+  C_P &= \pdc{H}{T}{P} = T\pdc{S}{T}{P} = T\pdc{V}{T}{P}\pdc{P}{T}{S},\\
+  T\,dS &= C_V\,dT + T\pdc{P}{T}{V}dV = C_V\,dT + \frac{\beta T}{\kappa}\,dV,\\
+  T\,dS &= C_P\,dT - T\pdc{V}{T}{P}dP = C_P\,dT - V\beta T\,dP,\\
+  T\,dS &= C_V\pdc{T}{P}{V}dP + C_P\pdc{T}{V}{P}dV = \frac{C_V\kappa}{\beta}\,dP + \frac{C_P}{\beta V}\,dV,\displaybreak\\ % the page break of the book; keeps the note below on the page of its mark
+\noalign{%
+% Source PDF 491
+\origpage{469}}
+  \left(\pd{C_V}{V}\right)\ednotemark &= T\left(\pd{^2P}{T^2}\right)_{\!V},\\
+  \pdc{C_P}{P}{T} &= -T\left(\pd{^2V}{T^2}\right)_{\!P},\\
+  C_P - C_V &= T\pdc{P}{T}{V}\pdc{V}{T}{P} = -T\left(\pd{V}{T}\right)_{\!P}^{\!2}\pdc{P}{V}{T} = \frac{TV\beta^2}{\kappa},\\
+  \gamma &= \frac{C_P}{C_V} = \frac{(\partial P/\partial V)_S}{(\partial P/\partial V)_T} = \frac{\kappa}{\kappa_S},\\
+  \mu &= \pdc{T}{P}{H} = \frac{1}{C_P}\left[T\pdc{V}{T}{P} - V\right] = \frac{V}{C_P}(\beta T - 1),\\
+  \eta &= \pdc{T}{V}{U} = -\frac{1}{C_V}\left[T\pdc{P}{T}{V} - P\right] = -\frac{1}{C_V}\left(\frac{\beta T}{\kappa} - P\right).
+\end{align*}
+\ednotetext{The subscript is missing in the book; read $(\partial C_V/\partial V)_T$.}%
+First derivatives of $T$, $P$, $V$, and $S$:
+\begin{alignat*}{2}
+  \pdc{T}{P}{V} &= \frac{\kappa}{\beta}, &\hspace{5em} \pdc{T}{P}{S} &= \frac{V\beta T}{C_P} = \frac{(\gamma - 1)\kappa}{\gamma\beta},\\
+  \pdc{T}{V}{P} &= \frac{1}{V\beta}, &\hspace{5em} \pdc{T}{V}{S} &= -\frac{\beta T}{C_V\kappa} = -\frac{\gamma - 1}{V\beta},\\
+  \pdc{T}{S}{P} &= \frac{T}{C_P}, &\hspace{5em} \pdc{T}{S}{V} &= \frac{T}{C_V},\\
+  \pdc{P}{T}{V} &= \frac{\beta}{\kappa}, &\hspace{5em} \pdc{P}{T}{S} &= \frac{C_P}{V\beta T} = \frac{\gamma\beta}{(\gamma - 1)\kappa},\\
+  \pdc{P}{V}{T} &= -\frac{1}{V\kappa}, &\hspace{5em} \pdc{P}{V}{S} &= -\frac{\gamma}{V\kappa},\\
+  \pdc{P}{S}{T} &= -\frac{1}{V\beta}, &\hspace{5em} \pdc{P}{S}{V} &= \frac{\beta T}{C_V\kappa} = \frac{\gamma - 1}{V\beta},\\
+  \pdc{V}{T}{P} &= V\beta, &\hspace{5em} \pdc{V}{T}{S} &= -\frac{C_V\kappa}{\beta T} = -\frac{V\beta}{\gamma - 1},\\
+  \pdc{V}{P}{T} &= -V\kappa, &\hspace{5em} \pdc{V}{P}{S} &= -\frac{V\kappa}{\gamma},\\
+  \pdc{V}{S}{T} &= \frac{\kappa}{\beta}, &\hspace{5em} \pdc{V}{S}{P} &= \frac{V\beta T}{C_P} = \frac{(\gamma - 1)\kappa}{\gamma\beta},\\
+  \pdc{S}{T}{V} &= \frac{C_V}{T}, &\hspace{5em} \pdc{S}{T}{P} &= \frac{C_P}{T},\\
+  \pdc{S}{P}{T} &= -V\beta, &\hspace{5em} \pdc{S}{P}{V} &= \frac{C_V\kappa}{\beta T} = \frac{V\beta}{\gamma - 1},\\
+  \pdc{S}{V}{P} &= \frac{C_P}{V\beta T} = \frac{\gamma\beta}{(\gamma - 1)\kappa}, &\hspace{5em} \pdc{S}{V}{T} &= \frac{\beta}{\kappa}.
+\end{alignat*}
+\endgroup
+\emph{Note}: Equations appropriate for a stretched wire, surface film, electrochemical cell, dielectric slab, or paramagnetic rod can be generated from any of the formulas in Tables \tr{E.3} or \tr{E.4} by replacing $P$ with $-\tension$, $-\gamma$, $-\emf$, $-E$, or $-\mu_0\Hfield$, \textbf{and} $V$ with $L$, $A$, $Z$, $\Ptot$, or $\Mtot$, respectively.
+\formularule
+\noindent Clausius-Clapeyron equation:
+\[\frac{dP}{dT} = \frac{S^{(f)} - S^{(i)}}{V^{(f)} - V^{(i)}} = \frac{H^{(f)} - H^{(i)}}{T(V^{(f)} - V^{(i)})}.\]
+\formularule
+\endgroup
+
+\clearpage
+% Source PDF 492
+\origpage{470}%
+\begingroup\small % as in the tables above
+{\captionsetup{type=table,skip=0pt}\tabcaption{E.5}{Thermodynamic formulas for an open hydrostatic system (varying mass)}}
+\formulabar
+\noindent First law of thermodynamics for $N$ constituents, each comprised of $n_j$ moles:
+\begin{align*}
+  dU(V, S, n) &= -P\,dV + T\,dS + \mu_1\,dn_1 + \cdots + \mu_j\,dn_j + \cdots + \mu_N\,dn_N\\
+              &= -P\,dV + T\,dS + \sum_{j=1}^{N} \mu_j\,dn_j,
+\end{align*}
+\wordeq{where}{-P = \pdc{U}{V}{S,n}}
+\wordeq{and}{T = \pdc{U}{S}{V,n}.}
+Chemical work $\dbar W_C$ is given by
+\[\dbar W_C = \sum_{j=1}^{N} \mu_j\,dn_j,\]
+and the chemical potential $\mu_j$ is given by
+\[\mu_j = \pdc{U}{n_j}{V,S,\text{ all }n\text{ except }n_j}.\]
+The chemical potential is expressed more commonly in terms of the Gibbs function $G(P, T, n)$ as
+\[\mu_j = \pdc{G}{n_j}{P,T,\text{ all }n\text{ except }n_j}.\]
+\formularule
+\noindent Thermodynamic functions for open systems:\par\medskip
+\noindent\begin{tabular}{@{}l@{\qquad}l@{}}
+  Hill energy $L(V, S, \mu)$, & $dL = -P\,dV + T\,dS - n\,d\mu$;\\[2ex]
+  Ray energy $R(P, S, \mu)$, & $dR = V\,dP + T\,dS - n\,d\mu$;\\[2ex]
+  Grand function $J(V, T, \mu)$, & $dJ = -P\,dV - S\,dT - n\,d\mu$;\\[2ex]
+  Guggenheim function $Z(P, T, \mu)$, & $dZ = V\,dP - S\,dT - n\,d\mu$.
+\end{tabular}
+\formularule
+\endgroup

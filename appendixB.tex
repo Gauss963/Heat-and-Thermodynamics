@@ -1,0 +1,42 @@
+% Appendix B (book pages 460--461, source PDF 482--483)
+% Source PDF 482
+\chapter{Method of Lagrangian Multipliers}\label{app:B}
+\origpage{460}%
+
+\noindent Let us consider for the sake of simplicity a function $f$ of only four variables, $y_1$, $y_2$, $y_3$, and $y_4$, that is to be rendered an extremum, subject to the equations of constraint:
+\[\psi_1(y_1, y_2, y_3, y_4) = 0,\]
+\wordeq{and}{\psi_2(y_1, y_2, y_3, y_4) = 0.}
+Since there are two equations of constraint, only two of the four $y$'s are independent. Taking the differential of the function $f$ and equating it to zero, we get
+\[\pd{f}{y_1}\,dy_1 + \pd{f}{y_2}\,dy_2 + \pd{f}{y_3}\,dy_3 + \pd{f}{y_4}\,dy_4 = 0.\]
+Taking the differential of the equations of constraint, we get
+\[\pd{\psi_1}{y_1}\,dy_1 + \pd{\psi_1}{y_2}\,dy_2 + \pd{\psi_1}{y_3}\,dy_3 + \pd{\psi_1}{y_4}\,dy_4 = 0,\]
+\wordeq{and}{\pd{\psi_2}{y_1}\,dy_1 + \pd{\psi_2}{y_2}\,dy_2 + \pd{\psi_2}{y_3}\,dy_3 + \pd{\psi_2}{y_4}\,dy_4 = 0.}
+Multiplying the first of the above two equations by $\lambda_1$ and the second by $\lambda_2$, we have the three equations
+\[\pd{f}{y_1}\,dy_1 + \pd{f}{y_2}\,dy_2 + \pd{f}{y_3}\,dy_3 + \pd{f}{y_4}\,dy_4 = 0,\]
+\[\lambda_1\pd{\psi_1}{y_1}\,dy_1 + \lambda_1\pd{\psi_1}{y_2}\,dy_2 + \lambda_1\pd{\psi_1}{y_3}\,dy_3 + \lambda_1\pd{\psi_1}{y_4}\,dy_4 = 0,\]
+\wordeq{and}{\lambda_2\pd{\psi_2}{y_1}\,dy_1 + \lambda_2\pd{\psi_2}{y_2}\,dy_2 + \lambda_2\pd{\psi_2}{y_3}\,dy_3 + \lambda_2\pd{\psi_2}{y_4}\,dy_4 = 0,}
+% Source PDF 483
+\origpage{461}%
+where $\lambda_1$ and $\lambda_2$ are unknown arbitrary functions of $y_1$, $y_2$, $y_3$, and $y_4$, known as \emph{Lagrangian multipliers}. Adding the three equations, we get
+\begin{multline*}
+\left(\pd{f}{y_1} + \lambda_1\pd{\psi_1}{y_1} + \lambda_2\pd{\psi_2}{y_1}\right)dy_1 + \left(\pd{f}{y_2} + \lambda_1\pd{\psi_1}{y_2} + \lambda_2\pd{\psi_2}{y_2}\right)dy_2\\
+ + \left(\pd{f}{y_3} + \lambda_1\pd{\psi_1}{y_3} + \lambda_2\pd{\psi_2}{y_3}\right)dy_3 + \left(\pd{f}{y_4} + \lambda_1\pd{\psi_1}{y_4} + \lambda_2\pd{\psi_2}{y_4}\right)dy_4 = 0.
+\end{multline*}
+
+Now, the values to be ascribed to the multipliers $\lambda_1$ and $\lambda_2$ may be chosen at will. Let us choose $\lambda_1$ and $\lambda_2$ such that the first two parentheses vanish. This provides two equations,
+\[\pd{f}{y_1} + \lambda_1\pd{\psi_1}{y_1} + \lambda_2\pd{\psi_2}{y_1} = 0,\]
+\wordeq{and}{\pd{f}{y_2} + \lambda_1\pd{\psi_1}{y_2} + \lambda_2\pd{\psi_2}{y_2} = 0,}
+which serve to determine the values of $\lambda_1$ and $\lambda_2$. We are then left with the equation
+\[\left(\pd{f}{y_3} + \lambda_1\pd{\psi_1}{y_3} + \lambda_2\pd{\psi_2}{y_3}\right)dy_3 + \left(\pd{f}{y_4} + \lambda_1\pd{\psi_1}{y_4} + \lambda_2\pd{\psi_2}{y_4}\right)dy_4 = 0.\]
+Since two of the four $y$'s are independent, let us regard $y_3$ and $y_4$ as the independent variables. Then, it follows that
+\[\pd{f}{y_3} + \lambda_1\pd{\psi_1}{y_3} + \lambda_2\pd{\psi_2}{y_3} = 0,\]
+\wordeq{and}{\pd{f}{y_4} + \lambda_1\pd{\psi_1}{y_4} + \lambda_2\pd{\psi_2}{y_4} = 0.}
+These two equations plus the two equations of constraint constitute four equations that determine the extremal values of $y_1$, $y_2$, $y_3$, and $y_4$.
+
+It is obvious that this methed may be applied to a function of any number of coordinates subject to any number of equations of constraint. The method of Lagrangian multipliers can be summarized as follows:
+\begin{enumerate}
+  \item Write down the differential of the function, and equate it to zero.
+  \item Take the differential of each equation of constraint, and multiply by as many different Lagrangian multipliers as there are equations of constraint.
+  \item Add all the equations, factoring the sum so that each differential appears only once.
+  \item Equate the coefficient of each differential to zero.
+\end{enumerate}

@@ -1,0 +1,642 @@
+% Chapter 13 (book pages 337--358, source PDF 359--380)
+% Source PDF 359
+\chapter{Thermal Properties of Solids}\label{ch:13}
+\origpage{337}%
+
+\sect{Statistical Mechanics of a Nonmetallic Crystal}
+
+We concluded Chap.~\chr{9} with a discussion of the molar heat capacity at constant volume of nonmetallic crystalline solids. Experimental values for $c_P$ and $c_V$ at low temperatures showed practically the same temperature variation. At higher temperatures, however, $c_P$ continued to rise, while $c_V$ approached a constant value of $3R$, known as the \emph{rule of Dulong and Petit.}
+
+The reason that $c_V$ of a solid is of more theoretical interest than $c_P$ is that $c_V = (\partial u/\partial T)_V$, where $u$ is the molar internal energy, may be calculated with the aid of statistical mechanics. In general, this calculation is extremely complicated, because many different phenomena contribute to the internal energy of the solid. Suppose, for example, that the solid is a crystal having a lattice composed of molecules, each of which consists of several atoms; and, furthermore, suppose that there is about one free electron per molecule. Then, the total internal energy may be due to:
+\begin{enumerate}
+\item Translational motions of the free electrons.
+\item Vibrations of the molecules about their equilibrium positions, called briefly \emph{lattice vibrations.}
+\item Internal vibrations of atoms within each molecule.
+\item Partial rotation of the molecules.
+\item Excitation of upper energy levels of the molecules.
+\item Anomalous effects.
+\end{enumerate}
+
+It is fortunate that all these effects do not take place in all solids. For example, in the case of nonmetals, motions of free electrons do not exist; and, in the case of metals, the lattice consists of single atoms whose component
+% Source PDF 360
+\origpage{338}%
+parts do not rotate or vibrate. Furthermore, all effects do not take place in all temperature ranges. Thus, the motions of the free electrons of metals have an appreciable effect on the molar heat capacity only at very low temperatures, below about 20\,K. Above this temperature, other contributions are more important. Similarly, excitation of upper energy levels takes place only at very high temperatures and can, therefore, be ignored at moderate temperatures.
+
+In this section, let us limit ourselves to a nonmetallic crystal in which the lattice sites are occupied either by a single atom or ion, or by a rigid molecule whose internal vibrations, rotations, excitations, etc., may be ignored. We shall refer to the particles occupying lattice sites as \emph{lattice points} and we shall assume that there are $N$ of them. These lattice points are localized in space and, therefore, are distinguishable by their positions; furthermore, they are closely packed and interact very strongly with their neighbors. It would seem, at first glance, that the statistical methods described in Chap.~\chr{12} as appropriate to indistinguishable, weakly interacting particles are useless here. But, this is not the case. Since each lattice point has three coordinates $x$, $y$, and $z$, the system of $N$ lattice points has $3N$ coordinates. If each lattice point undergoes a displacement from its equilibrium position that is small compared with the space between lattice points, the change in potential energy of the crystal would entail many terms involving not only squares of these displacements but product terms as well. In the theory of small oscillations, it is shown that there \emph{always} exists a new set of $3N$ coordinates (linear functions of the original coordinates) such that the potential energy is the sum of exactly $3N$ squared terms. Corresponding to these new coordinates, called \emph{normal coordinates}, there are $3N$ momenta, and the kinetic energy is the sum of $3N$ terms that each contains the square of a momentum.
+
+A particle undergoing simple harmonic motion in the $x$-direction has an energy equal to $\frac{1}{2}kx^2 + \frac{1}{2m}p_x^2$. The fact that the energy of $N$ vibrating lattice points is given by $3N$ expressions of this type enables us to conclude that, when $N$ lattice points undergo small displacements, \emph{the vibrations in the crystal may be described as those of $3N$ independent simple harmonic oscillators.}
+
+These harmonic oscillators (or \emph{normal modes}) are \emph{not associated with individual lattice points}; each mode involves motion of the entire crystal. This conclusion is independent of the type of crystal lattice and is true only when displacements from equilibrium positions are small. When the vibrations become large enough, anharmonic effects take place and the oscillators are no longer independent. Actually, to determine the normal coordinates of a given crystal and to calculate the various frequencies of vibration of the $3N$ normal modes is a very complicated problem in mechanics. It is a fortunate circumstance that considerable information may be obtained by applying statistical mechanics to these normal modes, along with either of two simplifying assumptions: one due to Einstein and the other due to Debye.
+
+Our problem in statistical mechanics has now been reduced to calculating the partition function of $3N$ independent (weakly interacting) but \emph{distinguishable} simple harmonic oscillators. Suppose we have $N_\nu$ such oscillators, \emph{each
+% Source PDF 361
+\origpage{339}%
+vibrating with the same frequency~$\nu$.} According to the quantum theory, the energy $\epsilon$ of any such oscillator may take on only discrete values:
+\begin{equation}
+\epsilon_i = (i + \tfrac{1}{2})h\nu \qquad (i = 0, 1, 2, \cdots)
+\eqn{13.1}
+\end{equation}
+where $h$ is Planck's constant, $6.63 \times 10^{-34}\unit{J\cdot s}$. Suppose that, at any moment, a macrostate of the crystal is specified by:
+\begin{gather*}
+\begin{aligned}
+&N_0 \text{ oscillators with energy } \epsilon_0 = \tfrac{1}{2}h\nu\\
+&N_1 \text{ oscillators with energy } \epsilon_1 = \tfrac{3}{2}h\nu\\
+&N_2 \text{ oscillators with energy } \epsilon_2 = \tfrac{5}{2}h\nu
+\end{aligned}\\
+\makebox[15.5em]{\dotfill}
+\end{gather*}
+These energy states are \emph{not} degenerate; that is, not more than one quantum state has the same energy. The number of ways in which $N_\nu$ oscillators may be distributed among the energy states according to the macrostate specified is the same as the number of ways in which $N_\nu$ \emph{distinguishable} objects (colored balls, marked objects, etc.) can be distributed in boxes so that there are $N_0$ objects in box~0, $N_1$ objects in box~1, etc. To fix our ideas, suppose that we have only four objects, $a$, $b$, $c$, and $d$, to be distributed between two boxes so that one object will be in one box and three in the other box. The number of different ways in which four lettered objects may be arranged in sequence is $4! = 24$, as shown in Fig.~\fr{13-1}. Consider the arrangement (microstate) depicted in the upper left-hand corner, where $a$ is in the left box and $b$, $c$,
+\begin{figure}[tp]
+  \centering
+  \input{figures/fig13-01}
+  \figcaption{13-1}{The number of different microstates corresponding to the macrostate in which one oscillator is in one energy state and three oscillators are in the other energy state is equal to $4!/3! = 4$. The four different microstates lie above the dashed line; those below are superfluous.}
+\end{figure}%
+% Source PDF 362
+\origpage{340}%
+and $d$ are in the right one. All the other microstates with $a$ in the left box (depicted beneath the dashed line) are superfluous, since they involve merely a shift of position \emph{within} a box. Of the six arrangements on the left, only one-sixth need be counted, or $1/3!$. The same is true of the arrangements involving $b$ in the left box, and so on. The total number of different arrangements, therefore, is $4!/3! = 4$.
+
+In the general case where $N_\nu$ oscillators are distributed among energy states with $N_0$ oscillators in the state with energy $\epsilon_0$, $N_1$ in the state with energy $\epsilon_1$, etc., the total number of nondegenerate microstates, or the thermodynamic probability $\Omega$, is given by
+\begin{equation}
+\Omega = \frac{N_\nu!}{N_1!N_2!\cdots},
+\eqn{13.2}
+\end{equation}
+which%
+\ednote{With the states numbered from $i = 0$, as in Eq.~(13.1), the denominator of Eq.~(13.2) should begin with the factor $N_0!$; likewise the terms of $N_0$ are missing in the expansion of $\ln\Omega$ below.}
+is the expression given in Prob.~\probr{12.6}, where degeneracy was included. The entropy $S$ is expressed as
+\begin{align*}
+S &= k\ln\Omega\\
+&= k(\ln N_\nu! - \ln N_1! - \ln N_2! - \cdots)\\
+&= k(N_\nu\ln N_\nu - N_\nu - N_1\ln N_1 + N_1 - N_2\ln N_2 + N_2 - \cdots)\\
+&= k(N_\nu\ln N_\nu - \sum N_i\ln N_i),
+\end{align*}
+which must be maximized subject to the usual conditions:
+\wordeq{and}{\begin{aligned}[b]
+\sum N_i &= N_\nu = \text{const.},\\
+\sum N_i\epsilon_i &= U_\nu = \text{const.}
+\end{aligned}}
+The details of this calculation are identical with those given in Chap.~\chr{12}, and only the results will be given. We get
+\begin{equation}
+N_i = N_\nu\frac{e^{-\epsilon_i/kT}}{Z_\nu},
+\eqn{13.3}
+\end{equation}
+where $Z_\nu$ is the partition function
+\begin{equation}
+Z_\nu = \sum e^{-\epsilon_i/kT},
+\eqn{13.4}
+\end{equation}
+and $e^{-\epsilon_i/kT}$ is known as the Boltzmann factor.
+
+The expressions for internal energy $U_\nu$ and pressure $P$ are the same as for indistinguishable particles, namely,
+\begin{equation}
+U_\nu = N_\nu kT^2\pdc{\ln Z_\nu}{T}{V},
+\eqn{13.5}
+\end{equation}
+\wordeqn{and}{13.6}{P = N_\nu kT\pdc{\ln Z_\nu}{V}{T}.}
+But, the expression for the entropy is simpler:
+% Source PDF 363
+\origpage{341}%
+\begin{equation}
+S_\nu = N_\nu k\ln Z_\nu + \frac{U_\nu}{T}.
+\eqn{13.7}
+\end{equation}
+
+The evaluation of the partition function is particularly simple, since it is merely a geometric progression with a ratio less than 1 and an infinite number of terms:
+\wordeqn{or}{13.8}{\begin{aligned}[b]
+Z_\nu &= e^{-h\nu/2kT} + e^{-3h\nu/2kT} + e^{-5h\nu/2kT} + \cdots\\
+&= e^{-h\nu/2kT}\left(1 + e^{-h\nu/kT} + e^{-2h\nu/kT} + \cdots\right),\\
+Z_\nu &= \frac{e^{-h\nu/2kT}}{1 - e^{-h\nu/kT}},
+\end{aligned}}
+\wordeqn{and}{13.9}{\boxed{\;\ln Z_\nu = -\tfrac{1}{2}\frac{h\nu}{kT} - \ln\left(1 - e^{-h\nu/kT}\right).\;}}
+
+The internal energy $U_\nu$ of $N_\nu$ simple harmonic oscillators is
+\begin{align*}
+U_\nu &= N_\nu kT^2\,\frac{\partial}{\partial T}(\ln Z_\nu)_V\\
+&= N_\nu kT^2\left[\tfrac{1}{2}\,\frac{h\nu}{kT^2} - \frac{-e^{-h\nu/kT}(h\nu/kT^2)}{1 - e^{-h\nu/kT}}\right]\\
+&= N_\nu\left(\tfrac{1}{2}h\nu + \frac{h\nu}{e^{h\nu/kT} - 1}\right);
+\end{align*}
+therefore, the average energy per oscillator is
+\begin{equation}
+\langle\epsilon\rangle = \frac{U_\nu}{N_\nu} = \frac{h\nu}{2} + \frac{h\nu}{e^{h\nu/kT} - 1}.
+\eqn{13.10}
+\end{equation}
+
+In general, the $3N$ equivalent simple harmonic oscillators do \emph{not} all have the same frequency. Let $dN_\nu$ be the number of oscillators whose frequency lies between $\nu$ and $\nu + d\nu$. Then,
+\begin{equation}
+dN_\nu = \gdeg(\nu)\,d\nu,
+\eqn{13.11}
+\end{equation}
+where $\gdeg(\nu)$, the number of oscillators per unit frequency band, must be determined for a given crystal or class of crystals and must satisfy the condition
+\begin{equation}
+\int dN_\nu = \int \gdeg(\nu)\,d\nu = 3N.
+\eqn{13.12}
+\end{equation}
+The internal energy of $N$ particles of the crystal is then
+\begin{equation}
+U = \int\langle\epsilon\rangle dN_\nu = \int\left(\frac{h\nu}{2} + \frac{h\nu}{e^{h\nu/kT} - 1}\right)\gdeg(\nu)\,d\nu,
+\eqn{13.13}
+\end{equation}
+and the heat capacity at constant volume of this amount of crystal is
+\begin{equation}
+C_V = \pdc{U}{T}{V} = \int\frac{k(h\nu/kT)^2e^{h\nu/kT}\gdeg(\nu)\,d\nu}{\left(e^{h\nu/kT} - 1\right)^2}.
+\eqn{13.14}
+\end{equation}
+% Source PDF 364
+\origpage{342}%
+The integral can be calculated after some assumption is made for the number of quantum states $\gdeg(\nu)$.
+
+\sect{Frequency Spectrum of Crystals}
+
+The simplest assumption concerning the vibrational characteristics of a crystal was that of Einstein, namely, that all the $3N$ equivalent harmonic oscillators had the same frequency $\nu_{\mathrm E}$ (subscript E for Einstein), as depicted in Fig.~\fr{13-2}(\emph{a}). Equation~\er{13.14}, which is open to experimental verification, then reduces to the following simple form:
+\[
+C_V = 3N\frac{k(h\nu_{\mathrm E}/kT)^2e^{h\nu_{\mathrm E}/kT}}{\left(e^{h\nu_{\mathrm E}/kT} - 1\right)^2}.
+\]
+If we define the \emph{Einstein characteristic temperature} $\Theta_{\mathrm E}$ by the expression
+\begin{equation}
+\Theta_{\mathrm E} = \frac{h\nu_{\mathrm E}}{k}
+\eqn{13.15}
+\end{equation}
+and let $N = N_{\mathrm A}$ (Avogadro's number), remembering that $N_{\mathrm A}k = R$ (the molar gas constant), then we get
+\begin{figure}[tp]
+  \centering
+  \input{figures/fig13-02}
+  \figcaption{13-2}{Frequency spectra of crystal vibrations: (\emph{a}) Einstein approximation; (\emph{b}) Debye approximation; (\emph{c}) Blackman approximation; (\emph{d}) more rigorous calculation.}
+\end{figure}%
+% Source PDF 365
+\origpage{343}%
+\begin{equation}
+\frac{c_V}{3R} = \left(\frac{\Theta_{\mathrm E}}{T}\right)^2\frac{e^{\Theta_{\mathrm E}/T}}{\left(e^{\Theta_{\mathrm E}/T} - 1\right)^2}.
+\eqn{13.16}
+\end{equation}
+This was the first attempt to apply quantum theory to the molar heat capacity of solids, and, although the assumption of equal frequencies for all equivalent harmonic oscillators is far from justified, the Einstein expression has the same general shape as the curves in Fig.~\fr{9-14}. As $T \rightarrow \infty$, then $c_V/3R \rightarrow 1$, in agreement with the rule of Dulong and Petit. As $T \rightarrow 0$, then $c_V/3R$ approaches zero, in agreement with experiment; but it approaches zero exponentially, which is faster than experiment indicates. However, in spite of the weakness in Einstein's theory, his pioneering work opened the way for the application of quantum theory to the specific heat of solids.
+
+The next approximation was made by Debye. From the point of view of the wave whose wavelength is large compared with the interatomic distances, a crystal appears like a \emph{continuous} medium supporting standing (or stationary) longitudinal and transverse waves. Debye limited the total number of vibrational modes to $3N$. Consequently, a crystal supports a continuous spectrum of frequencies, starting with zero and terminating at a maximum cutoff frequency $\nu_m$. The number of quantum states $\gdeg(\nu)$ is given by
+\begin{equation}
+\gdeg(\nu) = \frac{9N}{\nu_m^3}\,\nu^2.
+\eqn{13.17}
+\end{equation}
+It may be seen by inspection that $\int \gdeg(\nu)\,d\nu$ is equal to $3N$. The Debye approximation for the frequency spectrum is depicted in Fig.~\fr{13-2}(\emph{b}).
+
+Substituting the Debye approximation into Eq.~\er{13.14}, we get
+\[
+\frac{C_V}{3Nk} = \int_0^{\nu_{\mathrm D}}\frac{(3\nu^2/\nu_0^3)(h\nu/kT)^2e^{h\nu/kT}\,d\nu}{\left(e^{h\nu/kT} - 1\right)^2}.
+\]
+It is convenient%
+\ednote{The symbols $\nu_{\mathrm D}$ and $\nu_0$ in the preceding integral are as printed; both stand for the cutoff frequency $\nu_m$ of Eq.~(13.17).}
+to define a new variable of integration $x$, where
+\[
+x = \frac{h\nu}{kT} \qquad\text{and}\qquad x_m = \frac{h\nu_m}{kT} = \frac{\Theta}{T},
+\]
+and the \emph{Debye characteristic temperature}
+\begin{equation}
+\Theta = \frac{h\nu_m}{k}.
+\eqn{13.18}
+\end{equation}
+With these new quantities and with $N = N_{\mathrm A}$,
+\begin{equation}
+\frac{c_V}{3R} = \frac{3}{(\Theta/T)^3}\int_0^{\Theta/T}\frac{x^4e^x\,dx}{(e^x - 1)^2},
+\eqn{13.19}
+\end{equation}
+where $c_V$ is the isochoric molar heat capacity due to lattice vibrations. As $T \rightarrow \infty$, the upper limit of the integral becomes small, and the integrand evaluated at small values of $x$ reduces to $x^2$ and, when integrated, yields $\frac{1}{3}(\Theta/T)^3$. Therefore, $c_V/3R \rightarrow 1$, as required by the rule of Dulong and Petit.
+
+% Source PDF 366
+\origpage{344}%
+To find the limiting value of $c_V/3R$ as $T \rightarrow 0$, it is convenient to express Eq.~\er{13.19} in a different form by integrating by parts:%
+\ednote{In the first denominator below, $(\Theta/T^3)$ is a misprint for $(\Theta/T)^3$.}
+\begin{align*}
+\frac{3}{(\Theta/T^3)}\int_0^{\Theta/T}\frac{x^4e^x\,dx}{(e^x - 1)^2} &= \frac{3}{(\Theta/T)^3}\int_0^{\Theta/T}x^4\,d\left(\frac{-1}{e^x - 1}\right)\\
+&= \frac{3}{(\Theta/T)^3}\left[\int_0^{\Theta/T}\frac{4x^3\,dx}{e^x - 1} - \frac{(\Theta/T)^4}{e^{\Theta/T} - 1}\right];
+\end{align*}
+\wordeqn{therefore,}{13.20}{\frac{c_V}{3R} = 4\cdot\frac{3}{(\Theta/T)^3}\int_0^{\Theta/T}\frac{x^3\,dx}{e^x - 1} - \frac{3(\Theta/T)}{e^{\Theta/T} - 1}.}
+In the limit as $T \rightarrow 0$,
+\[
+\frac{3(\Theta/T)}{e^{\Theta/T} - 1} \rightarrow 0,
+\]
+\wordeq{and}{\int_0^{\Theta/T}\frac{x^3\,dx}{e^x - 1} \rightarrow \int_0^{\infty}\frac{x^3\,dx}{e^x - 1} = 3!\zeta(4),}
+where $\zeta(4)$ is a \emph{Riemann zeta function},\fn{See Appendix~\apr{D}.} equal to
+\[
+\zeta(4) = 1 + \frac{1}{2^4} + \frac{1}{3^4} + \cdots = \frac{\pi^4}{90}.
+\]
+\wordeq{Hence,}{\frac{c_V}{3R} \rightarrow 4\cdot\frac{3}{(\Theta/T)^3}\,\frac{3!\pi^4}{90} = \frac{4\pi^4}{5}\left(\frac{T}{\Theta}\right)^3.}
+Since $4\pi^4/5 = 77.9$, and, according to Eq.~\er{10.39}, at low temperatures $c_V = c_P = c$, we may write \emph{Debye's $T^3$-law} in either of these two forms:
+\[\hbox to\displaywidth{\rlap{\raisebox{-3.9ex}{or}}\hfil$\displaystyle\left.\begin{aligned}
+\frac{c}{3R} &= 77.9\left(\frac{T}{\Theta}\right)^3\\
+c &= \frac{(125)^3\,\mathrm{mJ}}{\mathrm{mol\cdot K}}\left(\frac{T}{\Theta}\right)^3
+\end{aligned}\quad\right\}\left(\text{for } \frac{T}{\Theta} < 0.02\right).$\hfil\llap{\phantomsection\label{eq:13.21}(13.21)}}\]
+
+The evaluation of the integrals for $c_V/3R$ given by Eqs.~\er{13.19} or~\er{13.20} cannot be reduced to a simple analytical form, but must be calculated numerically. The results of this calculation are listed in Table~\tr{13.1}%
+\ednote{Numerical integration of Eq.~(13.19) reproduces Table~13.1 to within 0.003, except at $T/\Theta = 0.3$, 0.6, and 0.7, where it gives 0.608, 0.874, and 0.905 (printed: 0.613, 0.869, and 0.916).}
+and are plotted in Fig.~\fr{13-3}. The predictions of Debye's theory agree quite well with experimental values of the specific heat of crystals.
+% Source PDF 367
+\origpage{345}%
+\begin{table}[tp]
+  \tabcaption{13.1}{Debye's molar heat capacity}
+  \begin{tabular*}{\linewidth}{@{\extracolsep{\fill}}cllllllc@{}}
+    \tablebar
+    & $\dfrac{\bm{T}}{\Theta}$ & $\dfrac{\bm{c_V}}{\bm{3R}}$ & $\dfrac{\bm{T}}{\Theta}$ & $\dfrac{\bm{c_V}}{\bm{3R}}$ & $\dfrac{\bm{T}}{\Theta}$ & $\dfrac{\bm{c_V}}{\bm{3R}}$ &\\[2ex]
+    \tablerule
+    & 0 & 0 & 0.175 & 0.293 & 0.7 & 0.916 &\\
+    & 0.025 & 0.00122 & 0.20 & 0.369 & 0.8 & 0.926 &\\
+    & 0.050 & 0.00974 & 0.25 & 0.503 & 0.9 & 0.942 &\\
+    & 0.075 & 0.0328 & 0.3 & 0.613 & 1.0 & 0.952 &\\
+    & 0.100 & 0.0758 & 0.4 & 0.746 & 1.2 & 0.963 &\\
+    & 0.125 & 0.138 & 0.5 & 0.825 & 1.5 & 0.980 &\\
+    & 0.150 & 0.213 & 0.6 & 0.869 & 2.0 & 0.988 &\\
+    \tableend
+  \end{tabular*}
+\end{table}%
+\begin{figure}[tp]
+  \begin{minipage}[b]{.56\linewidth}\input{figures/fig13-03}\end{minipage}\hfill
+  \begin{minipage}[b]{.4\linewidth}
+    \figcaption{13-3}{Temperature variation of the isochoric molar heat capacity, according to the Debye theory of lattice vibrations.}
+  \end{minipage}
+\end{figure}
+
+\sect{Thermal Properties of Nonmetals}
+
+The fundamental assumption of the Debye theory, leading to a simple quadratic function for $\gdeg(\nu)$, as shown in Fig.~\fr{13-2}(\emph{b}), is quite crude compared with theoretically derived functions such as that of Blackman, shown in Fig.~\fr{13-2}(\emph{c}). It is quite astonishing that the Debye curve in Fig.~\fr{13-3} is in such good agreement with experiment. Only when molar heat capacities are measured with great accuracy do departures from Debye's curve appear. These departures are obtained as follows: the accurate experimental value of $c_V/3R$
+% Source PDF 368
+\origpage{346}%
+at a known $T$ is compared with the theoretical Debye curve of Fig.~\fr{13-3}, and the corresponding value of $T/\Theta$ is obtained; from the ratio, the value of $\Theta$ is derived at a number of temperatures. If all values of $\Theta$ so obtained were the same, then the Debye theory would hold perfectly. Such is not the case, however, as the experimental points in Fig.~\fr{13-4} show. The exact calculation of the frequency spectrum of lattice vibrations is a very complicated task, but the use of computers accomplishes the numerical calculations.
+\begin{figure}[tp]
+  \begin{minipage}[b]{.53\linewidth}\input{figures/fig13-04}\end{minipage}\hfill
+  \begin{minipage}[b]{.43\linewidth}
+    \figcaption{13-4}{Variations of $\Theta$ with $T$ for NaCl. (Curve calculated by S.~O. Lundqvist, V.~Lundstrom, E.~Tenerz, and I.~Waller: \emph{Arkiv foer Fysik (Stockholm)}, vol.~15, pp.~193--206, 1959.)}
+  \end{minipage}
+\end{figure}
+
+Debye's model, although crude in the medium-temperature range, is quite rigorous at very low temperatures, below $\Theta/100$, well within the $T^3$-region. The reason may be seen in curves (\emph{b}), (\emph{c}), and (\emph{d}) of Fig.~\fr{13-2}. At very low temperatures, only the low frequencies of lattice vibration are excited, so that only the beginning segments of the curves play a role. No matter how rigorously the calculation of $\gdeg(\nu)$ is carried out, the beginning segment of $\gdeg(\nu)$ is always quadratic. Therefore, one would expect that, at very low temperatures, the Debye $T^3$-law should be strictly obeyed and also that the value of $\Theta$ obtained from such measurements should be the correct value of $\Theta$ at absolute zero. Using the $T^3$-law in the form
+\[
+c_V = \left(\frac{125}{\Theta}\right)^3T^3\,\frac{\mathrm{mJ}}{\mathrm{mol\cdot K}},
+\]
+and dividing both sides by $T$, we get
+\[
+\frac{c_V}{T} = \left(\frac{125}{\Theta}\right)^3T^2\,\frac{\mathrm{mJ}}{\mathrm{mol\cdot K^2}}.
+\]
+
+% Source PDF 369
+\origpage{347}%
+The graph in Fig.~\fr{13-5} shows how well the law is obeyed between 0 and 4.5\,K for KCl. Values of $\Theta$ near absolute zero are given for a number of nonmetals in Table~\tr{13.2}.%
+\ednote{In Table~13.2 the printed values for LiF and LiCl are interchanged; read LiF 732\,K and LiCl 422\,K.}
+\begin{figure}[tp]
+  \begin{minipage}[b]{.58\linewidth}\input{figures/fig13-05}\end{minipage}\hfill
+  \begin{minipage}[b]{.38\linewidth}
+    \figcaption{13-5}{Verification of Debye's $T^3$-law for KCl. (P.~H. Keesom and N.~Pearlman: \emph{Physical Review}, vol.~91, pp.~1354--1355, 1953.)}
+  \end{minipage}
+\end{figure}
+\begin{table}[tp]
+  \tabcaption{13.2}{Debye temperatures for nonmetals}
+  \begin{tabular*}{\linewidth}{@{\extracolsep{\fill}}clclcc@{}}
+    \tablebar
+    & \textbf{Nonmetal} & $\Theta$\textbf{, K} & \textbf{Nonmetal} & $\Theta$\textbf{, K} &\\
+    \tablerule
+    & $^3$He (bcc)$^{\dagger}$ & \phantom{00}16 & KBr & 174 &\\
+    & $^4$He (hcp)$^{\dagger}$ & \phantom{00}26 & KCl & 235 &\\
+    & Ne & \phantom{00}75 & KF & 336 &\\
+    & A & \phantom{00}93 & KI & 132 &\\
+    & Kr & \phantom{00}72 & RbBr & 131 &\\
+    & Xe & \phantom{00}64 & RbCl & 165 &\\
+    & Se & \phantom{00}90 & RbI & 103 &\\
+    & Te & \phantom{0}153 & InSb & 202 &\\
+    & As & \phantom{0}282 & CaF$_2$ & 510 &\\
+    & Ge & \phantom{0}370 & SiO$_2$ & 470 &\\
+    & Si & \phantom{0}640 & Fe$_2$O$_3$ & 660 &\\
+    & C (graphite) & \phantom{0}420 & FeSe$_2$ & 366 &\\
+    & C (diamond) & 2230 & FeS$_2$ & 637 &\\
+    & LiF & \phantom{0}422 & MgO & 946 &\\
+    & LiCl & \phantom{0}732 & ZnS & 315 &\\
+    & NaBr & \phantom{0}225 & TiO$_2$ & 760 &\\
+    & NaCl & \phantom{0}321 & NiSe$_2$ & 297 &\\
+    & NaF & \phantom{0}492 & Bi$_2$Te$_3$ & 155 &\\
+    & NaI & \phantom{0}164 & H$_2$O & 192 &\\
+    \tableend
+  \end{tabular*}
+
+  \vspace{.8ex}\raggedright\footnotesize
+  $^{\dagger}$ Crystal structure: bcc, body-centered cubic; hcp, hexagonal close-packed.
+\end{table}
+
+% Source PDF 370
+\origpage{348}%
+\sect{Thermal Properties of Metals}
+
+In a metal crystal, the lattice sites are occupied by single metal atoms whose vibrations obey the same laws that have been found to hold for nonmetals. In addition to the lattice vibrations, however, there are free electrons whose number is of the same order of magnitude as the number of atoms and whose motions resemble those of the molecules of a gas. If the classical theory of an ideal gas were valid for the electron gas in a metal, then the molar heat capacity at constant volume should be augmented \emph{at all temperatures} by the constant value $\frac{3}{2}R$. Hence, at high temperatures, instead of reaching the Dulong and Petit value $3R$, it should reach the value $\frac{9}{2}R$, or about $37\unit{J/mol\cdot K}$; and, at low temperatures, $c_V$ should not approach zero as $T$ approaches zero, but should approach $\frac{3}{2}R$. The fact that the temperature variation of $c_V$ of metals had the same general features as that of nonmetals remained a puzzle until Sommerfeld applied quantum statistics (Fermi-Dirac statistics) to the free electrons in a metal, and showed that the contribution of the electrons to the molar heat capacity of the metal is linear in $T$ and is appreciable only at low temperatures when the Debye $T^3$-term becomes small. At higher temperatures, the linear term is small compared with the effect of lattice vibrations. We shall return to this point later, after we have studied other thermal properties of metals.
+
+The molar heat capacity at constant pressure $c_P$ and the volume expansivity $\beta$ of metals are insensitive to moderate changes of pressure and vary with temperature in the same way as nonmetals. The graphs for copper (as typical of all metals) in Fig.~\fr{13-6}, which should be compared with those of NaCl in Fig.~\mbox{\fr{9-10}}, show that both $c_P$ and $\beta$ are zero at absolute zero, and, from 0 to 50\,K, they rise rapidly. At higher temperatures, the curves flatten out but do not approach asymptotic values. The temperature dependence of the $\beta$ of metals shows a curious regularity, as shown in Fig.~\fr{13-7}, where it may be seen that the higher the melting point, the lower the volume expansivity. As a result, in the temperature interval from absolute zero to the melting point, all metals expand approximately the same fraction of their original volumes. It seems almost as if a metal like tin, realizing it is going to melt soon, expands rapidly with the temperature, whereas platinum, with a high melting point, slows down its rate.
+\begin{figure}[tp]
+  \centering
+  \input{figures/fig13-06}
+  \figcaption{13-6}{Temperature variation of isobaric molar heat capacity $c_P$ and volume expansivity $\beta$ of copper is similar to that of nonmetals. (Compare with Fig.~\fr{9-10}.)}
+\end{figure}
+\begin{figure}[tp]
+  \centering
+  \input{figures/fig13-07}
+  \figcaption{13-7}{Normal temperature variation of volume expansivity $\beta$ of metals. (NMP, normal melting point.)}
+\end{figure}
+
+In Fig.~\fr{13-8}, it may be seen that the isothermal and adiabatic compressibilities of copper vary with the temperature like those of NaCl in Fig.~\fr{9-11}. The complete temperature dependence of the thermal properties of copper is given in Table~\reflink{tab:13.3}{13-3}, and $c_V$ is compared with $c_P$ in Fig.~\fr{13-9}. Notice that the $c_V$ of copper goes somewhat beyond the Dulong and Petit value above 700\,K. We shall see later that this additional heat capacity may be attributed to the free-electron gas inside the metal.
+\begin{figure}[tp]
+  \centering
+  \input{figures/fig13-08}
+  \figcaption{13-8}{Temperature variation of isothermal and adiabatic compressibilities of copper with temperature. (Compare with Fig.~\fr{9-11}.)}
+\end{figure}
+\begin{table}[tp]
+  \tabcaption{13.3}{Thermal properties of copper}
+  \begin{tabular*}{\linewidth}{@{\extracolsep{\fill}}ccccccc@{}}
+    \tablebar
+    $\bm{T}$\textbf{,} & $\bm{c_P}$\textbf{,} & $\bm{\beta}$\textbf{,} & $\bm{\kappa}$\textbf{,} & $\bm{v}$\textbf{,} & $\bm{c_V}$\textbf{,} & $\bm{\kappa_S}$\textbf{,}\\
+    \textbf{K} & \textbf{J/mol$\bm{\cdot}$K} & \textbf{10$^{\bm{-6}}$\,K$^{\bm{-1}}$} & \textbf{10$^{\bm{-12}}$\,Pa$^{\bm{-1}}$} & \textbf{10$^{\bm{-6}}$\,m$^{\bm{3}}$/mol} & \textbf{J/mol$\bm{\cdot}$K} & \textbf{10$^{\bm{-12}}$\,Pa$^{\bm{-1}}$}\\
+    \tablerule
+    \phantom{00}50 & \phantom{0}6.25 & 11.4 & \phantom{0}7.13 & 7.00 & \phantom{0}6.24 & 7.12\\
+    \phantom{0}100 & 16.1\phantom{0} & 31.5 & \phantom{0}7.21 & 7.01 & 16.0\phantom{0} & 7.19\\
+    \phantom{0}150 & 20.5\phantom{0} & 40.7 & \phantom{0}7.34 & 7.02 & 20.3\phantom{0} & 7.27\\
+    \phantom{0}200 & 22.63 & 45.3 & \phantom{0}7.49 & 7.03 & 22.4\phantom{0} & 7.34\\
+    \phantom{0}250 & 23.77 & 48.3 & \phantom{0}7.63 & 7.04 & 23.5\phantom{0} & 7.44\\
+    \phantom{0}300 & 24.48 & 50.4 & \phantom{0}7.78 & 7.06 & 23.8\phantom{0} & 7.54\\
+    \phantom{0}500 & 25.91 & 54.9 & \phantom{0}8.39 & 7.12 & 24.5\phantom{0} & 7.95\\
+    \phantom{0}800 & 27.7\phantom{0} & 60.0 & \phantom{0}9.23 & 7.26 & 25.4\phantom{0} & 8.49\\
+    1200 & 30.2\phantom{0} & 70.2 & 10.31 & 7.45 & 26.0\phantom{0} & 8.89\\
+    \tableend
+  \end{tabular*}
+\end{table}
+\begin{figure}[tp]
+  \centering
+  \input{figures/fig13-09}
+  \figcaption{13-9}{Temperature variation of $c_P$ and $c_V$ of copper. (Compare with Fig.~\fr{9-13}.)}
+\end{figure}
+
+The free-electron gas in a metal differs from an ordinary gas in two main respects. In an ordinary gas, the number of quantum states accessible to the gas atoms is very much larger than the number of atoms ($\gdeg \gg N_i$); whereas, in
+% Source PDF 371
+\origpage{349}%
+% Source PDF 372
+\origpage{350}%
+a metal, the number of quantum states is comparable, but again is less than the number of electrons; otherwise, it is an insulator. Let us see how this comes about. An electron moving more or less freely in a cubical metal of length $L$ and volume $V = L^3$ has a kinetic energy $\epsilon$ given by exactly the same expression as that developed in Chap.~\chr{12} for a particle moving in a cubical box, namely,
+\[
+\epsilon = \frac{h^2}{8mL^2}(n_x^2 + n_y^2 + n_z^2),
+\]
+% Source PDF 373
+\origpage{351}%
+where $m$ is the mass of an electron, and the quantum numbers $n_x$, $n_y$, and $n_z$ are very large integers. Each triplet of values of $n_x$, $n_y$, and $n_z$ refers to one quantum state, and all the quantum states referring to one energy $\epsilon$ lie on the surface of a sphere of radius $r$ in a space where $n_x$, $n_y$, and $n_z$ are cartesian coordinates and
+\[
+r^2 = n_x^2 + n_y^2 + n_z^2.
+\]
+The quantum states referring to an energy interval between $\epsilon$ and $\epsilon + d\epsilon$ lie between the spheres of radius $r$ and $r + dr$, and the number of these states is the volume of the positive part of this spherical shell. Since
+\wordeq{then}{\begin{aligned}[b]
+r^2 &= \frac{8mL^2}{h^2}\,\epsilon,\\
+2r\,dr &= \frac{8mL^2}{h^2}\,d\epsilon,
+\end{aligned}}
+and the volume of the spherical shell between $r$ and $r + dr$ is $4\pi r^2\,dr$. Therefore, the number of quantum states $\gdeg\,d\epsilon$ with energy between $\epsilon$ and $\epsilon + d\epsilon$ is one-eighth of this volume, or
+% Source PDF 374
+\origpage{352}%
+\begin{align*}
+\gdeg\,d\epsilon &= \tfrac{1}{8}\cdot 4\pi r^2\,dr = \frac{\pi}{4}r\cdot 2r\,dr\\
+&= \frac{\pi}{4}\sqrt{\frac{8mL^2}{h^2}}\,\epsilon^{1/2}\,\frac{8mL^2}{h^2}\,d\epsilon,
+\end{align*}
+\wordeqn{or}{13.22}{\gdeg = 2\pi V\left(\frac{2m}{h^2}\right)^{3/2}\epsilon^{1/2}.}
+
+The number of quantum states per unit energy interval, $\gdeg$, is seen to depend on $m^{3/2}$. Since an electron has a mass only about 1/10,000 that of, say, a helium atom, it follows that, for a given energy, there may be $(10^{-4})^{3/2}$, or $10^{-6}$, fewer quantum states for an electron gas than for an ordinary gas. Also, in a given volume (say, $1\unit{cm^3}$), there may be $10^{19}$ atoms of helium; but, in a metal of the same volume, there might be about $10^{23}$ free electrons, assuming about one free electron per atom of metal. With $10^4$ more electrons and about $10^{-6}$ fewer quantum states, it is clear that the number of electrons and the number of quantum states may be comparable.
+
+Now, according to the Pauli exclusion principle, only two electrons (with opposite spin) can occupy the same quantum state. At a temperature of absolute zero, the electrons cannot all be in the lowest energy state; instead, all energy states are filled to an energy $\epsilon_{\mathrm F}$, known as the \emph{Fermi energy.} Notice that the Fermi energy is the chemical potential of the electron gas at $T = 0\unit{K}$. Suppose that a volume $V$ of metal contains $N$ free electrons. At absolute zero, the number of states occupied by these electrons is $N/2$, where, from Eq.~\er{13.22},
+\wordeqn{or}{13.23}{\begin{aligned}[b]
+\frac{N}{2} &= 2\pi V\left(\frac{2m}{h^2}\right)^{3/2}\int_0^{\epsilon_{\mathrm F}}\epsilon^{1/2}\,d\epsilon,\\
+\frac{N}{V} &= \frac{8\pi}{3}\left(\frac{2m}{h^2}\right)^{3/2}\epsilon_{\mathrm F}^{3/2}.
+\end{aligned}}
+To appreciate how large the Fermi energy is, it is instructive to calculate the temperature of an ordinary gas at which an atom would have the energy $\epsilon_{\mathrm F}$. The temperature corresponding to $\epsilon_{\mathrm F}$ is called the \emph{Fermi temperature}, defined as
+\begin{equation}
+T_{\mathrm F} = \frac{\epsilon_{\mathrm F}}{k},
+\eqn{13.24}
+\end{equation}
+where $k$ is Boltzmann's constant. From Eq.~\er{13.23}, we get
+\begin{equation}
+T_{\mathrm F} = \left(\frac{3}{8\pi}\right)^{2/3}\frac{h^2}{2mk}\left(\frac{N}{V}\right)^{2/3}.
+\eqn{13.25}
+\end{equation}
+The molar volume of copper is $7.1 \times 10^{-6}\unit{m^3/mol}$; and, assuming one free electron for every two copper atoms, $N = 3.0 \times 10^{23}$ electrons per mole. Hence,
+% Source PDF 375
+\origpage{353}%
+\wordeq{or}{\begin{aligned}[b]
+T_{\mathrm F} &= 0.24\,\frac{(6.6 \times 10^{-34}\unit{J\cdot s})^2(42 \times 10^{27}\unit{m^{-3}})^{2/3}}{2(9.1 \times 10^{-31}\unit{kg})(1.4 \times 10^{-23}\unit{J/K})},\\
+T_{\mathrm F} &\approx 50{,}000\unit{K}.
+\end{aligned}}
+This means that the closely packed electrons in a metal \emph{at absolute zero} have the energy that an ordinary gas would have at 50,000\,K! This energy, known as the \emph{zero-point energy} of the electron gas, may be several hundred thousand joules per mole of electrons, which is several electron-volts per electron.
+
+When the temperature of the metal is raised to a value $T$, only electrons whose energies are near $\epsilon_{\mathrm F}$ can be raised to higher states, so that the increase of energy per unit temperature rise $dU/dT$, which is the electronic heat capacity, is small. In order to calculate the electronic contribution, $c_{\mathrm e}$, to the total molar heat capacity of the metal, it is necessary to develop a statistics of indistinguishable particles obeying the Pauli exclusion principle where $\gdeg_i \approx N_i$. First formulated by Fermi and Dirac, the statistics for two electrons per quantum state is called \emph{Fermi-Dirac statistics} (see Prob.~\probr{12.8}). When an open system obeying this type of statistics comes to equilibrium, it is a simple matter to show that the number of particles $N_i$ with energy $\epsilon_i$ is given by
+\[
+N_i = \frac{\gdeg_i}{e^{(\epsilon_i - \epsilon_{\mathrm F})/kT} + 1}.
+\]
+Notice that this system, known as the grand canonical ensemble, is the (microscopic) statistical mechanical analog of the (macroscopic) thermodynamic grand function $J(V, T, \mu)$, shown in Fig.~\fr{11-13}(\emph{g}), where $\mu = \epsilon_{\mathrm F}$ in this case. The internal energy $U_{\mathrm e}$ of the system of $N$ electrons is%
+\ednote{The factor $3N/V$ in the following formula is as printed; the energy of $N$ electrons requires $3N$, as the expansion that follows it (and the value $\frac{3}{5}N\epsilon_{\mathrm F}$ at $T = 0$) shows. With $3N/V$ the formula gives the energy per unit volume.}
+\[
+U_{\mathrm e} = \frac{3N/V}{2\epsilon_{\mathrm F}^{3/2}}\int_0^{\infty}\frac{\epsilon^{3/2}\,d\epsilon}{e^{(\epsilon - \epsilon_{\mathrm F})/kT} + 1}.
+\]
+
+The evaluation of this integral is difficult. When $T/T_{\mathrm F}$ is small, the integrand may be expanded in a series and integrated term by term. When only the first two terms are retained,
+\[
+U_{\mathrm e} = \tfrac{3}{5}N\epsilon_{\mathrm F}\left[1 + \frac{5\pi^2}{12}\left(\frac{kT}{\epsilon_{\mathrm F}}\right)^2 - \cdots\right],
+\]
+where the Fermi energy $\epsilon_{\mathrm F}$ is the energy of the highest filled quantum state at absolute zero, the terms in the brackets are the temperature dependence of the Fermi energy, and the factor $\frac{3}{5}$ arises because the internal energy is associated with the average kinetic energy per electron. Thus, the electronic heat capacity $C_{\mathrm e}$ is
+\[
+C_{\mathrm e} = Nk\frac{\pi^2}{2}\,\frac{kT}{\epsilon_{\mathrm F}} - \cdots.
+\]
+Calling the constant terms $\gamma'$, we may write, for the molar electronic heat capacity,
+% Source PDF 376
+\origpage{354}%
+\begin{equation}
+\boxed{\;c_{\mathrm e} = \gamma'T\;} \qquad (\text{for } T \ll T_{\mathrm F}).
+\eqn{13.26}
+\end{equation}
+The entire course of $c_{\mathrm e}$ is shown in Fig.~\fr{13-10}, where it may be seen that, when $T \approx T_{\mathrm F}$, then $c_{\mathrm e} \approx \frac{3}{2}R$. In the linear region of the curve,%
+\ednote{The coefficient 31 is the slope of the straight part of the printed Fig.~13-10. The expression for $C_{\mathrm e}$ given above leads to $\pi^2R/2 = 41\unit{J/mol\cdot K}$ instead; with it, the contribution at 1200\,K calculated below would be $0.98\unit{J/mol\cdot K}$.}
+\begin{figure}[tp]
+  \begin{minipage}[b]{.57\linewidth}\input{figures/fig13-10}\end{minipage}\hfill
+  \begin{minipage}[b]{.39\linewidth}
+    \figcaption{13-10}{Temperature variation of molar electronic heat capacity $c_e$ of an electron gas.}
+  \end{minipage}
+\end{figure}
+\[
+c_{\mathrm e} = \left(\frac{31}{T_{\mathrm F}}\right)T\,\frac{\mathrm{J}}{\mathrm{mol\cdot K}} \qquad (\text{for } \frac{T}{T_{\mathrm F}} < 0.2).
+\]
+It was mentioned previously that the $c_V$ of copper at 1200\,K exceeds the Dulong and Petit value, as shown in Fig.~\fr{13-9}. The electronic contribution at this temperature is
+\[
+c_{\mathrm e} = (31)\left(\frac{1200}{50{,}000}\right)\frac{\mathrm{J}}{\mathrm{mol\cdot K}} = 0.74\unit{J/mol\cdot K},
+\]
+and when this is added to the molar specific heat of $25\unit{J/mol\cdot K}$ (due to vibrations in the crystal), the result of $25.8\unit{J/mol\cdot K}$ is in good agreement with the high-temperature value of $26\unit{J/mol\cdot K}$ shown in Fig.~\fr{13-9}.
+
+The region of greatest interest in the study of the electron gas in a metal is at low temperatures (${T/\Theta < 0.04}$), where Debye's $T^3$-law holds. In this region, the total molar specific heat in $\mathrm{mJ/mol\cdot K}$ for a metal is given by
+\[
+c = \gamma'T + \left(\frac{125}{\Theta}\right)^3T^3,
+\]
+a relation first derived by Sommerfeld in 1928. Dividing by $T$, we get
+\begin{equation}
+\frac{c}{T} = \gamma' + \left(\frac{125}{\Theta}\right)^3T^2;
+\eqn{13.27}
+\end{equation}
+% Source PDF 377
+\origpage{355}%
+therefore, a graph of $c/T$ plotted against $T^2$ should yield a straight line with a slope equal to $(125/\Theta)^3$ and an intercept $\gamma'$. The experimental measurements on copper made at the Westinghouse laboratories, and plotted in Fig.~\fr{13-11}, verify Eq.~\er{13.27} very well and yield reliable values of $\Theta$ and $\gamma'$. Values of $\Theta$ and $\gamma'$ of other metals are listed in Table~\tr{13.4}.
+\begin{table}[tp]
+  \tabcaption{13.4}{Debye temperatures and electronic constants for metals}
+  \newcommand{\gammahead}{$\begin{array}{@{}c@{}}\bm{\gamma'}\textbf{,}\\ \dfrac{\textbf{mJ}}{\textbf{mol}\bm{\cdot}\textbf{K}^{\bm 2}}\end{array}$}%
+  \newcommand{\thetahead}{$\begin{array}{@{}c@{}}\bm{\Theta}\textbf{,}\\ \textbf{K}\end{array}$}%
+  \begin{tabular*}{\linewidth}{@{\extracolsep{\fill}}r@{\extracolsep{0pt}\ }l@{\extracolsep{\fill}}cc@{\qquad}r@{\extracolsep{0pt}\ }l@{\extracolsep{\fill}}cc@{\qquad}r@{\extracolsep{0pt}\ }l@{\extracolsep{\fill}}cc@{}}
+    \tablebar
+    \multicolumn{2}{@{}l}{\textbf{Metal}$^{\dagger}$} & \thetahead & \gammahead & \multicolumn{2}{l}{\textbf{Metal}$^{\dagger}$} & \thetahead & \gammahead & \multicolumn{2}{l}{\textbf{Metal}$^{\dagger}$} & \thetahead & \gammahead\\[2.5ex]
+    \tablerule
+    3 & Li & \phantom{0}344 & \phantom{0}1.63\phantom{0} & 37 & Rb & \phantom{0}56 & \phantom{0}2.4\phantom{00} & 70 & Yb & 120 & \phantom{0}2.9\phantom{00}\\
+    4 & Be & 1440 & \phantom{0}0.17\phantom{0} & 38 & Sr & 147 & \phantom{0}3.6\phantom{00} & 71 & Lu & 210 & 11.3\phantom{00}\\
+    11 & Na & \phantom{0}158 & \phantom{0}1.4\phantom{00} & 39 & Y & 280 & 10.2\phantom{00} & 72 & Hf & 252 & \phantom{0}2.16\phantom{0}\\
+    12 & Mg & \phantom{0}400 & \phantom{0}1.3\phantom{00} & 40 & Zr & 291 & \phantom{0}2.80\phantom{0} & 73 & Ta & 240 & \phantom{0}5.9\phantom{00}\\
+    13 & Al & \phantom{0}428 & \phantom{0}1.35\phantom{0} & 41 & Nb & 275 & \phantom{0}7.79\phantom{0} & 74 & W & 400 & \phantom{0}1.3\phantom{00}\\
+    19 & K & \phantom{00}91 & \phantom{0}2.1\phantom{00} & 42 & Mo & 450 & \phantom{0}2.0\phantom{00} & 75 & Re & 430 & \phantom{0}2.3\phantom{00}\\
+    20 & Ca & \phantom{0}230 & \phantom{0}2.9\phantom{00} & 44 & Ru & 600 & \phantom{0}3.3\phantom{00} & 76 & Os & 500 & \phantom{0}2.4\phantom{00}\\
+    21 & Sc & \phantom{0}360 & 10.7\phantom{00} & 45 & Rh & 480 & \phantom{0}4.9\phantom{00} & 77 & Ir & 420 & \phantom{0}3.1\phantom{00}\\
+    22 & Ti & \phantom{0}420 & \phantom{0}3.5\phantom{00} & 46 & Pd & 274 & \phantom{0}9.42\phantom{0} & 78 & Pt & 240 & \phantom{0}6.8\phantom{00}\\
+    23 & V & \phantom{0}380 & \phantom{0}9.8\phantom{00} & 47 & Ag & 225 & \phantom{0}0.650 & 79 & Au & 165 & \phantom{0}0.69\phantom{0}\\
+    24 & Cr & \phantom{0}630 & \phantom{0}1.40\phantom{0} & 48 & Cd & 209 & \phantom{0}0.69\phantom{0} & 80 & Hg & \phantom{0}72 & \phantom{0}1.79\phantom{0}\\
+    25 & Mn & \phantom{0}410 & 14\phantom{.000} & 49 & In & 108 & \phantom{0}1.6\phantom{00} & 81 & Tl & \phantom{0}79 & \phantom{0}1.47\phantom{0}\\
+    26 & Fe & \phantom{0}420 & \phantom{0}3.1\phantom{00} & 50 & Sn & 199 & \phantom{0}1.78\phantom{0} & 82 & Pb & 105 & \phantom{0}3.0\phantom{00}\\
+    27 & Co & \phantom{0}445 & \phantom{0}4.7\phantom{00} & 51 & Sb & 211 & \phantom{0}0.112 & 83 & Bi & 119 & \phantom{0}0.021\\
+    28 & Ni & \phantom{0}450 & \phantom{0}7.1\phantom{00} & 55 & Cs & \phantom{0}38 & \phantom{0}3.2\phantom{00} & 90 & Th & 163 & \phantom{0}4.3\phantom{00}\\
+    29 & Cu & \phantom{0}343 & \phantom{0}0.688 & 56 & Ba & 110 & \phantom{0}2.7\phantom{00} & 92 & U & 207 & 10.0\phantom{00}\\
+    30 & Zn & \phantom{0}327 & \phantom{0}0.65\phantom{0} & 57 & La & 142 & 10\phantom{.000} & 94 & Pu & 160 & 13\phantom{.000}\\
+    31 & Ga & \phantom{0}320 & \phantom{0}0.60\phantom{0} & 66 & Dy & 210 & \llap{(}10)\phantom{.00} & & & &\\
+    33 & As & \phantom{0}282 & \phantom{0}0.19\phantom{0} & 69 & Tm & 200 & 10.5\phantom{00} & & & &\\
+    \tableend
+  \end{tabular*}
+
+  \vspace{.8ex}\raggedright\footnotesize
+  $^{\dagger}$ Atomic number and spacing.
+\end{table}
+
+It is an interesting fact that conduction electrons in a metal contribute to the thermal expansivity, as well as to the molar specific heat, and, according to the same relation,
+\begin{equation}
+\beta = aT + bT^3,
+\eqn{13.28}
+\end{equation}
+where the linear term represents the electronic contribution and the cubic term is due to the lattice. A verification of this equation in the case of palladium is shown in Fig.~\fr{13-12}, and numerical values of $a$ and $b$ are listed in Table~\tr{13.5}.%
+\ednote{The unit of $b$ in Table~13.5 is printed as $10^{-9}\unit{K^{-1}}$; Eq.~(13.28) requires $10^{-9}\unit{K^{-4}}$.}
+% Source PDF 378
+\origpage{356}%
+\begin{table}[tp]
+  \tabcaption{13.5}{Expansivity of metals at low temperatures\\ \textnormal{($\beta = aT + bT^3$, compiled by K.~Andres, 1963, private communication.)}}
+  \begin{tabular*}{\linewidth}{@{\extracolsep{\fill}}clcclccc@{}}
+    \tablebar
+    & & $\bm{a}$\textbf{,} & $\bm{b}$\textbf{,} & & $\bm{a}$\textbf{,} & $\bm{b}$\textbf{,} &\\
+    & \textbf{Metal} & \textbf{10$^{\bm{-9}}$\,K$^{\bm{-2}}$} & \textbf{10$^{\bm{-9}}$\,K$^{\bm{-1}}$} & \textbf{Metal} & \textbf{10$^{\bm{-9}}$\,K$^{\bm{-2}}$} & \textbf{10$^{\bm{-9}}$\,K$^{\bm{-1}}$} &\\
+    \tablerule
+    & Mo & 1.29 & 0.0114 & Al & \phantom{0}3.3 & 0.072 &\\
+    & W & 0.09 & 0.0135 & Pb & \phantom{0}3\phantom{.0} & 4.20\phantom{0} &\\
+    & Re & 2.7\phantom{0} & 0.0204 & Mg & \phantom{0}3.6 & 0.126 &\\
+    & Pt & 6.6\phantom{0} & 0.177\phantom{0} & Ta & \phantom{0}3.1 & 0.096 &\\
+    & Cd & 0.6\phantom{0} & 1.14\phantom{00} & Pd & 10.8 & 0.129 &\\
+    \tableend
+  \end{tabular*}
+\end{table}
+\begin{figure}[tp]
+  \centering
+  \input{figures/fig13-11}
+  \figcaption{13-11}{Molar heat capacity measurements of copper. (W.~S. Corak, M.~P. Garfunkel, C.~B. Satterthwaite, and A.~Wexler: \emph{Physical Review}, vol.~98, pp.~1699--1707, 1955.)}
+\end{figure}
+\begin{figure}[tp]
+  \begin{minipage}[b]{.56\linewidth}\input{figures/fig13-12}\end{minipage}\hfill
+  \begin{minipage}[b]{.4\linewidth}
+    \figcaption{13-12}{Thermal expansion of palladium to show the effect of conduction electrons. (G.~K. White: \emph{Philosophical Magazine}, vol.~6, pp.~815--818, 1961.)}
+  \end{minipage}
+\end{figure}
+
+% Source PDF 379
+\origpage{357}%
+\problems
+
+\begin{problem}{13.1}
+It was shown in Eq.~\er{13.8} that the partition function of a crystal is given by
+\[
+Z = \frac{e^{-h\nu/2kT}}{1 - e^{-h\nu/kT}}.
+\]
+If the crystal consists of $N_{\mathrm A}$ lattice points:
+\begin{parts}
+\item Calculate the Helmholtz function $A$.
+\item Calculate the pressure $P$.
+\item Calculate the entropy $S$.
+\item Express the zero-point energy in terms of $\Theta_{\mathrm E}$.
+\end{parts}
+\end{problem}
+
+\begin{problem}{13.2}
+Using the Debye approximation, show that the total internal energy $U$ of $N_{\mathrm A}$ lattice points ($3N_{\mathrm A}$ independent harmonic oscillators) is
+\[
+U = \tfrac{9}{8}\,R\Theta + \frac{9RT}{(\Theta/T)^3}\int_0^{\Theta/T}\frac{x^3\,dx}{e^x - 1}.
+\]
+What is the interpretation of the term $\frac{9}{8}\,R\Theta$?
+\end{problem}
+
+\begin{problem}{13.3}
+Plot the Einstein $c_V/3R$ curve against $T/\Theta_{\mathrm E}$ on the same graph as the Debye $c_V/3R$ curve against $T/\Theta$, and then compare the two curves.
+\end{problem}
+
+\begin{problem}{13.4}
+A system consists of $N_{\mathrm A}$ distinguishable, independent particles, each of which is capable of existing in only two nondegenerate energy states 0 and $\epsilon$.
+\begin{parts}
+\item What is the partition function?
+\item Calculate the internal energy.
+\item Calculate $c_V$.
+\item Plot $c_V/R$ as a function of $kT/\epsilon$ from $kT/\epsilon = 0$ to 1.
+\end{parts}
+\end{problem}
+
+\begin{problem}{13.5}
+Given a crystal obeying Debye's approximation with $\Theta$ a function of $V$ only, assume the entropy $S$ to be a function of $T/\Theta$. The Gr\"uneisen constant $\Gamma$ is defined by the equation
+\[
+\Gamma = -\frac{d\ln\Theta}{d\ln V}.
+\]
+\begin{parts}
+\item Show that
+\[
+\Gamma = \frac{\beta V}{C_V\kappa}.
+\]
+(\emph{Hint}: Use Maxwell's third relation.)
+\item Calculate $\Gamma$ of NaCl at a few temperatures using Table~\tr{9.5}, and plot $\Gamma$ against $T$.
+\item Show that
+\[
+\gamma = 1 + \Gamma\beta T.
+\]
+\end{parts}
+\end{problem}
+
+\begin{problem}{13.6}
+The partition function of a Debye crystal is
+\[
+\ln Z = -\frac{9}{(\Theta/T)^3}\int_0^{\Theta/T}x^2\ln(1 - e^{-x})dx.
+\]
+\begin{parts}
+\item
+% Source PDF 380
+\origpage{358}%
+Show that%
+\ednote{The coefficient 9 in the formula below should be 3: integration by parts of the preceding expression gives $\ln Z = -3\ln(1 - e^{-\Theta/T}) + 3(\Theta/T)^{-3}\int_0^{\Theta/T}x^3\,dx/(e^x - 1)$.}
+\[
+\ln Z = -3\ln\left(1 - e^{-\Theta/T}\right) + \frac{9}{(\Theta/T)^3}\int_0^{\Theta/T}\frac{x^3\,dx}{e^x - 1}.
+\]
+\item Calculate the Helmholtz function.
+\item Show that the equation of state of the crystal is given by
+\[
+PV + f(V) = \Gamma(U - U_0),
+\]
+where $U_0$ is the zero-point energy.
+\end{parts}
+\end{problem}
+
+\begin{problem}{13.7}
+Show that the partition function $Z_{\mathrm{FD}}$ for particles of half integral spin, called ``fermions,'' is given by
+\[
+Z_{\mathrm{FD}}(T, V, \mu) = \prod_{i=0}^{\infty}(1 + e^{-(\epsilon_i - \mu)/kT})^2,
+\]
+where the Fermi energy $\epsilon_{\mathrm F} = \mu$, the chemical potential.
+\end{problem}
+
+\begin{problem}{13.8}
+Show that the partition function $Z_{\mathrm{BE}}$ for particles of integral spin, called ``bosons,'' is given by
+\[
+Z_{\mathrm{BE}}(T, V, \mu) = \prod_{i=0}^{\infty}\left(\frac{1}{1 - e^{-(\epsilon_i - \mu)/kT}}\right),
+\]
+where $\mu$ is the chemical potential.
+\end{problem}

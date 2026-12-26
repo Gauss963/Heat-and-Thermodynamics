@@ -1,0 +1,17 @@
+% Figure 13-1 (scan page 361): the 24 arrangements of four objects in two boxes
+\begin{tikzpicture}[scan]
+\foreach \y/\p/\q/\r/\s in {
+  365.1/bcd/cda/dab/abc,
+  404.0/bdc/cad/dba/acb,
+  432.8/cdb/dac/abd/bca,
+  461.4/cbd/dca/adb/bac,
+  489.9/dbc/acd/bda/cab,
+  518.6/dcb/adc/bad/cba} {
+  \foreach \x/\one/\three in {57.1/a/\p,131.5/b/\q,206.3/c/\r,281.4/d/\s} {
+    \draw (\x,\y) rectangle ++(52.4,17) (\x+26.2,\y) -- ++(0,17);
+    \node[lab,anchor=base] at (\x+12.7,\y+11.3) {\textit{\one}};
+    \node[lab,anchor=base] at (\x+39.1,\y+11.3) {\textit{\three}};
+  }
+}
+\draw[dashes] (58.6,393) -- (334,393);
+\end{tikzpicture}

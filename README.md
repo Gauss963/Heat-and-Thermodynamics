@@ -23,10 +23,22 @@ tectonic main.tex
 | `chapter8.tex` | 8 Entropy (book pp. 186-221, scanned PDF pp. 208-243) |
 | `chapter9.tex` | 9 Pure Substances (book pp. 222-248, scanned PDF pp. 244-270) |
 | `chapter10.tex` | 10 Mathematical Methods (book pp. 249-276, scanned PDF pp. 271-298) |
+| `chapter11.tex` | 11 Open Systems (book pp. 277-304, scanned PDF pp. 299-326) |
+| `chapter12.tex` | 12 Statistical Mechanics (book pp. 307-336, scanned PDF pp. 329-358) |
+| `chapter13.tex` | 13 Thermal Properties of Solids (book pp. 337-358, scanned PDF pp. 359-380) |
+| `chapter14.tex` | 14 Critical Phenomena; Higher-Order Phase Transitions (book pp. 359-385, scanned PDF pp. 381-407) |
+| `chapter15.tex` | 15 Chemical Equilibrium (book pp. 386-412, scanned PDF pp. 408-434) |
+| `chapter16.tex` | 16 Ideal-Gas Reactions (book pp. 413-432, scanned PDF pp. 435-454) |
+| `chapter17.tex` | 17 Heterogeneous Systems (book pp. 433-457, scanned PDF pp. 455-479) |
+| `appendixA.tex` | A Physical Constants (book p. 459, scanned PDF p. 481) |
+| `appendixB.tex` | B Method of Lagrangian Multipliers (book pp. 460-461, scanned PDF pp. 482-483) |
+| `appendixC.tex` | C Evaluation of the Integral of exp(-ax²) (book pp. 462-463, scanned PDF pp. 484-485) |
+| `appendixD.tex` | D Riemann Zeta Functions (book pp. 464-465, scanned PDF pp. 486-487) |
+| `appendixE.tex` | E Thermodynamic Definitions and Formulas (book pp. 466-470, scanned PDF pp. 488-492) |
 | `figures/figC-NN.tex` | The figures, redrawn in TikZ, one `tikzpicture` per file; `figC-PN.tex` are the figures of the problems (Fig. P6-1, ...) |
 | `cover/` | A4 cover; the PDF is included as a full page |
 
-Chapters 1 to 10 are done, that is, all of Part I except Chapter 11. Page *n* of the book is page *n* + 22 of the scan. The rest of the book, from Chapter 11 (book p. 277) on, and the front and back matter are not transcribed yet.
+All 17 chapters and Appendices A to E are done. Page *n* of the book is page *n* + 22 of the scan. Not transcribed yet: the preface and the notation list (book pp. xv ff.), the Bibliography (p. 471), the Answers to Selected Problems (p. 473) and the Index (p. 477).
 
 The cover in `cover/` is that of the sixth edition; the scan, and so the text and the title page, is the seventh.
 
@@ -35,9 +47,10 @@ The cover in `cover/` is that of the sixth edition; the scan, and so the text an
 - **Page anchors:** `\origpage{n}` marks where page *n* of the printed book begins; the comment `% Source PDF NNN` beside it gives the page of the scan.
 - **Equations** keep the printed numbers: `\eqn{1.7}`; `\er{1.7}` prints "(1.7)" and links to it. `\fr`, `\tr`, `\sr`, `\chr`, `\probr` do the same for figures, tables, sections, chapters and problems. `\wordeq{or}{...}` and `\wordeqn{or}{1.6}{...}` set a display with a word at the left margin.
 - **Sections and problems:** `\sect{...}` numbers itself, with `\tmath{PV}{PV}` for mathematics in a title; `\problems`, then `\begin{problem}{1.1}`, with `parts` for (a), (b), ...
-- **Symbols:** `\emf`, `\tension`, `\Ptot`, `\Mtot`, `\Hfield`, `\Bfield`, `\exitance` are the script letters of the book; `\vect{E}` is bold italic; `\pdc{V}{T}{P}` is the partial derivative of V by T at constant P; `\dbar Q` is the inexact differential; `\Rint{R}{i}{f}` and `\Roint{R}` are the open and closed integrals along a path R; `\vectw` is the bold velocity vector.
+- **Symbols:** `\emf`, `\tension`, `\Ptot`, `\Mtot`, `\Hfield`, `\Bfield`, `\exitance` are the script letters of the book; `\vect{E}` is bold italic; `\pdc{V}{T}{P}` is the partial derivative of V by T at constant P; `\dbar Q` is the inexact differential; `\Rint{R}{i}{f}` and `\Roint{R}` are the open and closed integrals along a path R; `\vectw` is the bold velocity vector, `\gdeg` the bold degeneracy g, `\reacts` the double arrow of a chemical reaction, `\vect{G}` the Gibbs function of a whole heterogeneous system.
 - **Figures** use the `scan` style, whose coordinates are the page points of the scan, enlarged by 1.2. Figures 6-3 and 6-4 are printed as two figures each; `\figcaptionpart{6-3}{a}{...}` and `\frp{6-3}{a}` are for these.
-- **Footnotes** of the book carry a dagger (`\fn`); transcription notes carry an asterisk (`\ednote`).
+- **Footnotes** of the book carry a dagger (`\fn`); transcription notes carry an asterisk (`\ednote`; in a table or alignment `\ednotemark` and, after it, `\ednotetext`).
+- **Appendices** follow `\bookappendices`; `\apr{B}` refers to an appendix, `\aeqn{C}{1}` and `\aer{C}{1}` number and quote its equations.
 
 ## Transcription notes
 
@@ -104,12 +117,63 @@ The printed readings are kept; these places carry an asterisked note in the text
 | Problem 10.4(a) | U = −T(∂A/∂T)_V | U = A − T(∂A/∂T)_V |
 | Problem 10.13 | for any gas | Holds only for constant c_V |
 | Problem 10.16(c) | β/v | B/v |
+| p. 278 | (P_f, P_f):(4) and (P_t, T_i) | (P_f, T_f):(4) and (P_i, T_i) |
+| p. 291 | ΔT = −0.0073 K, total 0.0096 K | The numbers given yield −0.0074 K and 0.0097 K |
+| Table 11.2 | Δs in kJ/mol·K; P = 1.01 kPa; 21.00 (H₂O), 9.91 (Mg), 74.3 (Bi) | J/mol·K; 101 kPa; from Δh/T: 22.00, 9.71, 82.5 |
+| p. 295 | the other n − 1 substances | N − 1 |
+| Fig. 11-12 | the last variable in each chamber is n₁ | n_N |
+| Problem 11.12(b) | s′_f − s′_i | s′_i − s′_f |
+| p. 311 | degeneracy g_i for the levels 1 and 2 | g₁ and g₂ |
+| p. 312, before (12.7) | N₁ ln g_i | N₁ ln g₁ |
+| p. 313 | ln(g_i/N₁) in the first equation | ln(g₁/N₁) |
+| p. 314 | Fig. 11-3(e) | Fig. 11-13(e) |
+| p. 322 | e‴ in the sum of energies | ε‴ |
+| pp. 328-329 | h/8m, and ln(h²/2m) | h²/8m, and ln(h²/8m) |
+| p. 329, before (12.37) | Nε_i/V | N_iε_i/V |
+| Problem 12.2 | ε_i in the radius; ε′ about 10⁻⁵ J | ε′; about 10⁻²⁰ J |
+| Problems 12.7, 12.8 | λe^(−βε) ∓ 1 | λ⁻¹e^(βε) ∓ 1 with the multipliers of Sec. 12.2 |
+| Eq. (13.2) | no N₀! in the denominator | N₀! belongs there, and the N₀ terms in ln Ω |
+| p. 343 | ν_D and ν₀ | Both are ν_m |
+| p. 344 | (Θ/T³) | (Θ/T)³ |
+| Table 13.1 | 0.613, 0.869, 0.916 at T/Θ = 0.3, 0.6, 0.7 | Numerical integration gives 0.608, 0.874, 0.905 |
+| Table 13.2 | LiF 422 K, LiCl 732 K | Interchanged |
+| p. 353, U_e | 3N/V | 3N |
+| p. 354 | c_e = 31 T/T_F, 0.74 J/mol·K | π²R/2 = 41 from the expression for C_e, 0.98 J/mol·K |
+| Table 13.5 | b in 10⁻⁹ K⁻¹ | 10⁻⁹ K⁻⁴ |
+| Problem 13.6(a) | coefficient 9 | 3 |
+| p. 362 | order parameter plotted in Fig. 14-5 | Fig. 14-6 |
+| Table 14.1 | c_{V=V} in the first two rows | c_{V=V_C} |
+| Eqs. (14.8), (14.9) and the lines after them | ≤ | ≥; the relation of the exponents and Eq. (14.10) are correct |
+| pp. 375, 377 | T/T_λ − 1 in K | A pure number |
+| Eqs. (14.17), (14.18) | exponent −0.014, α = 0.014 | +0.014, α = −0.014; with the printed sign c_P would be negative |
+| Table 14.4 | 10⁻³/mol·K and kJ/mol·K | 10⁻³ liter/mol·K and J/mol·K² |
+| Problem 14.1 | − κ(dP/dT)_λ | + κ(dP/dT)_λ |
+| Problem 14.2(b) | κ^(f) − β^(i) | κ^(f) − κ^(i) |
+| p. 388 | wall permeable to B₁, left-hand piston to B₂ | Fig. 15-2 shows the reverse |
+| p. 399 | (∂V)² | (δV)² |
+| Problem 15.13(b) | V dP | P dV |
+| Problems 15.16, 15.17 | A for the constituents | B in Table 15.1 |
+| Table 16.1 | 0.310 in the second row | 0.301 |
+| Table 16.2 | ρ₀ = 1.093 kg/m³ at all three pressures | Only the ratios ρ₀/ρ_e are meaningful |
+| p. 418 | slope multiplied by 2.30R | −2.30R |
+| Table 16.3 | K = 4.48 × 10⁻⁵ at 1561 K | 4.48 × 10⁻⁶ |
+| Eq. (16.18) | Σ ΔG° | ΔG° |
+| p. 427 | ε = ε₀ | ε = ε_e |
+| p. 429 | 4.32 J/K | 4.44 J/K from the numbers given |
+| Problem 16.15(c) | minus sign | Plus |
+| p. 443 | "reading across pp. 444 and 445" | Here the right-hand part of the equations stands below the left-hand part |
+| p. 451 | dn₁¹ | dn₁⁽¹⁾ |
+| Appendix A | 1 eV = 1.602 × 10⁻²⁹ J | 10⁻¹⁹ J |
+| Appendix C, last formula | α under the root | a |
+| Appendix D, a_n for x⁴ | −(−1)ⁿ 8π²/n² | +(−1)ⁿ 8π²/n² |
+| Table E.4 | (∂C_V/∂V) without a subscript | (∂C_V/∂V)_T |
 
-Slips of punctuation and obvious misspellings ("meaasured", "strucure", "resevoir", ...) are kept without a note.
+Slips of punctuation and obvious misspellings ("meaasured", "strucure", "resevoir", "potentail", "methed", ...) are kept without a note.
 
 ## Verification
 
-- Page anchors run without a gap from book page 3 to 276. All numbers are present once and in order: 211 equations, 117 sections, 90 figures (7 of them belong to problems), 21 tables, 162 problems. Every reference to an equation, figure, table, section or problem finds its target, except those to Chapters 11 to 17.
+- Page anchors run without a gap from book page 3 to 470; pages 305-306 (title of Part II) and 458 (blank) have none. All numbers are present once and in order: 392 equations in the chapters and 7 in the appendices, 169 sections, 163 figures (13 of them belong to problems), 45 numbered tables, 252 problems. Every reference to a chapter, section, equation, figure, table, problem or appendix finds its target.
 - The prose was compared word by word with an OCR of the scan, and the formulas, tables and numbers by eye with page images. It has not been proofread a second time from beginning to end; small subscripts and primes are where a misreading is most likely.
 - Every figure was compiled and laid over the scan at the same scale. Axes, outlines and marked points agree with it to about 1 pt (0.35 mm); curves are smooth fits to points measured on the scan, and the marked points lie on them exactly. Labels are set in the text font and can be a little narrower than in the book.
-- Gas dots, liquid dashes and hatching are partly generated: they are of the same kind and extent as in the book, not copied stroke by stroke. The shading of reservoirs, of the *PVT* surfaces (Figs. 5-5 and 9-4 to 9-7) and of the spheres (Figs. 5-9 and 5-10) is a smooth gradient with the gray levels of the scan.
+- Gas dots, liquid dashes and hatching are partly generated: they are of the same kind and extent as in the book, not copied stroke by stroke. The shading of reservoirs, of the *PVT* surfaces (Figs. 5-5 and 9-4 to 9-7) and of the spheres (Figs. 5-9, 5-10 and 12-4) is a smooth gradient with the gray levels of the scan.
+- Some curves are computed from the formula they illustrate, and so differ a little from the hand-drawn originals: Figs. 12-5 and 12-6 (Maxwell's function; up to 8 pt on the flanks of Fig. 12-5) and 13-3 (Debye's function; up to 2 pt). In Fig. 12-2 the line ln 7 is at its true height. In Fig. 14-15 the points of the dense chains cannot be told apart; discs of the printed size were fitted to the ink, and their number may be off by a few. In Figs. 11-7 and 11-8 the decimal points lost in the print ("0 5 MPa") are restored.

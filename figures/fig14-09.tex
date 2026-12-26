@@ -1,0 +1,91 @@
+% Figure 14-9 (scan page 392): HMT surface of a ferromagnetic substance with its three projections
+\begin{tikzpicture}[scan]
+\coordinate (A) at (195.65,115.8); \coordinate (B) at (216.2,115.8); \coordinate (C) at (292,140);
+\coordinate (D) at (272.5,140.2); \coordinate (E) at (163.3,148.7); \coordinate (F) at (219.65,179.7);
+\coordinate (G) at (292,179.7); \coordinate (H) at (219.65,160.6); \coordinate (I) at (272.5,160.6);
+\coordinate (K) at (207.4,145.1); % Curie point on the surface
+% \edgeup: edge of the plateau from I to the Curie point; \edgelow: from the Curie point to H
+\def\edgeup{.. controls (262.5,157) and (253,153.6) .. (243,150.4) .. controls (230,146.6) and (217.5,144.3) .. (K)}
+\def\edgelow{.. controls (205.2,146) and (204.6,148.4) .. (206.2,150.7) .. controls (208.6,154.2) and (214.3,156.9) .. (H)}
+\def\curielow{.. controls (203.6,147.6) and (199.4,154.5) .. (196.2,166.8)}
+% ---- the solid: faces
+\shade[left color=black!18,right color=black!24] (A) -- (B) -- (C) -- (D) -- cycle;
+\shade[left color=black!19,right color=black!44] (E) -- (A) -- (D) -- (I) \edgeup \edgelow -- (F) -- cycle;
+\begin{scope}
+  \clip (K) \curielow -- (F) -- (H) .. controls (214.3,156.9) and (208.6,154.2) .. (206.2,150.7) .. controls (204.6,148.4) and (205.2,146) .. (K);
+  \shade[left color=black!30,right color=black!62] (196,144) rectangle (219.65,180);
+\end{scope}
+\shade[top color=black!7,bottom color=black!17] (I) \edgeup \edgelow -- cycle;
+\shade[left color=black!21,right color=black!28] (H) -- (I) -- (D) -- (C) -- (G) -- (F) -- cycle;
+% ---- dashed projection lines
+\draw[dashes] (56.5,84.4) -- (K);
+\draw[dashes] (84.65,145.1) -- (K);
+\draw[dashes] (109.6,160.7) -- (184.2,160.7);
+\draw[dashes] (207,158.6) -- (207,195.8);
+\draw[dashes] (244.95,169.8) -- (244.95,218.05);
+\draw[dashes] (292,140) -- (305,140) (293.7,160.7) -- (305.2,160.7);
+% ---- edges
+\draw[line width=1.1pt] (E) -- (A) -- (D) -- (I) -- (H) -- (F) -- (E) (A) -- (B) -- (C) -- (G) -- (F) (C) -- (D);
+\draw[line width=.9pt] (I) \edgeup \edgelow;
+% ---- isotherms T > T_C, T = T_C, T < T_C
+\draw[line width=.9pt] (211.65,120.89) .. controls (210.3,126.6) and (207.8,133) .. (203.4,136.6) .. controls (197,141.2) and (190,147.7) .. (184.95,160.69);
+\draw[line width=.9pt] (221.9,124.15) .. controls (221.5,127.8) and (220.8,130.8) .. (219.4,134.2) (215.4,142) .. controls (213.3,143.7) and (210.6,144.8) .. (K) \curielow;
+\draw[line width=.9pt] (247.1,132.13) .. controls (247.2,139) and (246,146.2) .. (241.65,150.05) .. controls (237.5,153.5) and (229,154) .. (219.5,154)
+  -- (209.6,154) .. controls (206.4,156) and (203.6,161.5) .. (202.7,170.38);
+\node[dot,minimum size=1.7mm] at (K) {};
+\node[dot,minimum size=1.7mm] at (244.95,160.6) {};
+\node[lab] at (198,127) {$T{>}T_C$};
+\node[lab] at (214.2,138.3) {$T{=}T_C$};
+\node[lab] at (235.6,137) {$T{<}T_C$};
+\node[lab] at (264,147.4) {$T{=}0$};
+\node[lab] at (244.95,165.9) {0};
+\node[lab] at (155,138.9) {$T{\gg}T_C$};
+% ---- directions of the three axes
+\draw[pointer] (300,140) -- (267.7,129.7);
+\node[lab,rotate=-17.2] at (283.6,126.1) {Temperature $T$};
+\draw[pointer] (298.7,160.7) -- (298.7,151.2);
+\node[lab,anchor=west] at (296.4,146.4) {Magnetic intensity $\Hfield$};
+\draw[pointer] (244.95,187.7) -- (256,187.7);
+\node[lab,anchor=west] at (258.4,188) {Magnetization $\Mtot$};
+% ---- projection on the HM plane
+\draw[axis] (56.5,112.8) -- (56.5,52.1);
+\draw[axis] (32.2,84.4) -- (84.9,84.4);
+\begin{scope}[curve]
+\draw (56.5,84.4) .. controls (60.3,81) and (63.7,76.8) .. (65.2,72.5) .. controls (66.2,69.5) and (66.9,66.4) .. (67.4,63.8);
+\draw (56.5,84.4) .. controls (62.5,82.1) and (67.4,76.1) .. (70.1,67.1);
+\draw (56.5,84.4) .. controls (62,83.9) and (66.4,84) .. (69.2,81.8) .. controls (72.4,79.6) and (73,76) .. (73.6,68.4);
+\draw (56.5,84.4) .. controls (51.5,85.8) and (46.5,84.5) .. (42.6,88) .. controls (39.9,90.4) and (39.8,94) .. (39.4,100.2);
+\draw (56.5,84.4) .. controls (51,87) and (46.3,92.2) .. (43.2,101.4);
+\draw (56.5,84.4) .. controls (51.2,89.6) and (47.6,94.2) .. (45.6,104.8);
+\end{scope}
+\draw (37.6,84.4) -- (37.6,97.4) (75.2,84.4) -- (75.2,71.9);
+\draw[pointer] (70.25,53.9) -- (67.5,63.2);
+\draw[pointer] (82.9,60.1) -- (70.6,66.8);
+\draw[pointer] (87,69) -- (74.3,69);
+\node[lab] at (53,47.3) {$\Hfield$};
+\node[lab] at (91.6,87.9) {$\Mtot$};
+\node[lab] at (52.6,80) {0};
+\node[lab] at (74.3,49.8) {$T{>}T_C$};
+\node[lab] at (95.2,59) {$T{=}T_C$};
+\node[lab] at (98.8,69.2) {$T{<}T_C$};
+\node[lab] at (85.6,77.6) {$T{=}0$};
+\node[lab] at (27.6,93) {$T{=}0$};
+% ---- projection on the HT plane
+\draw[axis] (109.6,191.8) -- (109.6,120.7);
+\draw[axis] (109.6,160.7) -- (67.9,134.7);
+\draw[curve] (109.6,160.7) -- (84.65,145.1);
+\node[dot] at (84.65,145.1) {};
+\node[lab] at (106.8,116) {$\Hfield$};
+\node[lab] at (62.9,136.4) {$T$};
+\node[lab] at (81,151.3) {$T_C$};
+\node[lab] at (106,165.4) {0};
+% ---- projection on the MT plane
+\draw[axis] (198,218.05) -- (288.4,218.05);
+\draw[pointer,line width=.6pt] (244.95,218.05) -- (187.7,184.9);
+\draw[curve] (218.4,218.05) .. controls (211,211) and (205,204.3) .. (204.05,199.6) .. controls (203.6,197.2) and (204.7,196.1) .. (207,195.98)
+  .. controls (219,195.2) and (246.5,205.4) .. (272.8,218.05);
+\node[lab] at (182.3,187.2) {$T$};
+\node[lab] at (190,199.4) {$T_C$};
+\node[lab] at (244.95,223) {0};
+\node[lab] at (296,219.4) {$\Mtot$};
+\end{tikzpicture}%

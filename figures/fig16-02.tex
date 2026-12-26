@@ -1,0 +1,50 @@
+\begin{tikzpicture}[scan]
+% Gibbs function against degree of reaction at constant T and P, with its slopes at 0, epsilon_e, 1/2 and 1
+\tikzset{small/.style={lab,font=\fontsize{8.5}{10}\selectfont},
+  mass/.style={line width=.6pt},
+  arr/.style={line width=.5pt,-{Latex[length=2.3mm,width=2mm]}},
+  dd/.style={line width=.55pt,dash pattern=on 4.4pt off 2.9pt,line cap=butt}}
+\newcommand{\slope}{\nulldelimiterspace=0pt\Bigl(\dfrac{\partial G}{\partial\epsilon}\Bigr)_{\!T,P}}
+\coordinate (zero) at (52.7,142.2);
+\coordinate (min) at (99.2,195.3);
+\coordinate (one) at (200.5,68.2);
+% axes
+\draw[axis] (52.7,212.1) -- (52.7,54.5);
+\draw[axis] (52.7,212.1) -- (230.5,212.1);
+% projections
+\draw[dd] (200.5,58.2) -- (200.5,212.1);
+\draw[dd] (126.2,165.2) -- (126.2,212.1);
+\draw[dd] (min) -- (99.2,212.1);
+% horizontal tangent at the minimum, tangent at epsilon = 1/2
+\draw[mass] (88.8,195.3) -- (112,195.3);
+\draw[mass] (115.7,191.65) -- (136.6,175.84);
+% the curve (least-squares cubics through the printed one)
+\draw[curve] (zero) .. controls (60.83,169.90) and (78.4,195.30) .. (min)
+  .. controls (117.43,195.30) and (137.38,174.65) .. (149.76,161.75)
+  .. controls (163.42,147.52) and (200.51,100.68) .. (one);
+% slopes
+\node[small,anchor=west] at (62.8,131) {$\slope=-\infty$};
+\draw[arr] (62.2,131.2) .. controls (57.4,132) and (55.6,135.6) .. (53.6,142);
+\node[small,anchor=west] at (131.8,74.3) {$\slope=+\infty$};
+\draw[arr] (182.2,73.7) -- (199.3,69.4);
+\node[small,anchor=west] at (72.2,167.3) {$\slope=0$};
+\draw[arr] (108.7,172.4) .. controls (108.4,180.6) and (105.6,187.2) .. (99.9,194.6);
+\node[small,anchor=west,rotate=47] at (137.6,191.2) {$\slope=\Delta G+\text{const.}\,RT$};
+% lettering of the axes
+\node[lab,anchor=base] at (44.9,59.6) {$G$};
+\node[lab,anchor=base] at (51.1,221.2) {0};
+\node[lab,anchor=base] at (99.2,221.2) {$\epsilon_e$};
+\node[lab] at (126.2,219) {$\frac12$};
+\node[lab,anchor=base] at (200.5,221.2) {1};
+\node[lab,anchor=base] at (227.3,221.2) {$\epsilon$};
+% braces and mixtures
+\foreach \c in {51.2,126.4,201} \draw[mass]
+  (\c-26.2,230.4) .. controls (\c-25.2,228.4) and (\c-24.4,227.8) .. (\c-22.6,227.8) -- (\c-1.6,227.8) .. controls (\c-.5,227.8) and (\c-.1,227) .. (\c,225.4)
+  .. controls (\c+.1,227) and (\c+.5,227.8) .. (\c+1.6,227.8) -- (\c+22.6,227.8) .. controls (\c+24.4,227.8) and (\c+25.2,228.4) .. (\c+26.2,230.4);
+\foreach \x in {51.2,126.4,201} \node[lab,anchor=base] at (\x,237.1) {Mixture of};
+\node[lab,anchor=base] at (51.2,246.1) {$\nu_1$ moles of $B_1$};
+\node[lab,anchor=base] at (51.2,255.1) {$\nu_2$ moles of $B_2$};
+\foreach \k in {1,...,4} \node[lab,anchor=base] at (126.4,{237.1+9*\k}) {$\nu_\k/2$ moles of $B_\k$};
+\node[lab,anchor=base] at (201,246.1) {$\nu_3$ moles of $B_3$};
+\node[lab,anchor=base] at (201,255.1) {$\nu_4$ moles of $B_4$};
+\end{tikzpicture}

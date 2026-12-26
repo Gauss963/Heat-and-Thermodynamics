@@ -1,0 +1,27 @@
+\begin{tikzpicture}[scan,line width=.9pt,ion/.style={-{Stealth[length=2.9mm,width=1.5mm,inset=.4mm]}}]
+% dissociation of a salt: (a) single, (b) multiple
+\draw (86.7,410.1) rectangle (311.9,537.8) (199.6,410.1) -- (199.6,537.8);
+\coordinate (a2) at (141.2,458.2);
+\draw[ion] (a2) -- (118,489.5);
+\draw[ion] (a2) -- (163.8,489.5);
+\coordinate (b2) at (232,426.8); \coordinate (b4) at (255.7,459.7); \coordinate (b6) at (278.9,492.4);
+\draw[ion] (b2) -- (209,458);
+\draw[ion,shorten >=1.4pt] (b2) -- (b4);
+\draw[ion] (b4) -- (232.7,491);
+\draw[ion,shorten >=1.4pt] (b4) -- (b6);
+\draw[ion] (b6) -- (256,523.7);
+\draw[ion] (b6) -- (301.5,523.7);
+\foreach \p in {a2,b2,b4,b6} \node[dot,minimum size=2.1mm] at (\p) {};
+\node[lab] at (141.4,451.6) {2};
+\node[lab] at (118.5,494) {3$^+$};
+\node[lab] at (165.6,494) {4$^-$};
+\node[lab] at (232,420) {2};
+\node[lab] at (209,462) {3$^+$};
+\node[lab,anchor=west] at (260.3,458) {4$^-$};
+\node[lab] at (232.7,495.2) {5$^+$};
+\node[lab,anchor=west] at (283.4,491.5) {6$^{2-}$};
+\node[lab] at (255.2,528.6) {7$^+$};
+\node[lab] at (303.7,528.6) {8$^{3-}$};
+\node[lab] at (139.5,547.5) {(\textit{a})};
+\node[lab] at (253.8,547.5) {(\textit{b})};
+\end{tikzpicture}

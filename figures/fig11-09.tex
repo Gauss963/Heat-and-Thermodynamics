@@ -1,0 +1,70 @@
+% Figure 11-9 (scan page 309): first-order phase transition, (a) g, (b) s, (c) v and (d) c_P as functions of T
+\begin{tikzpicture}[scan]
+% (a)
+\draw[dashes,dash pattern=on 3.6pt off 2.2pt] (124.6,416.7) -- (124.6,352.6) (124.6,343) -- (124.6,334.2);
+\draw[axis] (77.5,416.7) -- (77.5,328.5);
+\draw[axis] (77.5,416.7) -- (178.9,416.7);
+\draw[curve] (92.80,360.20)
+  .. controls (103.64,364.41) and (114.78,368.29) .. (124.60,374.60);
+\draw[curve] (124.60,374.60)
+  .. controls (129.13,383.75) and (131.00,393.93) .. (133.10,404.00);
+\fill (124.6,374.6) circle[radius=1.95];
+\node[lab] at (69,331.2) {$g$};
+\node[lab] at (126.5,347.8) {Molar Gibbs function};
+\node[lab] at (102.3,383.7) {Phase (\emph{i})};
+\node[lab] at (154.6,383.7) {Phase (\emph{f}\hspace{.1em})};
+\node[lab] at (176.4,424) {$T$};
+\node[lab] at (124,431) {(\emph{a})};
+% (b)
+\draw[dashes,dash pattern=on 3.6pt off 2.2pt] (281,416.8) -- (281,354) (281,342.2) -- (281,334.2);
+\draw[axis] (233.7,416.8) -- (233.7,328.5);
+\draw[axis] (233.7,416.8) -- (335.8,416.8);
+\draw[curve] (281.00,372.00)
+  .. controls (291.50,369.96) and (302.02,368.17) .. (312.60,366.60);
+\draw[curve] (251.50,408.50)
+  .. controls (261.29,404.47) and (271.05,400.43) .. (281.00,396.80);
+\draw[curve] (281,372) -- (281,396.8);
+\fill (281,372) circle[radius=1.95];
+\fill (281,396.8) circle[radius=1.95];
+\node[lab] at (216.6,334.9) {$\displaystyle-\Bigl(\frac{\partial g}{\partial T}\Bigr)_{\!P}$};
+\node[lab] at (284.5,347.8) {Molar entropy};
+\node[lab] at (256.3,383.7) {Phase (\emph{i})};
+\node[lab] at (308.6,383.7) {Phase (\emph{f}\hspace{.1em})};
+\node[lab] at (332.9,424) {$T$};
+\node[lab] at (281.2,431) {(\emph{b})};
+% (c)
+\draw[dashes,dash pattern=on 3.6pt off 2.2pt] (124.2,549.8) -- (124.2,533.3) (124.2,490.8) -- (124.2,477);
+\draw[axis] (77.1,549.8) -- (77.1,461.5);
+\draw[axis] (77.1,549.8) -- (178.4,549.8);
+\draw[curve] (124.20,490.80)
+  .. controls (132.26,487.97) and (140.32,484.84) .. (147.60,480.30);
+\draw[curve] (90.40,538.70)
+  .. controls (101.72,537.58) and (113.33,537.06) .. (124.20,533.30);
+\draw[curve] (124.2,490.8) -- (124.2,533.3);
+\fill (124.2,490.8) circle[radius=1.95];
+\fill (124.2,533.3) circle[radius=1.95];
+\node[lab] at (63.9,469.4) {$\displaystyle\Bigl(\frac{\partial g}{\partial P}\Bigr)_{\!T}$};
+\node[lab] at (127,472.8) {Molar volume};
+\node[lab] at (102,513.5) {Phase (\emph{i})};
+\node[lab] at (154.2,513.5) {Phase (\emph{f}\hspace{.1em})};
+\node[lab] at (176,557.3) {$T$};
+\node[lab] at (123.6,563.3) {(\emph{c})};
+% (d)
+\draw[dashes,dash pattern=on 3.6pt off 2.2pt] (280.8,549.9) -- (280.8,514.3) (280.8,470) -- (280.8,467);
+\draw[axis] (233.3,549.9) -- (233.3,461.5);
+\draw[axis] (233.3,549.9) -- (335.2,549.9);
+\draw[curve] (248.70,494.00)
+  .. controls (258.79,489.38) and (269.85,487.64) .. (280.80,486.60);
+\draw[curve] (280.80,514.30)
+  .. controls (294.16,508.66) and (308.64,507.00) .. (322.80,504.50);
+\draw[curve,-{Latex[length=2.6mm,width=2.4mm]}] (280.8,514.3) -- (280.8,468.6);
+\fill (280.8,486.6) circle[radius=1.95];
+\fill (280.8,514.3) circle[radius=1.95];
+\node[lab] at (225,464) {$c_P$};
+\node[lab] at (284.3,460) {Molar heat capacity};
+\node[lab] at (294,473) {To $\infty$};
+\node[lab] at (256,529) {Phase (\emph{i})};
+\node[lab] at (308.2,529) {Phase (\emph{f}\hspace{.1em})};
+\node[lab] at (332.6,557.3) {$T$};
+\node[lab] at (280.8,563.3) {(\emph{d}\hspace{.06em})};
+\end{tikzpicture}

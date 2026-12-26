@@ -1,0 +1,53 @@
+% Figure 11-10 (scan page 312): phase diagram of H2O near the triple point TP and the normal melting point NMP
+\begin{tikzpicture}[scan]
+\coordinate (nmp) at (185.8,172.7); \coordinate (tp) at (190.9,186.6);
+% dashed lines through the two points
+\begin{scope}[line width=.5pt,dash pattern=on 2.6pt off 1.6pt]
+\draw (130,0 |- nmp) -- (212.3,0 |- nmp);
+\draw (161,0 |- tp) -- (tp);
+\draw (nmp) -- (nmp |- 0,209);
+\draw (tp) -- (tp |- 0,209.5);
+\end{scope}
+% axes with breaks near the origin
+\draw[axis] (74.1,232) -- (74.4,55.3);
+\draw[thinline] (74.1,232) -- (69,235.2) -- (78.6,238) -- (69,240.6) -- (78.8,243.1) -- (74.1,245.6);
+\draw (74.1,245.6) -- (74.1,259) -- (87.6,259);
+\draw[thinline] (87.6,259) -- (90,254.4) -- (92.6,263.8) -- (95.2,254.5) -- (97.8,264) -- (100.8,259);
+\draw[axis] (100.8,259) -- (310.3,259);
+% curves
+\begin{scope}[line width=1.5pt]
+\draw (155.20,61.00)
+  .. controls (159.59,79.80) and (164.37,98.52) .. (169.39,117.17)
+  .. controls (174.41,135.81) and (179.68,154.38) .. (185.80,172.70);
+\draw (nmp) -- (tp);
+\draw (190.90,186.60)
+  .. controls (209.63,185.70) and (227.54,180.13) .. (245.35,174.53)
+  .. controls (263.15,168.92) and (280.85,163.27) .. (298.00,155.80);
+\draw (99.40,235.70)
+  .. controls (116.12,230.87) and (132.64,224.83) .. (148.18,216.79)
+  .. controls (163.72,208.76) and (178.30,198.73) .. (190.90,186.60);
+\draw (74.1,258.6) .. controls (78.5,257.2) and (82.5,255) .. (86,252.2);
+\end{scope}
+\draw[line width=.9pt,dash pattern=on 1.7pt off 2.2pt] (88,250) .. controls (90.5,246.5) and (93,243) .. (95.4,239.6);
+\fill (nmp) circle[radius=2]; \fill (tp) circle[radius=2];
+\node[lab] at (74.8,50.4) {Pressure $P$};
+\node[lab,anchor=east] at (310.3,267.2) {Temperature $T$};
+\node[lab] at (127.8,84.2) {Fusion curve};
+\draw[pointer] (147,87.9) -- (162.2,92.3);
+\node[lab] at (116.2,114) {Solid};
+\node[lab] at (116.2,123.2) {region};
+\node[lab] at (230.5,114) {Liquid};
+\node[lab] at (230.5,123.2) {region};
+\node[lab] at (232.6,225.7) {Vapor};
+\node[lab] at (232.6,234.9) {region};
+\node[lab] at (270.9,186.8) {Vaporization curve};
+\draw[pointer] (258.3,182) -- (262.3,169.5);
+\node[lab] at (118.2,208.6) {Sublimation curve};
+\draw[pointer] (112.6,214.6) -- (129.8,224.6);
+\node[lab] at (125.6,173.2) {$a$};
+\node[lab] at (215.8,172.9) {$b$};
+\node[lab] at (197.4,167.2) {$\mathit{NMP}$};
+\node[lab] at (198.6,192) {$\mathit{TP}$};
+\node[lab] at (171,180) {$\Delta P$};
+\node[lab] at (188.6,214.8) {$\Delta T$};
+\end{tikzpicture}

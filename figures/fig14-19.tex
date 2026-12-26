@@ -1,0 +1,76 @@
+% Figure 14-19 (scan page 403): phase diagram of 3He, (a) high-temperature region (broken pressure axis), (b) low-temperature region
+\begin{tikzpicture}[scan]
+% (a)
+\draw[thinline] (130.2,63) -- (130.2,174.5) (160.5,63) -- (160.5,174.5) (190.9,63) -- (190.9,174.5) (221.3,63) -- (221.3,174.5) (251.7,63) -- (251.7,174.5) (282.3,63) -- (282.3,174.5) (312.8,63) -- (312.8,174.5);
+\draw[thinline] (130.2,186.1) -- (130.2,267.6) (160.5,186.1) -- (160.5,267.6) (190.9,186.1) -- (190.9,267.6) (221.3,186.1) -- (221.3,267.6) (251.7,186.1) -- (251.7,267.6) (282.3,186.1) -- (282.3,267.6) (312.8,186.1) -- (312.8,267.6);
+\draw[thinline] (98.6,72.2) -- (320.2,72.2) (98.6,95.9) -- (320.2,95.9) (98.6,119.8) -- (320.2,119.8) (98.6,143.7) -- (320.2,143.7) (98.6,168) -- (320.2,168) (98.6,199.5) -- (320.2,199.5) (98.6,216.8) -- (320.2,216.8) (98.6,234) -- (320.2,234) (98.6,251.5) -- (320.2,251.5);
+\draw[thinline] (312.8,174.5) -- (306.5,179) -- (319,181.4) -- (312.8,186.1);
+\node[lab,anchor=base west,fill=white,draw=white,line width=2pt,outer sep=0pt] at (113.2,111.6) {Solid bcc};
+\node[lab,anchor=base east,fill=white,draw=white,line width=2pt,outer sep=0pt] at (289,209.2) {(Crit.\ pt.\ 3.32\,K)};
+\node[lab,anchor=base,fill=white,draw=white,line width=2pt,outer sep=0pt] at (298.4,247.1) {(NBP 3.2\,K)};
+% pressure axis with a break between 2 MPa and 200 kPa
+\draw[axis] (98.6,174.5) -- (98.6,47);
+\draw[thinline] (98.6,174.5) -- (92.6,178.9) -- (105,181.3) -- (98.6,186.1);
+\draw (98.6,186.1) -- (98.6,267.6); \draw[axis] (98.6,267.6) -- (328.2,267.6);
+\draw[curve] (100.86,135.01) .. controls (106.64,147.21) and (117.67,146.43) .. (127.24,143.12) .. controls (136.81,139.81) and (144.93,133.97) .. (152.46,127.48) .. controls (159.99,120.99) and (166.94,113.85) .. (173.34,106.25) .. controls (179.74,98.65) and (185.59,90.58) .. (191.31,82.49);
+\draw[curve] (154.70,267.20) .. controls (165.49,267.30) and (176.24,266.52) .. (186.93,265.14) .. controls (197.62,263.75) and (208.24,261.77) .. (218.68,259.06) .. controls (229.12,256.36) and (239.37,252.93) .. (249.32,248.76) .. controls (259.27,244.60) and (268.93,239.69) .. (278.05,233.99) .. controls (287.18,228.29) and (295.78,221.80) .. (303.90,214.70);
+\node[dot,minimum size=1.45mm] at (294.4,222.57) {};
+\node[dot,minimum size=1.45mm] at (303.9,214.7) {};
+\draw[pointer] (290,208.6) -- (302.2,213.9);
+\draw[pointer] (297.9,239.4) -- (294.7,224.2);
+\node[lab,anchor=base] at (160,183) {Liquid};
+\node[lab,anchor=base west] at (245,183) {$^3$He};
+\node[lab,anchor=base] at (266.4,262.1) {Vapor};
+\node[lab,anchor=base] at (99.4,44.3) {Pressure};
+\node[lab,anchor=base] at (204.5,287.4) {Temperature, K};
+\node[lab,anchor=base] at (203,298) {(\textit{a})};
+\node[lab,anchor=base east] at (93.9,75.8) {6 MPa};
+\node[lab,anchor=base east] at (93.9,99.1) {5 MPa};
+\node[lab,anchor=base east] at (93.9,122.8) {4 MPa};
+\node[lab,anchor=base east] at (93.9,147.2) {3 MPa};
+\node[lab,anchor=base east] at (93.9,171.4) {2 MPa};
+\node[lab,anchor=base east] at (93.9,201.9) {200 kPa};
+\node[lab,anchor=base east] at (93.9,219.1) {150 kPa};
+\node[lab,anchor=base east] at (93.9,237.2) {100 kPa};
+\node[lab,anchor=base east] at (93.9,253.6) {50 kPa};
+\node[lab,anchor=base east] at (93.9,269) {0};
+\node[lab,anchor=base] at (98.2,278) {0};
+\node[lab,anchor=base] at (129.4,278) {0.5};
+\node[lab,anchor=base] at (160.8,278) {1};
+\node[lab,anchor=base] at (190.5,278) {1.5};
+\node[lab,anchor=base] at (221.1,278) {2};
+\node[lab,anchor=base] at (251.5,278) {2.5};
+\node[lab,anchor=base] at (282.9,278) {3};
+\node[lab,anchor=base] at (312.5,278) {3.5};
+% (b)
+\foreach \y in {360.7,379,397.3,415.8,434,452.2,470.5,488.7} \draw[thinline] (98.4,\y) -- +(4.7,0);
+\foreach \x in {112.9,126.9,141.2,155.3,169.4,183.5,197.6,211.8,226,240,254.2,268.4,282.5} \draw[thinline] (\x,507.4) -- +(0,-5);
+\draw[axis] (98.4,507.4) -- (98.4,339.5); \draw[axis] (98.4,507.4) -- (308.4,507.4);
+\draw[curve] (98.4,381.9) -- (289,381.9);
+\draw[curve] (264.00,381.90) .. controls (260.20,393.62) and (255.30,404.45) .. (249.51,415.00) .. controls (243.72,425.54) and (237.03,435.80) .. (229.51,445.38) .. controls (221.99,454.97) and (213.64,463.88) .. (204.50,471.88) .. controls (195.35,479.89) and (185.41,486.99) .. (174.82,492.82) .. controls (164.24,498.65) and (153.02,503.21) .. (141.20,507.40);
+\draw[curve] (225.00,381.90) .. controls (229.26,398.30) and (235.68,414.03) .. (240.31,430.32);
+\node[lab,anchor=base west] at (64.5,337.5) {Pressure, MPa};
+\node[lab,anchor=base west] at (150.2,367.4) {Solid bcc};
+\node[lab,anchor=base] at (224,377.6) {B};
+\node[lab,anchor=base] at (264.3,377.6) {A};
+\node[lab,anchor=base] at (243.4,394) {Liquid};
+\node[lab,anchor=base] at (242.7,403) {$^3$HeA};
+\node[lab,anchor=base west] at (143.6,436.6) {Liquid $^3$HeB};
+\node[lab,anchor=base west] at (242.8,438.2) {C};
+\node[lab,anchor=base west] at (231.4,477.3) {Normal liquid $^3$HeN};
+\node[lab,anchor=base] at (141,500.2) {D};
+\node[lab,anchor=base] at (199.2,528.3) {Temperature, mK};
+\node[lab,anchor=base] at (198.6,539) {(\textit{b})};
+\node[lab,anchor=base east] at (93.6,364) {4};
+\node[lab,anchor=base east] at (93.6,400.4) {3};
+\node[lab,anchor=base east] at (93.6,436.7) {2};
+\node[lab,anchor=base east] at (93.6,473.8) {1};
+\node[lab,anchor=base east] at (93.6,510.8) {0};
+\node[lab,anchor=base] at (113.1,517.6) {0.6};
+\node[lab,anchor=base] at (141.6,517.6) {1.0};
+\node[lab,anchor=base] at (169.5,517.6) {1.4};
+\node[lab,anchor=base] at (197.8,517.6) {1.8};
+\node[lab,anchor=base] at (225.7,517.6) {2.2};
+\node[lab,anchor=base] at (254.1,517.6) {2.6};
+\node[lab,anchor=base] at (282.4,517.6) {3.0};
+\end{tikzpicture}

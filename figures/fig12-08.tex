@@ -1,0 +1,62 @@
+% Fig. 12-8: ion current against deflection; the curve follows the printed line, the circles are the printed data points
+\begin{tikzpicture}[scan]
+\foreach \x in {121.76,157.52,193.28,229.04,264.8} \draw[thinline] (\x,60) -- (\x,171.1);
+\foreach \y in {85.9,114.3,142.7} \draw[thinline] (86,\y) -- (285.5,\y);
+\draw[axis] (86,171.1) -- (86,52.5);
+\draw[axis] (86,171.1) -- (305.8,171.1);
+\draw[line width=1.5pt,line cap=butt] plot[smooth] coordinates {
+  (95.75,167.81) (96.49,167.13)};
+\draw[line width=1.5pt,line cap=butt] plot[smooth] coordinates {
+  (100.07,162.27) (100.48,161.35) (100.83,160.42) (101.15,159.46) (101.45,158.5)};
+\draw[line width=1.5pt,line cap=butt] plot[smooth] coordinates {
+  (103.21,152.73) (103.49,151.76) (103.76,150.8) (104.02,149.83) (104.26,148.86) (104.49,147.88) (104.71,146.9) (104.91,145.92)};
+\draw[line width=1.5pt,line cap=butt] plot[smooth] coordinates {
+  (106.1,138.98) (106.54,136) (106.97,133.02) (107.41,130.04) (107.87,127.06) (108.03,126.07)};
+\draw[line width=1.5pt,line cap=butt] plot[smooth] coordinates {
+  (109.09,120.14) (109.28,119.15) (109.47,118.16) (109.66,117.18) (109.85,116.19) (110.05,115.2) (110.24,114.22) (110.44,113.23) (110.64,112.25) (110.84,111.27)
+  (111.04,110.28) (111.24,109.3)};
+\draw[line width=1.5pt,line cap=butt] plot[smooth] coordinates {
+  (112.47,103.4) (113.11,100.45) (113.79,97.52) (114.47,94.58) (115.15,91.65) (115.81,88.71)};
+\draw[line width=1.5pt,line cap=butt] plot[smooth] coordinates {
+  (117.15,82.83) (117.39,81.86) (117.64,80.88) (117.91,79.91) (118.18,78.94)};
+\draw[line width=1.5pt,line cap=butt] plot[smooth] coordinates {
+  (120,73.21) (120.34,72.27) (120.75,71.36) (121.26,70.48)};
+\draw[line width=1.5pt,line cap=butt] plot[smooth] coordinates {
+  (128.96,72.5) (129.45,73.36) (129.91,74.24)};
+\draw[line width=1.5pt,line cap=butt] plot[smooth] coordinates {
+  (132.15,79.86) (132.48,80.82) (132.79,81.77) (133.11,82.73)};
+\draw[line width=1.5pt,line cap=butt] plot[smooth] coordinates {
+  (134.93,88.46) (135.87,91.32) (136.85,94.17) (137.88,97.01) (138.98,99.81) (140.16,102.59)};
+\draw[line width=1.5pt,line cap=butt] plot[smooth] coordinates {
+  (142.68,108.06) (143.97,110.79) (145.26,113.51) (146.6,116.22) (148.01,118.88) (149.01,120.62)};
+\draw[line width=1.5pt,line cap=butt] plot[smooth] coordinates {
+  (151.15,124.02) (151.7,124.85) (152.26,125.69) (152.83,126.52) (153.4,127.35) (153.98,128.17) (154.55,129)};
+\draw[line width=1.5pt,line cap=butt] plot[smooth] coordinates {
+  (158.18,133.81) (160.14,136.1) (162.2,138.29) (164.33,140.43) (166.51,142.52) (168.76,144.51)};
+\draw[line width=1.5pt,line cap=butt] plot[smooth] coordinates {
+  (172.78,147.52) (175.34,149.12) (177.98,150.58) (180.69,151.91) (183.44,153.14) (186.22,154.3)};
+\draw[line width=1.5pt,line cap=butt] plot[smooth] coordinates {
+  (190.93,156.07) (193.78,157.03) (196.66,157.91) (199.56,158.73) (202.46,159.55) (203.43,159.82)};
+\draw[line width=1.5pt,line cap=butt] plot[smooth] coordinates {
+  (209.22,161.5) (212.13,162.28) (215.06,162.98) (218.01,163.6) (220.97,164.14) (223.95,164.64) (226.93,165.09) (229.91,165.51) (232.9,165.9) (235.89,166.26)
+  (238.89,166.59)};
+\draw[line width=1.5pt,line cap=butt] plot[smooth] coordinates {
+  (245.89,167.23) (248.89,167.47) (251.9,167.69) (254.9,167.91) (257.91,168.11) (260.92,168.31) (263.92,168.49) (266.93,168.65) (269.94,168.8) (272.95,168.92)
+  (273.96,168.96)};
+\draw[line width=1.5pt,line cap=butt] plot[smooth] coordinates {
+  (280.98,169.19) (281.99,169.22) (282.99,169.24) (284,169.27) (285,169.3)};
+\foreach \p in {{(93.38,169.12)},{(98.38,164.7)},{(102.6,155.5)},{(105.9,142.5)},{(108.6,123.2)},{(112.75,106.7)},{(116.9,86)},{(120,76.1)},{(123.6,68.6)},{(126.4,70.7)},{(131.1,76.9)},{(134.75,85.7)},{(142.4,104.8)},{(148.05,123.4)},{(155.9,132.2)},{(169.75,147.6)},{(188.1,157)},{(206.1,162.1)},{(242.4,167.1)},{(277.6,168.5)}}
+  \draw[line width=.9pt,fill=white] \p circle[radius=1.75];
+\node[lab] at (86,177.2) {0};
+\node[lab] at (121.76,177.2) {0.10};
+\node[lab] at (157.52,177.2) {0.20};
+\node[lab] at (193.28,177.2) {0.30};
+\node[lab] at (229.04,177.2) {0.40};
+\node[lab] at (264.8,177.2) {0.50};
+\node[lab,anchor=east] at (82.4,171.6) {0};
+\node[lab,anchor=east] at (82.4,142.7) {0.1};
+\node[lab,anchor=east] at (82.4,114.3) {0.2};
+\node[lab,anchor=east] at (82.4,85.9) {0.3};
+\node[lab,anchor=base] at (185.8,187.6) {$s$, mm};
+\node[lab,anchor=base] at (85.3,48.1) {Ion current};
+\end{tikzpicture}

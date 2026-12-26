@@ -1,0 +1,864 @@
+% Chapter 17 (book pages 433--457, source PDF 455--479)
+% Source PDF 455
+\chapter{Heterogeneous Systems}\label{ch:17}
+\origpage{433}%
+
+\sect{Thermodynamic Equations for a Heterogeneous System}
+
+It was shown in Eq.~\er{15.16} that the Gibbs function of any homogeneous phase, consisting of $c$ constituents and in thermal and mechanical equilibrium at temperature $T$ and pressure $P$, is equal to
+\[
+G = \sum\mu_jn_j,
+\]
+where each chemical potential is a function of $T$, $P$, and the mole fraction of the respective constituent, and the summation is taken over all the constituents. Furthermore, if the phase undergoes an infinitesimal process involving a change of temperature $dT$, a change of pressure $dP$, and changes in each of the $n_j$'s, the accompanying change in the Gibbs function is equal to
+\[
+dG = -S\,dT + V\,dP + \sum\mu_j\,dn_j.
+\]
+
+Suppose that we have a heterogeneous system of $\varphi$ phases, all homogeneous and all at the uniform temperature $T$ and pressure $P$. As usual, let us denote constituents by subscripts and phases by superscripts. The total Gibbs function of the heterogeneous system $\vect{G}$ is the sum of the Gibbs function of all the phases; that is,
+\begin{equation}
+\begin{array}[b]{@{}r@{}l@{}}
+\vect{G} = {} & \displaystyle\sum\mu_j^{(1)}n_j^{(1)}\ \text{over all the constituents of the 1st phase}\\[2.2ex]
+& \displaystyle{}+\sum\mu_j^{(2)}n_j^{(2)}\ \text{over all the constituents of the 2nd phase}\\[1.2ex]
+& \hbox to 21em{\dotfill}\\[1.2ex]
+& \displaystyle{}+\sum\mu_j^{(\varphi)}n_j^{(\varphi)}\ \text{over all the constituents of the $\varphi$th phase.}
+\end{array}
+\eqn{17.1}
+\end{equation}
+% Source PDF 456
+\origpage{434}%
+If an infinitesimal process takes place in which \emph{all} the phases undergo a change in temperature $dT$ and a change in pressure $dP$, then the change in the Gibbs function is
+\[
+\begin{array}{@{}r@{}l@{\qquad}l@{}}
+d\vect{G} = {} & \displaystyle{}-S^{(1)}dT + V^{(1)}dP + \sum\mu_j^{(1)}\,dn_j^{(1)} & \text{(for 1st phase)}\\[2.2ex]
+& \displaystyle{}-S^{(2)}dT + V^{(2)}dP + \sum\mu_j^{(2)}\,dn_j^{(2)} & \text{(for 2nd phase)}\\[1.2ex]
+& \multicolumn{2}{@{}l@{}}{\hbox to 22.5em{\dotfill}}\\[1.2ex]
+& \displaystyle{}-S^{(\varphi)}dT + V^{(\varphi)}dP + \sum\mu_j^{(\varphi)}\,dn_j^{(\varphi)} & \text{(for $\varphi$th phase).}
+\end{array}
+\]
+This equation evidently reduces to
+\begin{equation}
+d\vect{G} = -\vect{S}\,dT + \vect{V}\,dP + \sum\mu_j^{(1)}dn_j^{(1)} + \sum\mu_j^{(2)}dn_j^{(2)} + \cdots + \sum\mu_j^{(\varphi)}dn_j^{(\varphi)},
+\eqn{17.2}
+\end{equation}
+where $\vect{S}$ and $\vect{V}$ are the entropy and volume, respectively, of the whole heterogeneous system.
+
+The problem of the equilibrium of a heterogeneous system is to obtain an equation or a set of equations among the $\mu_j$'s that are applicable when all the phases are in chemical equilibrium. If the system is assumed to approach equilibrium at constant $T$ and $P$, then $\vect{G}$ is a minimum at equilibrium, and the problem can be stated thus: \emph{To render} $\vect{G}$ \emph{a minimum at constant $T$ and $P$, subject to whatever conditions are imposed on the $n_j$'s by virtue of the constraints of the system.} The mathematical condition that $\vect{G}$ be a minimum at constant $T$ and $P$ is that
+\[
+d\vect{G}_{T,P} = 0.
+\]
+Hence, the equation that must be satisfied at equilibrium is
+\begin{equation}
+d\vect{G}_{T,P} = \sum\mu_j^{(1)}dn_j^{(1)} + \sum\mu_j^{(2)}dn_j^{(2)} + \cdots + \sum\mu_j^{(\varphi)}dn_j^{(\varphi)} = 0,
+\eqn{17.3}
+\end{equation}
+where the $dn_j$'s are not all independent, but are connected by equations of constraint.
+
+To return for a moment to the system treated in Chap.~\chr{15} --- namely, one phase consisting of a mixture of chemically active substances --- we found that the equations of constraint were of such a simple form that, by direct substitution, $G$ could be expressed as a function of $T$, $P$, and only one other independent variable $\epsilon$ and that $dG_{T,P}$ could be expressed in terms of only one differential, $d\epsilon$. Thus:
+\begin{equation}
+dG_{T,P} = (n_0 + n_0')(\nu_3\mu_3 + \nu_4\mu_4 - \nu_1\mu_1 - \nu_2\mu_2)\,d\epsilon.
+\tag{15.26}
+\end{equation}
+At equilibrium, when $dG_{T,P} = 0$, only one equation, the equation of reaction equilibrium, was obtained.
+
+In the case of a heterogeneous system, however, the situation is more complicated. In the first place, there is generally more than one independent variable besides $T$ and $P$. In the second place, the equations of constraint are usually of such a nature that it is either impossible or exceedingly cumbersome
+% Source PDF 457
+\origpage{435}%
+to attempt, by direct substitution, to express $\vect{G}$ in terms of the independent variables only, and $d\vect{G}$ in terms of differentials of these independent variables. Finally, instead of only one equation of equilibrium, there may be several, depending on the type of heterogeneous system.
+
+We are, therefore, confronted with a type of problem that requires the use of the method of Lagrangian multipliers, as shown in Appendix~\apr{B}.
+
+\sect{Phase Rule without Chemical Reaction}
+
+Consider a heterogeneous system of $c$ chemical constituents that do not combine chemically with one another. Suppose that there are $\varphi$ phases, each of which is in contact with every other phase in such a way that there are no impediments to the transport of any constituent from one phase to another. Let us assume temporarily that every constituent is present in every phase. As usual, constituents will be denoted by subscripts and phases by superscripts. As we have shown previously, the Gibbs function of the whole heterogeneous system is
+\[
+\vect{G} = \sum_{j=1}^{c}n_j^{(1)}\mu_j^{(1)} + \sum_{j=1}^{c}n_j^{(2)}\mu_j^{(2)} + \cdots + \sum_{j=1}^{c}n_j^{(\varphi)}\mu_j^{(\varphi)},
+\]
+where all the summations extend from $j = 1$ to $j = c$, since all the constituents are present in all the phases. $\vect{G}$ is a function of $T$, $P$, and the $n_j$'s, of which there are $c\varphi$ in number. Not all these $n_j$'s, however, are independent. Since there are no chemical reactions, the only way in which the $n_j$'s may change is by the transport of constituents from one phase to another, in which case the total number of moles of each constituent remains constant. We have as our equations of constraint, therefore,
+\[
+\begin{array}{@{}l@{}}
+n_1^{(1)} + n_1^{(2)} + \cdots + n_1^{(\varphi)} = \text{const.}\\[1.2ex]
+n_2^{(1)} + n_2^{(2)} + \cdots + n_2^{(\varphi)} = \text{const.}\\[.6ex]
+\hbox to 12.5em{\dotfill}\\[1.2ex]
+n_c^{(1)} + n_c^{(2)} + \cdots + n_c^{(\varphi)} = \text{const.}
+\end{array}
+\]
+
+In order to find the equations of chemical equilibrium, it is necessary to render $\vect{G}$ a minimum at constant $T$ and $P$, subject to these equations of constraint. Applying the method of Lagrangian multipliers, we have
+% Source PDF 458
+\origpage{436}%
+\[
+\begin{array}{@{}r@{}l@{}c@{}l@{}c@{}l@{}c@{}l@{}l@{}}
+\rule{0pt}{3.6ex}d\vect{G} = {} & \mu_1^{(1)}dn_1^{(1)} & {}+\cdots+{} & \mu_c^{(1)}dn_c^{(1)} & {}+\cdots+{} & \mu_1^{(\varphi)}dn_1^{(\varphi)} & {}+\cdots+{} & \mu_c^{(\varphi)}dn_c^{(\varphi)} & {} = 0\\[1.4ex]
+& \lambda_1\;\,dn_1^{(1)} & & & {}+\cdots+{} & \lambda_1\;\,dn_1^{(\varphi)} & & & {} = 0\\[1.2ex]
+& & \ddots & & & & \ddots & & \hfil\;\;\vdots\\[1.2ex]
+& & & \lambda_cdn_c^{(1)} & {}+\cdots\phantom{{}+{}} & & \hfill{}+{} & \lambda_cdn_c^{(\varphi)} & {} = 0,
+\end{array}
+\]
+where there are $c$ Lagrangian multipliers $\lambda_c$, one for each equation of constraint. Adding and equating each coefficient of each $dn_j$ to zero, we get
+\[
+\begin{array}{@{}l@{\qquad}l@{\qquad}l@{\qquad}l@{}}
+\mu_1^{(1)} = -\lambda_1, & \mu_1^{(2)} = -\lambda_1, & \ldots, & \mu_1^{(\varphi)} = -\lambda_1\\[1.2ex]
+\mu_2^{(1)} = -\lambda_2, & \mu_2^{(2)} = -\lambda_2, & \ldots, & \mu_2^{(\varphi)} = -\lambda_2\\[.6ex]
+\multicolumn{4}{@{}l@{}}{\hbox to 22em{\dotfill}}\\[1.2ex]
+\mu_c^{(1)} = -\lambda_c, & \mu_c^{(2)} = -\lambda_c, & \ldots, & \mu_c^{(\varphi)} = -\lambda_c,
+\end{array}
+\]
+\wordeqn{or}{17.4}{\boxed{\;\begin{array}{@{}l@{}}
+\rule{0pt}{3.2ex}\mu_1^{(1)} = \mu_1^{(2)} = \cdots = \mu_1^{(\varphi)}\\[1.2ex]
+\mu_2^{(1)} = \mu_2^{(2)} = \cdots = \mu_2^{(\varphi)}\\[.6ex]
+\hbox to 9.5em{\dotfill}\\[1.2ex]
+\mu_c^{(1)} = \mu_c^{(2)} = \cdots = \mu_c^{(\varphi)}.\rule[-1.4ex]{0pt}{0pt}
+\end{array}\;}}
+
+These are the \emph{equations of phase equilibrium}, which express the important fact that, at equilibrium, the chemical potential of a constituent in one phase must be equal to the chemical potentail of the same constituent in every other phase.
+
+As a simple example, suppose that we have only one constituent present in two phases. Then,
+\[
+dG_{T,P} = \mu_1^{(1)}dn_1^{(1)} + \mu_1^{(2)}dn_1^{(2)};
+\]
+and, since $dn_1^{(2)} = -dn_1^{(1)}$,
+\[
+dG_{T,P} = (\mu_1^{(1)} - \mu_1^{(2)})\;dn_1^{(1)}.
+\]
+Now, before equilibrium is reached, suppose there is a flow of matter from phase~1 to phase~2. Then, $dn_1^{(1)}$ is negative; and, since this flow is irreversible, $dG_{T,P}$ must be negative. Therefore, \emph{while the flow is taking place},
+\[
+\mu_1^{(1)} > \mu_1^{(2)} \qquad \text{(flow of matter from phase 1 to phase 2),}
+\]
+as mentioned after Eq.~\er{11.20}. Obviously, the transfer of matter ceases when the two chemical potentials become equal. The chemical potentials of a constituent in two neighboring phases may be compared with the temperatures and pressures of these phases, thus:
+% Source PDF 459
+\origpage{437}%
+\begin{enumerate}
+\item If the temperature of phase~1 is greater than that of phase~2, there is a flow of heat that ceases when the temperatures are equal, that is, when thermal equilibrium is established.
+\item If the pressure of phase~1 is greater than that of phase~2, there is a ``flow'' of work that ceases when the pressures are equal, that is, when mechanical equilibrium is established.
+\item If the chemical potential of a constituent of phase~1 is greater than that of phase~2, there is a flow of that constituent, which ceases when the chemical potentials are equal, that is, when chemical equilibrium is established.
+\end{enumerate}
+
+The equations of phase equilibrium expressing the equality of the chemical potentials of any one constituent in all the $\varphi$ phases are obviously $\varphi - 1$ in number. Therefore, for $c$ constituents, there are a total of $c(\varphi - 1)$ equations among the $\mu_j$'s.
+
+Using the method of Lagrangian multipliers, we should complete our solution of the problem by solving the $c(\varphi - 1)$ equations of phase equilibrium and the $c$ equations of constraint for the $c\varphi$ values of the $n_j$'s that make $\vect{G}$ a minimum. These values should, of course, be functions of the parameters $T$ and $P$. We find, however, that the equations do not contain the $n_j$'s in such fashion as to determine their values, because the equations of phase equilibrium are equations among the chemical potentials, which are intensive quantities and depend on the $x_j$'s, which, in turn, contain the $n_j$'s in the special form
+\[
+x_j = \frac{n_j}{\sum n_j}.
+\]
+In other words, the chemical potential for a constituent in a phase depends on the composition of that phase, but not on its total mass.
+
+There are many \emph{different} sets of $n_j$'s that satisfy the equations of phase equilibrium and give rise to the same minimum value of the Gibbs function of the heterogeneous system. This may be seen from the fact that
+\[
+\vect{G} = \mu_1^{(1)}n_1^{(1)} + \cdots + \mu_c^{(1)}n_c^{(1)} + \cdots + \mu_1^{(\varphi)}n_1^{(\varphi)} + \cdots + \mu_c^{(\varphi)}n_c^{(\varphi)},
+\]
+but, at equilibrium, the chemical potentials of the same constituent are the same in all phases and hence may be written without any superscripts. Factoring out the $\mu_j$'s, we get
+\[
+\vect{G}(\text{min}) = \mu_1(n_1^{(1)} + \cdots + n_1^{(\varphi)}) + \cdots + \mu_c(n_c^{(1)} + \cdots + n_c^{(\varphi)}).
+\]
+Therefore, \emph{the minimum value of the Gibbs function is the same for many different distributions of the total mass among the phases.} Since we cannot find the values of the $n_j$'s at equilibrium, therefore, we may inquire as to whether we can obtain \emph{any} precise information about a heterogeneous system in equilibrium.
+
+As we have seen, the state of the system at equilibrium is determined by the temperature, the pressure, and $c\varphi$ mole fractions. Hence,
+% Source PDF 460
+\origpage{438}%
+\[
+\text{Total number of variables} = c\varphi + 2.
+\]
+Among these variables, there are two types of equations: (1)~equations of phase equilibrium, which are $c(\varphi - 1)$ in number; and (2)~equations of the type $\sum x_j = 1$, for each phase, and, therefore, $\varphi$ such equations altogether. Hence,
+\[
+\text{Total number of equations} = c(\varphi - 1) + \varphi.
+\]
+
+If there are as many equations as there are variables, then the temperature, pressure, and composition of the whole system at equilibrium are determined. Such a system is called \emph{nonvariant} and is said to have zero variance. If the number of variables exceeds the number of equations by one, then the equilibrium of the system is not determined until one of the variables is arbitrarily chosen. Such a system is called \emph{monovariant} and is said to have a variance of 1. In general, \emph{the excess of variables over equations is called the} \textbf{variance} $f$. Thus,
+\wordeq{or}{\begin{array}[b]{@{}r@{}c@{}c@{}c@{}}
+\text{Variance} = {} & \text{(number of variables)} & {} - {} & \text{(number of equations),}\\[1ex]
+f = {} & (c\varphi + 2) & {} - {} & [c(\varphi - 1) + \varphi];
+\end{array}}
+\wordeqn{whence,}{17.5}{\boxed{\;f = c - \varphi + 2.\;}}
+
+This is known as the \emph{phase rule}, which was first derived in 1875 by Josiah Willard Gibbs, who was then professor of mathematical physics at Yale University. The phase rule arose from a general theory of the equilibrium of heterogeneous systems that Gibbs developed during the years 1875 to 1878 and published in an obscure journal, \emph{The Transactions of the Connecticut Academy}. The original paper, entitled ``On the Equilibrium of Heterogeneous Substances,'' was almost 300 pages long. In it, Gibbs considered not only chemical effects but also those produced by gravity, capillarity, and nonhomogeneous strains. It stands today as one of the most profound contributions to the world of human thought and, along with Gibbs' researches in vector analysis and statistical mechanics, places him with the greatest of the world's geniuses.
+
+It is a simple matter to remove the restriction that every constituent must be present in every phase. Suppose that constituent $B_1$ is absent from phase~1. Then, the equation of equilibrium that exists when the constituent is present, namely,
+\[
+\mu_1^{(1)} = -\lambda_1,
+\]
+is now lacking. However, to describe the composition of the first phase, we need one mole fraction fewer than before. Therefore, since both the number of equations and the number of variables have been reduced by one, the difference is the same and the phase rule remains unchanged.
+
+To remove the second restriction --- that no chemical reaction takes place --- is more difficult and requires solving the problem \emph{de novo}. Before
+% Source PDF 461
+\origpage{439}%
+this is done, however, it is worthwhile to consider a few simple applications of the phase rule in its present form.
+
+\sect{Simple Applications of the Phase Rule}
+
+As simple examples of the use of the phase rule, we shall consider a pure substance, a simple eutectic solution, and a freezing mixture.
+
+\medskip
+\textbf{1.\quad\textit{Pure substance.}} In the case of a pure substance, such as water, the phase rule merely confirms what is already known. If there are two phases in equilibrium (say, solid and vapor), the variance is 1. There is one equation of equilibrium, namely,
+\[
+\mu'(T, P) = \mu'''(T, P),
+\]
+where one prime stands for solid and three primes for vapor. We have already shown that, when a phase consists of only one constituent, the chemical potential is equal to the molar Gibbs function. Hence,
+\[
+g' = g'''
+\]
+is the equation of equilibrium among the two coordinates $T$ and $P$, which will be recognized as the equation of the sublimation curve. If three phases are in equilibrium, the system is nonvariant, and the two equations of equilibrium
+\[
+g' = g''' \qquad\text{and}\qquad g'' = g'''
+\]
+serve to determine both $T$ and $P$. The phase rule shows that the maximum number of phases of a one-constituent system that exists in equilibrium is three. The various triple points of water confirm this result.
+
+\medskip
+\textbf{2.\quad\textit{Simple eutectic alloy or solution.}} Let us consider a system of two constituents, which neither combine to produce a compound nor form a solid solution, but which, in the liquid phase, are miscible in all proportions. A mixture of gold and thallium has these properties. Suppose that we have a liquid alloy consisting of 40~percent thallium and 60~percent gold in an evacuated chamber originally at about 1000\degC. A mixture of thallium and gold vapors will constitute the vapor phase, and we shall have $c = 2$ and $\varphi = 2$. It follows that the variance is 2; hence, the composition and temperature having been chosen, the vapor pressure is determined. If the temperature is now progressively lowered, then a solid phase of pure gold will separate from the liquid at a temperature of about 600\degC, and the percentage of thallium in the solution is thus increased. At any given concentration, there will be one, and only one, temperature at which the three phases --- vapor mixture, liquid solution, and solid gold --- will be in equilibrium, because now $c = 2$ and $\varphi = 3$; therefore, $f = 1$.
+
+% Source PDF 462
+\origpage{440}%
+By enclosing the metals in a cylinder with a piston on which any desired pressure may be exerted, we may exclude the vapor phase and study the variance of the system when only solid and liquid phases are present. In this way, the temperatures and compositions at which equilibrium exists among various phases may be measured and the results plotted on a phase diagram, such as that shown in Fig.~\fr{17-1}.
+\begin{figure}[tp]
+  \begin{minipage}[b]{.55\linewidth}\input{figures/fig17-01}\end{minipage}\hfill
+  \begin{minipage}[b]{.4\linewidth}
+    \figcaption{17-1}{Phase diagram for eutectic system of gold and thallium.}
+  \end{minipage}
+\end{figure}
+
+Point $A$ on the figure is the melting point (strictly speaking, the triple point) of pure gold, and $B$ that of pure thallium. When two phases, solution and vapor, are present, the system is divariant; and equilibrium may exist at any temperature and composition represented by a point in the \emph{region} above \emph{AEB}. When the three phases (solution, vapor, and solid gold) are present, the system is monovariant; and equilibrium may exist only at those temperatures and compositions represented by points on the \emph{curve AE}. Similarly, curve \emph{BE} represents temperatures and compositions at which the monovariant system consisting of three phases --- solution, vapor, and solid thallium --- is in equilibrium. The complete curve \emph{AEB} is known as the \emph{liquidus}.
+
+At point $E$, there are four phases present: solution, vapor, solid gold, and solid thallium. Hence, $c = 2$, $\varphi = 4$, and $f = 0$, so the system is nonvariant. Point $E$ is known as the \emph{eutectic point}, which is the point an alloy or solution has the lowest melting point possible, and the composition at this point as the \emph{eutectic composition}.
+
+Solution and solid gold may coexist at all temperatures and compositions represented by points in region \emph{ACE}. Below line \emph{CE}, however, no liquid can exist, and the system consists of a solid with the eutectic mixture plus free
+% Source PDF 463
+\origpage{441}%
+gold. Solution and solid thallium coexist in region \emph{BED}; and, below \emph{ED}, we have the eutectic mixture plus free thallium. Line \emph{CED} is known as the \emph{solidus}.
+
+There are many different types of eutectic system, each with phase diagrams of different character. All of them, however, may be understood completely in terms of the phase rule.
+
+\medskip
+\textbf{3.\quad\textit{Freezing mixture.}} Many years ago, before the commercial use of solid carbon dioxide (``dry ice'') as a cooling agent, foods such as ice cream were packed in a container surrounded by a mixture of ice and common salt. If the mixture was thermally insulated and covered, then it maintained a constant temperature of about $-21$\degC. Another practice, which is still current, is to melt the ice that forms on sidewalks and streets by sprinkling salt on it. These phenomena may be clearly understood on the basis of the phase rule.
+
+Consider the phase diagram of sodium chloride and water shown in Fig.~\fr{17-2}. The point $A$ is the triple point of pure water, and $B$ is the transition point where the dihydrate NaCl\,$\cdot$\,2H$_2$O changes into NaCl. Except for the upper right-hand portion of the figure, the diagram is, in all respects, similar to the simple eutectic diagram of the simple eutectic solution shown in Fig.~\fr{17-1}. At all points on curve \emph{AE}, the system is monovariant and consists of three phases: solution, vapor, and ice. Similarly, on \emph{EB}, we have solution, vapor, and dihydrate. Point $E$ is the eutectic point, which, since in this case the system contains water, is called the \emph{cryohydric point}. The mixture of dihydrate salt and water that forms at the cryohydric point is called a \emph{cryohydrate}.
+\begin{figure}[tp]
+  \begin{minipage}[b]{.55\linewidth}\input{figures/fig17-02}\end{minipage}\hfill
+  \begin{minipage}[b]{.4\linewidth}
+    \figcaption{17-2}{Phase diagram for a mixture of NaCl and H$_2$O.}
+  \end{minipage}
+\end{figure}
+
+Only at points below the solidus \emph{CED} can ice and NaCl\,$\cdot$\,2H$_2$O exist as solids together. Consequently, when they are mixed at a temperature above
+% Source PDF 464
+\origpage{442}%
+$-21$\degC{} (as on the sidewalk), they are not in equilibrium and, as a result, the ice melts and the salt dissolves. It should be mentioned at this point that, if the system is open to the air at atmospheric pressure, then there is one more constituent (air), which would ordinarily increase the variance by 1. Since the pressure is constant, however, this extra variance is used up, and the system behaves as before.
+
+If ice, salt, water, and vapor at 0\degC{} are together in a thermally insulated container, they are not in equilibrium, and some ice will melt and dissolve some salt. But, this saturated solution will be too concentrated to be in equilibrium with ice. Ice, therefore, will melt, lowering the concentration of the solution, which will then dissolve more salt. While this is occurring, the temperature of the whole system automatically and spontaneously decreases until the temperature of $-21$\degC{} is reached. Such a system is known a a \emph{freezing mixture}.
+
+At the transition point $B$, where solid NaCl forms, there are three constituents; hence, one might expect a maximum of five phases to coexist. This is not the case, however, because a chemical reaction
+\[
+\mathrm{NaCl \cdot 2H_2O} \reacts \mathrm{NaCl} + \text{solution}
+\]
+takes place. We shall see in the next section that the presence of this reaction causes the system to behave as if there were only two constituents, so that only four phases coexist at the point $B$: solid NaCl\,$\cdot$\,2H$_2$O, solid NaCl, solution, and vapor.
+
+There are a number of freezing mixtures that are often used for preserving materials at low temperatures. These are listed in Table~\tr{17.1}.
+\begin{table}[tp]
+  \tabcaption{17.1}{Freezing mixtures}
+  \begin{tabular*}{\linewidth}{@{\extracolsep{\fill}}@{}lll@{}}
+    \tablebar
+    \textbf{First constituent} & \textbf{Second constituent} & \textbf{Lowest temperature,}\\
+     & & \textbf{\degC}\\
+    \tablerule
+    NH$_4$Cl & Ice & $-15.4$\\
+    NaCl & Ice & $-21$\\
+    Alcohol & Ice & $-30$\\
+    CaCl$_2$\,$\cdot$\,6H$_2$O & Ice & $-55$\\
+    Alcohol & Solid CO$_2$ & $-72$\\
+    Ether & Solid CO$_2$ & $-77$\\
+    \tableend
+  \end{tabular*}
+\end{table}
+
+% Source PDF 465
+\origpage{443}%
+\sect{Phase Rule with Chemical Reaction}
+
+Let us consider a heterogeneous system composed of arbitrary amounts of $c$ constituents, assuming for the sake of simplicity that four of the constituents are chemically active, capable of undergoing the reaction
+\[
+\nu_1B_1 + \nu_2B_2 \reacts \nu_3B_3 + \nu_4B_4.
+\]
+Suppose that there are $\varphi$ phases and, as only a temporary assumption, that all the constituents are present in all the phases. As before, the Gibbs function of the system is
+\[
+\vect{G} = \sum_{j=1}^{c}\mu_j^{(1)}n_j^{(1)} + \sum_{j=1}^{c}\mu_j^{(2)}n_j^{(2)} + \cdots + \sum_{j=1}^{c}\mu_j^{(\varphi)}n_j^{(\varphi)}.
+\]
+The equations of constraint for those constituents that do not react are the same type as before; that is, they express the fact that the total number of moles of each inert constituent is constant. In the case of the chemically active constituents, however, the total number of moles of any one is not constant, but is a function of the degree of reaction. Hence, the equations of constraint are
+\[
+\begin{array}{@{}l@{}}
+n_1^{(1)} + n_1^{(2)} + \cdots + n_1^{(\varphi)} = (n_0 + n_0')\nu_1(1 - \epsilon)\\[1.2ex]
+n_2^{(1)} + n_2^{(2)} + \cdots + n_2^{(\varphi)} = (n_0 + n_0')\nu_2(1 - \epsilon) + N_2\\[1.2ex]
+n_3^{(1)} + n_3^{(2)} + \cdots + n_3^{(\varphi)} = (n_0 + n_0')\nu_3\epsilon\\[1.2ex]
+n_4^{(1)} + n_4^{(2)} + \cdots + n_4^{(\varphi)} = (n_0 + n_0')\nu_4\epsilon + N_4\\[1.2ex]
+n_5^{(1)} + n_5^{(2)} + \cdots + n_5^{(\varphi)} = \text{const.}\\[.6ex]
+\hbox to 19em{\dotfill}\\[1.2ex]
+n_c^{(1)} + n_c^{(2)} + \cdots + n_c^{(\varphi)} = \text{const.},
+\end{array}
+\]
+where $n_0$, $n_0'$, $N_2$, and $N_4$ have their usual meaning. Applying the method of Lagrangian multipliers, we get the equations below (reading across pp.~444 and 445).\ednote{In the book, each of these equations runs across the two facing pages 444 and 445. Here the right-hand part (p.~445) is set below the left-hand part (p.~444).}
+
+% The array at the foot of the facing pages 444 and 445 of the book: first the part of p. 444, then the part of p. 445.
+\par\nopagebreak\vspace{1.4ex}\noindent\rule{\linewidth}{.45pt}\nopagebreak
+\[
+\begin{array}{@{}l@{}l@{}}
+\mu_1^{(1)}dn_1^{(1)} + \cdots + \mu_4^{(1)}dn_4^{(1)} + \cdots + \mu_c^{(1)}dn_c^{(1)} & {} + \cdots +\\[1.2ex]
+\lambda_1\;dn_1^{(1)} & {} + \cdots +\\[1.2ex]
+\hspace{2.8em}\lambda_2\;dn_2^{(1)} & {} + \cdots +\\[1.2ex]
+\hspace{5.2em}\lambda_3\;dn_3^{(1)} & {} + \cdots +\\[1.2ex]
+\hspace{7.3em}\lambda_4\;dn_4^{(1)} & {} + \cdots +\\[1.2ex]
+\hspace{9.3em}\lambda_5\;dn_5^{(1)} & {} + \cdots +\\[.6ex]
+\hspace{12em}. & \hfill{.}\rule{.55em}{0pt}\\
+\hspace{13.1em}. & \hfill{.}\rule{.55em}{0pt}\\
+\hspace{14.1em}. & \hfill{.}\rule{.55em}{0pt}\\[1.2ex]
+\hfill\lambda_c\;dn_c^{(1)} & {} + \cdots +
+\end{array}
+\]
+\noindent\rule{\linewidth}{.45pt}
+\[
+\begin{array}{@{}l@{\qquad}r@{}l@{}}
+\mu_1^{(\varphi)}dn_1^{(\varphi)} + \cdots + \mu_4^{(\varphi)}dn_4^{(\varphi)} + \cdots + \mu_c^{(\varphi)}dn_c^{(\varphi)} & & {} = 0\\[1.2ex]
+\lambda_1\;dn_1^{(\varphi)} & {} + \lambda_1(n_0 + n_0')\nu_1\,d\epsilon & {} = 0\\[1.2ex]
+\hspace{2.2em}\lambda_2\;dn_2^{(\varphi)} & {} + \lambda_2(n_0 + n_0')\nu_2\,d\epsilon & {} = 0\\[1.2ex]
+\hspace{4.2em}\lambda_3\;dn_3^{(\varphi)} & {} - \lambda_3(n_0 + n_0')\nu_3\,d\epsilon & {} = 0\\[1.2ex]
+\hspace{6.3em}\lambda_4\;dn_4^{(\varphi)} & {} - \lambda_4(n_0 + n_0')\nu_4\,d\epsilon & {} = 0\\[1.2ex]
+\hspace{8.3em}\lambda_5\;dn_5^{(\varphi)} & & {} = 0\\[.6ex]
+\hspace{10.6em}. & & \hfill{.}\rule{.55em}{0pt}\\
+\hspace{11.7em}. & & \hfill{.}\rule{.55em}{0pt}\\
+\hspace{12.7em}. & & \hfill{.}\rule{.55em}{0pt}\\[1.2ex]
+\hspace{13em}\lambda_cdn_c^{(\varphi)} & & {} = 0.
+\end{array}
+\]
+\noindent\rule{\linewidth}{.45pt}\vspace{1.4ex}
+
+Adding, and equating coefficients of the $dn_j$'s to zero, we get the usual $c(\varphi - 1)$ equations of phase equilibrium,
+\[
+\begin{array}{@{}l@{}}
+\mu_1^{(1)} = \mu_1^{(2)} = \cdots = \mu_1^{(\varphi)}\\[1.2ex]
+\mu_2^{(1)} = \mu_2^{(2)} = \cdots = \mu_2^{(\varphi)}\\[.6ex]
+\hbox to 9.5em{\dotfill}\\[1.2ex]
+\mu_c^{(1)} = \mu_c^{(2)} = \cdots = \mu_c^{(\varphi)}.
+\end{array}
+\]
+Equating the coefficient of $d\epsilon$ to zero, we get an extra equation of equilibrium, namely,
+% Source PDF 466
+\origpage{444}%
+\[
+\lambda_1\nu_1 + \lambda_2\nu_2 - \lambda_3\nu_3 - \lambda_4\nu_4 = 0,
+\]
+which, since $\lambda_1 = -\mu_1$ of any phase, $\lambda_2 = -\mu_2$ of another phase, etc., becomes
+\[
+\nu_1\mu_1 + \nu_2\mu_2 = \nu_3\mu_3 + \nu_4\mu_4.
+\]
+This equation will be recognized as the equation of reaction equilibrium, which in the case of ideal gases was found to lead to the law of mass action.
+
+The rest of the argument follows the same lines as before. There are $c(\varphi - 1)$ equations of phase equilibrium, one equation of reaction equilibrium, and $\varphi$ equations of the type $\sum x_j = 1$. Hence, the total number of equations is
+\[
+c(\varphi - 1) + 1 + \varphi.
+\]
+Since the variables are the same as before, namely, $T$, $P$, and the $x_j$'s, of which there are $c\varphi + 2$ in number, the variance is
+\wordeqn{or}{17.6}{\begin{aligned}[b]
+f &= c\varphi + 2 - [c(\varphi - 1) + 1 + \varphi],\\
+f &= (c - 1) - \varphi + 2.
+\end{aligned}}
+The phase rule in this case is seen to be different, in that $c - 1$ now stands where $c$ formerly stood. For the reason given before, this form of the phase rule remains unchanged when every constituent is not present in every phase. We see, therefore, that if there are $c$ constituents, present in arbitrary amounts, and only one chemical reaction, then there is one extra equation of equilibrium and the variance is reduced by 1. It is obvious that, if there were two independent chemical reactions, then there would be two extra equations
+% Source PDF 467
+\origpage{445}%
+of equilibrium; thus, the phase rule would become $f = (c - 2) - \varphi + 2$. For $r$ independent reactions, we would have
+\begin{equation}
+f = (c - r) - \varphi + 2.
+\eqn{17.7}
+\end{equation}
+
+The argument up to now has been based on the fact that only three kinds of equations have existed among the variables $T$, $P$, and the $x_j$'s: equations of phase equilibrium, equations of reaction equilibrium, and equations of the type $\sum x_j = 1$. It often happens, however, that a chemical reaction takes place in such a manner that additional equations expressing further restrictions upon the $x_j$'s are available. Suppose, for example, that we put an arbitrary amount of solid NH$_4$HS into an evacuated chamber and two new constituents form, according to the reaction
+\[
+\mathrm{NH_4HS \reacts NH_3 + H_2S}.
+\]
+Since gaseous NH$_3$ and H$_2$S are in the same phase, the restriction always exists that
+\[
+x_{\mathrm{NH_3}} = x_{\mathrm{H_2S}}.
+\]
+This represents a fourth type of equation, to be added to the three listed at the beginning of this paragraph.
+
+Another example of additional restricting equations among the $x_j$'s is provided by the phenomenon of dissociation in solution. Suppose that we
+% Source PDF 468
+\origpage{446}%
+have a heterogeneous system, one of whose phases is a solution of salt~2 in solvent~1. Suppose that the salt dissociates according to the scheme shown in Fig.~\fr{17-3}(\emph{a}). All the ions, of course, remain in the liquid phase, and no precipitate is formed. Consequently, we have the equation
+\[
+x_3 = x_4,
+\]
+which expresses the fact that the solution is electrically neutral. If multiple dissociation takes place according to the scheme shown in Fig.~\fr{17-3}(\emph{b}), then there are three independent restricting equations among the $x_j$'s namely,
+\wordeq{and}{\begin{aligned}[b]
+x_3 &= x_8 + x_6 + x_4,\\
+x_5 &= x_8 + x_6,\\
+x_7 &= x_8.
+\end{aligned}}
+Adding these equations, we get the \emph{dependent} equation
+\[
+x_3 + x_5 + x_7 = 3x_8 + 2x_6 + x_4,
+\]
+expressing the fact of electrical neutrality.
+\begin{figure}[tp]
+  \centering
+  \input{figures/fig17-03}
+  \figcaption{17-3}{Dissociations of a salt that give rise to additional restricting equations among the mole fractions: (\emph{a})~single dissociation; (\emph{b})~multiple dissociation.}
+\end{figure}
+
+Let us call equations of the preceding type \emph{restricting equations}, and let us suppose that $z$ of them are independent. Then, we may list four types of equations among $T$, $P$, and the $x_j$'s, thus:
+\begin{enumerate}
+\item Equations of phase equilibrium [$c(\varphi - 1)$ in number].
+\item Equations of reaction equilibrium ($r$ in number).
+\item Equations of the type $\sum x_j = 1$ ($\varphi$ in number).
+\item Restricting equations ($z$ in number).
+\end{enumerate}
+Hence, the total number of equations is
+% Source PDF 469
+\origpage{447}%
+\[
+c(\varphi - 1) + r + \varphi + z;
+\]
+and, as usual, the total number of variables is $c\varphi + 2$. Therefore,
+\wordeq{or}{\begin{aligned}[b]
+f &= c\varphi + 2 - [c(\varphi - 1) + r + \varphi + z],\\
+f &= (c - r - z) - \varphi + 2.
+\end{aligned}}
+
+If we define the \emph{number of components $c'$ as the total number of constituents minus the number of independent reactions minus the number of independent restricting equations, that is,}
+\begin{equation}
+\boxed{\;c' = c - r - z,\;}
+\eqn{17.8}
+\end{equation}
+then we may write the phase rule for components in the same form, thus:
+\begin{equation}
+\boxed{\;f = c' - \varphi + 2.\;}
+\eqn{17.9}
+\end{equation}
+
+\sect{Determination of the Number of Components}
+
+The problem of determining the number of components in a heterogeneous system may be somewhat difficult for the beginner. As a result of experience with the behavior of typical heterogeneous systems, the physical chemist is able to determine the number of components by counting the smallest number of constituents whose specification is sufficient to determine the composition of every phase. The validity of this working rule rests upon a few fundamental facts, whose truth we shall demonstrate rigorously in this section.
+\begin{exampletext}
+\examplehead{EXAMPLE 1.} First, let us consider a heterogeneous system consisting of a liquid phase composed of a solution of the salt NaH$_2$PO$_4$ in water and a vapor phase composed of water vapor. It is important to show that, \emph{so long as no precipitate is formed by virtue of a reaction between the salt and the water, no matter what else we assume to take place in the solution, the number of components $c'$ is two.}
+\begin{enumerate}
+\item \emph{Neglecting all dissociation.} There are two constituents, no chemical reactions, and no restricting equations. Hence,
+\[
+c' = 2 - 0 - 0 = 2.
+\]
+\item \emph{Assuming single dissociation of the salt.} There are four constituents: NaH$_2$PO$_4$, H$_2$O, Na$^+$, and $\mathrm{H_2PO_4^-}$; one chemical reaction,
+\[
+\mathrm{NaH_2PO_4 \reacts Na^+ + H_2PO_4^-};
+\]
+and one restricting equation,
+\[
+x_{\mathrm{Na^+}} = x_{\mathrm{H_2PO_4^-}}.
+\]
+Hence, $c' = 4 - 1 - 1 = 2$.
+% Source PDF 470
+\item
+\origpage{448}\emph{Assuming multiple dissociation of the salt.} There are seven constituents, including water, which does not dissociate, and three independent chemical reactions, as shown in Fig.~\fr{17-4}(\emph{a}); and two independent restricting equations,
+\wordeq{and}{\begin{aligned}[b]
+x_{\mathrm{Na^+}} &= x_{\mathrm{PO_4^{3-}}} + x_{\mathrm{HPO_4^{2-}}} + x_{\mathrm{H_2PO_4^-}}\\
+x_{\mathrm{H^+}} &= 2x_{\mathrm{PO_4^{3-}}} + x_{\mathrm{HPO_4^{2-}}}.
+\end{aligned}}
+(By adding the two equations, the \emph{dependent} equation expressing electrical neutrality of the solution is obtained.) Hence, $c' = 7 - 3 - 2 = 2$.
+\item \emph{Assuming dissociation of the water also.} There are eight constituents and four independent chemical reactions, as shown in Fig.~\fr{17-4}(\emph{b}); and two independent restricting equations,
+\wordeq{and}{\begin{aligned}[b]
+x_{\mathrm{Na^+}} &= x_{\mathrm{PO_4^{3-}}} + x_{\mathrm{HPO_4^{2-}}} + x_{\mathrm{H_2PO_4^-}}\\
+x_{\mathrm{H^+}} &= 2x_{\mathrm{PO_4^{3-}}} + x_{\mathrm{HPO_4^{2-}}} + x_{\mathrm{OH^-}}.
+\end{aligned}}
+Hence, $c' = 8 - 4 - 2 = 2$.
+\item \emph{Assuming association of the water.} A ninth constituent, (H$_2$O)$_2$, is formed as a result of a fifth independent reaction,
+\[
+\mathrm{H_2O} \reacts \tfrac{1}{2}\mathrm{(H_2O)_2}.
+\]
+There are still the same two independent restricting equations, and hence $c' = 9 - 5 - 2 = 2$.
+\end{enumerate}
+\end{exampletext}
+\noindent It is clear, therefore, that it is a matter of indifference as to what chemical changes take place in the solution. The number of components is always two, provided that no precipitate forms.
+\begin{figure}[tp]
+  \centering
+  \input{figures/fig17-04}
+  \figcaption{17-4}{Multiple dissociation of NaH$_2$PO$_4$: (\emph{a})~without dissociation of H$_2$O; (\emph{b})~with dissociation of H$_2$O.}
+\end{figure}
+\begin{exampletext}
+% Source PDF 471
+\origpage{449}\examplehead{EXAMPLE 2.}. To investigate the effect of precipitate, let us consider a mixture of AlCl$_3$ and water. In this case, the AlCl$_3$ combines with the water to form Al(OH)$_3$, some of which precipitates out of the solution, according to the reaction shown in Fig.~\fr{17-5}. There are eight constituents and only four independent reactions. At first thought, one might imagine that there are five independent reactions, but if we write the equations of reaction equilibrium corresponding to the four dissociations:
+\wordeq{and}{\begin{aligned}[b]
+3\mu_{\mathrm{H_2O}} &= 3\mu_{\mathrm{H^+}} + 3\mu_{\mathrm{OH^-}},\\
+\mu_{\mathrm{AlCl_3}} &= \mu_{\mathrm{Al^{3+}}} + 3\mu_{\mathrm{Cl^-}},\\
+\mu_{\mathrm{Al(HO)_3}} &= \mu_{\mathrm{Al^{3+}}} + 3\mu_{\mathrm{OH^-}},\\
+3\mu_{\mathrm{HCl}} &= 3\mu_{\mathrm{H^+}} + 3\mu_{\mathrm{Cl^-}},
+\end{aligned}}
+and add the first two equations and subtract the sum of the last two equations, we get
+\[
+3\mu_{\mathrm{H_2O}} + \mu_{\mathrm{AlCl_3}} = \mu_{\mathrm{Al(OH)_3}} + 3\mu_{\mathrm{HCl}},
+\]
+which is the equation of reaction equilibrium corresponding to the reaction
+\[
+\mathrm{3H_2O + AlCl_3 \reacts Al(OH)_3 + 3HCl},
+\]
+which, therefore, is seen to be a \emph{dependent} reaction.
+
+Since some of the Al(OH)$_3$ has precipitated out, there is only one restricting equation, namely, that expressing the electrical neutrality of the solution,
+\[
+3x_{\mathrm{Al^{3+}}} + x_{\mathrm{H^+}} = x_{\mathrm{OH^-}} + x_{\mathrm{Cl^-}}.
+\]
+Consequently, $c' = 8 - 4 - 1 = 3$ and we have an interesting situation in which a heterogeneous system, formed originally by mixing two substances, has three components.
+\end{exampletext}
+\begin{figure}[tp]
+  \begin{minipage}[b]{.46\linewidth}\input{figures/fig17-05}\end{minipage}\hfill
+  \begin{minipage}[b]{.49\linewidth}
+    \figcaption{17-5}{Dissociation, reaction, and precipitation that occur when AlCl$_3$ is dissolved in water.}
+  \end{minipage}
+\end{figure}
+\begin{exampletext}
+\examplehead{EXAMPLE 3.} As a last example, let us consider a system consisting of water vapor and a solution containing arbitrary amounts of NaCl and KNO$_3$ in water.
+\begin{enumerate}
+\item \emph{Neglecting all dissociations.} There are five constituents; H$_2$O, NaCl, KNO$_3$, NaNO$_3$, and KCl; one reaction,
+\[
+\mathrm{NaCl + KNO_3 \reacts NaNO_3 + KCl};
+\]
+% Source PDF 472
+\origpage{450}%
+and one restricting equation,
+\[
+x_{\mathrm{NaNO_3}} = x_{\mathrm{KCl}}.
+\]
+Hence, the number of components $c' = 5 - 1 - 1 = 3$.
+\item \emph{Considering all reactions.} There are eleven constituents, which undergo these reactions:
+\wordeq{and}{\begin{aligned}[b]
+\mathrm{H_2O} &\reacts \mathrm{H^+ + OH^-},\\
+\mathrm{NaCl} &\reacts \mathrm{Na^+ + Cl^-},\\
+\mathrm{KNO_3} &\reacts \mathrm{K^+ + NO_3^-},\\
+\mathrm{NaNO_3} &\reacts \mathrm{Na^+ + NO_3^-},\\
+\mathrm{KCl} &\reacts \mathrm{K^+ + Cl^-}.
+\end{aligned}}
+It should be noticed that the reaction
+\[
+\mathrm{NaCl + KNO_3 \reacts NaNO_3 + KCl}
+\]
+is not independent of the preceding five reactions, but that its equation of reaction equilibrium may be obtained by adding the second and third reactions and subtracting the sum of the fourth and fifth reactions.
+
+\hspace*{1.5em}There are three restricting equations. The first equation,
+\[
+x_{\mathrm{Na^+}} + x_{\mathrm{NaNO_3}} = x_{\mathrm{Cl^-}} + x_{\mathrm{KCl}},
+\]
+expresses the fact that the amount of sodium lost by the NaCl (to form Na$^+$ and NaNO$_3$) is equal to the amount of chlorine lost by the NaCl (to form Cl$^-$ and KCl). The second equation,
+\[
+x_{\mathrm{K^+}} + x_{\mathrm{KCl}} = x_{\mathrm{NO_3^-}} + x_{\mathrm{NaNO_3}},
+\]
+expresses the corresponding fact concerning the loss of potassium and nitrate from KNO$_3$. The third equation is
+\[
+x_{\mathrm{H^+}} = x_{\mathrm{OH^-}}.
+\]
+(The dependent equation of electrical neutrality is obtained by adding these three equations.) Hence, $c' = 11 - 5 - 3 = 3$.
+
+\hspace*{1.5em}In the event that we start with arbitrary amounts of all five substances (H$_2$O, NaCl, KNO$_3$, NaNO$_3$, and KCl), there are still eleven constituents and five independent reactions, but only two restricting equations, namely,
+\[
+x_{\mathrm{Na^+}} + x_{\mathrm{K^+}} + x_{\mathrm{H^+}} = x_{\mathrm{Cl^-}} + x_{\mathrm{NO_3^-}} + x_{\mathrm{OH^-}},
+\]
+which expresses electrical neutrality, and
+\[
+x_{\mathrm{H^+}} = x_{\mathrm{OH^-}}.
+\]
+Hence, the number of components, $c' = 11 - 5 - 2 = 4$.
+\end{enumerate}
+\end{exampletext}
+
+\sect{Displacement of Equilibrium}
+
+Consider a heterogeneous system of $\varphi$ phases and $c$ constituents, four of which undergo the reaction
+% Source PDF 473
+\origpage{451}%
+\[
+\nu_1B_1 + \nu_2B_2 \reacts \nu_3B_3 + \nu_4B_4.
+\]
+Any infinitesimal process involving a change in temperature, pressure, and composition of the phases is accompanied by a change in the Gibbs function equal to
+\begin{multline*}
+\hspace*{3em}d\vect{G} = -\vect{S}\,dT + \vect{V}\,dP + \mu_1^{(1)}dn_1^1 + \cdots + \mu_c^{(1)}dn_c^{(1)}\\
+{} + \cdots + \mu_1^{(\varphi)}dn_1^{(\varphi)} + \cdots + \mu_c^{(\varphi)}dn_c^{(\varphi)}.\hspace*{3em}
+\end{multline*}
+In general, during such an infinitesimal change,\ednote{In the preceding equation, the superscript of $dn_1^1$ is printed without parentheses; read $dn_1^{(1)}$.} there is neither equilibrium among the phases nor equilibrium with regard to the chemical reaction. Complete chemical equilibrium would require both phase equilibrium and reaction equilibrium. \emph{Suppose we assume phase equilibrium only.} Then,
+\[
+\begin{array}{@{}l@{}}
+\mu_1^{(1)} = \mu_1^{(2)} = \cdots = \mu_1^{(\varphi)}\\[1.2ex]
+\mu_2^{(1)} = \mu_2^{(2)} = \cdots = \mu_2^{(\varphi)}\\[.6ex]
+\hbox to 9.5em{\dotfill}\\[1.2ex]
+\mu_c^{(1)} = \mu_c^{(2)} = \cdots = \mu_c^{(\varphi)},
+\end{array}
+\]
+and the change in the Gibbs function becomes
+\begin{multline*}
+\hspace*{2em}d\vect{G} = -\vect{S}\,dT + \vect{V}\,dP + \mu_1(dn_1^{(1)} + \cdots + dn_1^{(\varphi)})\\
+{} + \cdots + \mu_4(dn_4^{(1)} + \cdots + dn_4^{(\varphi)}) + \mu_5(dn_5^{(1)} + \cdots + dn_5^{(\varphi)})\\
+{} + \cdots + \mu_c(dn_c^{(1)} + \cdots + dn_c^{(\varphi)}).\hspace*{2em}
+\end{multline*}
+\wordeq{But,}{\begin{array}[t]{@{}l@{}}
+dn_1^{(1)} + \cdots + dn_1^{(\varphi)} = -(n_0 + n_0')\nu_1\,d\epsilon\\[1.2ex]
+dn_2^{(1)} + \cdots + dn_2^{(\varphi)} = -(n_0 + n_0')\nu_2\,d\epsilon\\[1.2ex]
+dn_3^{(1)} + \cdots + dn_3^{(\varphi)} = +(n_0 + n_0')\nu_3\,d\epsilon\\[1.2ex]
+dn_4^{(1)} + \cdots + dn_4^{(\varphi)} = +(n_0 + n_0')\nu_4\,d\epsilon\\[1.2ex]
+dn_5^{(1)} + \cdots + dn_5^{(\varphi)} = 0\\[.6ex]
+\hbox to 9.5em{\dotfill}\\[1.2ex]
+dn_c^{(1)} + \cdots + dn_c^{(\varphi)} = 0.
+\end{array}}
+Therefore, the change in the Gibbs function during an infinitesimal process in which there is phase equilibrium, but not reaction equilibrium, is given by
+\[
+d\vect{G} = -\vect{S}\,dT + \vect{V}\,dP + (n_0 + n_0')(\nu_3\mu_3 + \nu_4\mu_4 - \nu_1\mu_1 - \nu_2\mu_2)\,d\epsilon.
+\]
+Since, under these circumstances, $\vect{G}$ is a function of $T$, $P$, and $\epsilon$, it follows that
+% Source PDF 474
+\origpage{452}%
+\[
+\pdc{\vect{G}}{T}{P,\epsilon} = -\vect{S},
+\]
+\[
+\pdc{\vect{G}}{P}{T,\epsilon} = \vect{V},
+\]
+\wordeq{and}{\pdc{\vect{G}}{\epsilon}{T,P} = (n_0 + n_0')(\nu_3\mu_3 + \nu_4\mu_4 - \nu_1\mu_1 - \nu_2\mu_2).}
+
+When reaction equilibrium exists at temperature $T$ and pressure $P$, we must have $(\partial\vect{G}/\partial\epsilon)_{T,P} = 0$ at $\epsilon = \epsilon_e$. If we go to a slightly different equilibrium state at temperature $T + dT$ and pressure $P + dP$, then the new degree of reaction will be $\epsilon_e + d\epsilon_e$ and the change in $(\partial\vect{G}/\partial\epsilon)_{T,P}$ during this process is zero. Therefore,
+\[
+d\pdc{\vect{G}}{\epsilon}{T,P} = 0.
+\]
+But,
+\begin{align*}
+d\pdc{\vect{G}}{\epsilon}{T,P} &= \left(\frac{\partial^2\vect{G}}{\partial T\,\partial\epsilon}\right)_{\!P,T,\epsilon} dT + \left(\frac{\partial^2\vect{G}}{\partial P\,\partial\epsilon}\right)_{\!T,P,\epsilon} dP + \left(\frac{\partial^2\vect{G}}{\partial\epsilon^2}\right)_{\!T,P} d\epsilon = 0\\
+&= \frac{\partial}{\partial\epsilon}\left[\pdc{\vect{G}}{T}{P,\epsilon}\right]_{T,P} dT + \frac{\partial}{\partial\epsilon}\left[\pdc{\vect{G}}{P}{T,\epsilon}\right]_{T,P} dP + \left(\frac{\partial^2\vect{G}}{\partial\epsilon^2}\right)_{\!T,P} d\epsilon = 0\\
+&= -\pdc{\vect{S}}{\epsilon}{T,P} dT + \pdc{\vect{V}}{\epsilon}{T,P} dP + \left(\frac{\partial^2\vect{G}}{\partial\epsilon^2}\right)_{\!T,P} d\epsilon = 0.
+\end{align*}
+Solving for $d\epsilon = d\epsilon_e$, we get
+\begin{equation}
+d\epsilon_e = \frac{(\partial\vect{S}/\partial\epsilon)_{T,P}}{(\partial^2\vect{G}/\partial\epsilon^2)_{T,P}}\,dT - \frac{(\partial\vect{V}/\partial\epsilon)_{T,P}}{(\partial^2\vect{G}/\partial\epsilon^2)_{T,P}}\,dP.
+\eqn{17.10}
+\end{equation}
+Recognizing that, at thermodynamic equilibrium, $\dbar\vect{Q} = T\,d\vect{S}$, or
+\begin{equation}
+\left(\frac{\dbar\vect{Q}}{d\epsilon}\right)_{\!T,P} = T\pdc{\vect{S}}{\epsilon}{T,P},
+\eqn{17.11}
+\end{equation}
+\wordeqn{we get}{17.12}{\pdc{\epsilon_e}{T}{P} = \frac{(\dbar\vect{Q}/d\epsilon)_{T,P}}{T(\partial^2\vect{G}/\partial\epsilon^2)_{T,P}}}
+\begin{equation}
+\pdc{\epsilon_e}{P}{T} = -\frac{(\partial\vect{V}/\partial\epsilon)_{T,P}}{(\partial^2\vect{G}/\partial\epsilon^2)_{T,P}}.
+\eqn{17.13}
+\end{equation}
+
+Since $\vect{G}$ is a minimum at thermodynamic equilibrium, $(\partial^2\vect{G}/\partial\epsilon^2)_{T,P}$ is positive. Equation~\er{17.12} states, therefore, that an increase of temperature at constant pressure always causes a reaction to proceed in the direction in which heat is absorbed at constant $T$ and $P$; whereas, from Eq.~\er{17.13}, we see
+% Source PDF 475
+\origpage{453}%
+that an increase of pressure at constant temperature causes a reaction to proceed in the direction in which the volume decreases at constant $T$ and $P$.
+
+\problems
+
+\begin{problem}{17.1}
+All the lettered points in Fig.~\fr{P17-1} lie in one plane. The line \emph{CD} separates the plane into two regions: on the left, a wave has the speed $w$; and on the right, the speed $w'$. Show by the method of Lagrangian multipliers that the time for the wave to travel the path \emph{APB} is a minimum when $w/w' = \sin\phi/\sin\phi'$.
+\end{problem}
+\begin{figure}[tp]
+  \begin{minipage}[b]{.5\linewidth}\input{figures/fig17-P1}\end{minipage}\hfill
+  \begin{minipage}[b]{.45\linewidth}
+    \figcaption{P17-1}{}
+  \end{minipage}
+\end{figure}
+
+\begin{problem}{17.2}
+A hot metal of mass $m$, specific heat $c_P$, and temperature $T_i$ is immersed in a cooler liquid of mass $m'$, specific heat $c_P'$, and temperature $T_i'$. The entire system is thermally insulated. If the final temperature of the metal is $T_f$ and that of the liquid is $T_f'$, then show by the method of Lagrangian multipliers that the condition for the entropy change of the universe to be a maximum is that $T_f = T_f'$.
+\end{problem}
+
+\begin{problem}{17.3}
+Consider a homogeneous mixture of four ideal gases capable of undergoing the reaction
+\[
+\nu_1B_1 + \nu_2B_2 \reacts \nu_3B_3 + \nu_4B_4.
+\]
+How many components are there if one starts with:
+\begin{parts}
+\item Arbitrary amounts of $B_1$ and $B_2$ only.
+\item Arbitrary amounts of all four gases.
+\item $\nu_1$ moles of $B_1$ and $\nu_2$ moles of $B_2$ only.
+\end{parts}
+\end{problem}
+
+\begin{problem}{17.4}
+Consider a system composed of a solid phase of calcium carbonate (CaCO$_3$); a solid phase of calcium oxide (CaO); and a gaseous phase consisting of a mixture of CO$_2$, CaCo$_3$ vapor, and CaO vapor; all three constituents being present initially in arbitrary amounts. These are the substances that are present in a limekiln, where the reaction
+% Source PDF 476
+\origpage{454}%
+\[
+\mathrm{CaCO_3 \reacts CaO + CO_2}
+\]
+occurs.
+\begin{parts}
+\item How many components are there, and what is the variance?
+\item Assuming the gaseous phase to be a mixture of ideal gases, show that
+\[
+\frac{p_{\mathrm{CaO}}p_{\mathrm{CO_2}}}{p_{\mathrm{CaCO_3}}} = K.
+\]
+\item If solid CaCO$_3$ is introduced into an evacuated chamber, how many components are there, and what is the variance?
+\end{parts}
+\end{problem}
+
+\begin{problem}{17.5}
+Solid ammonium hydrosulphide (NH$_4$HS) is mixed with arbitrary amounts of gaseous NH$_3$ and H$_2$S, forming a three-constituent system of two phases, undergoing the reaction
+\[
+\mathrm{NH_4HS \reacts NH_3 + H_2S}.
+\]
+\begin{parts}
+\item How many components are there, and what is the variance?
+\item Assuming that the gaseous phase is a mixture of ideal gases, show that
+\[
+\frac{p_{\mathrm{NH_3}}p_{\mathrm{H_2S}}}{p_{\mathrm{NH_4HS}}} = K.
+\]
+\item If solid NH$_4$HS is placed in an evacuated chamber, how many components are there, and what is the variance?
+\end{parts}
+\end{problem}
+
+\begin{problem}{17.6}
+How many components are there in a system composed of arbitrary amounts of water, sodium chloride, and barium chloride?
+\end{problem}
+
+\begin{problem}{17.7}
+At high temperature, the following reactions take place:
+\wordeq{and}{\begin{aligned}[b]
+\mathrm{C + CO_2} &\reacts \mathrm{2CO},\\
+\mathrm{CO_2 + H_2} &\reacts \mathrm{CO + H_2O}.
+\end{aligned}}
+How many components are there if we start with:
+\begin{parts}
+\item Arbitrary amounts of C, CO$_2$, and H$_2$?
+\item Arbitrary amounts of C, CO$_2$, H$_2$, CO, and H$_2$O?
+\end{parts}
+\end{problem}
+
+\begin{problem}{17.8}
+Consider a system consisting of a pure liquid phase in equilibrium with a gaseous phase, composed of a mixture of the vapor of the liquid and an inert gas that is insoluble in the liquid. Suppose that the inert gas (sometimes called the \emph{foreign gas}) can flow into or out of the gaseous phase, so that the total pressure can be varied at will.
+\begin{parts}
+\item How many components are there, and what is the variance?
+\item Assuming the gaseous phase to be a mixture of ideal gases, show that
+\[
+g'' = RT(\phi + \ln p),
+\]
+where $g''$ is the molar Gibbs function of the liquid, and $\phi$ and $p$ refer to the vapor.
+\item Suppose that a little more foreign gas is added, thus increasing the pressure from $P$ to $P + dP$, at constant temperature. Show that
+\[
+v''dP = RT\,\frac{dp}{p},
+\]
+% Source PDF 477
+\origpage{455}%
+where $v''$ is the molar volume of the liquid, which is practically constant.
+\item Integrating at constant temperature from an initial state, where there is no foreign gas, to a final state, where the total pressure is $P$ and the partial vapor pressure is $p$, show that
+\[
+\ln\frac{p}{P_0} = \frac{v''}{RT}(P - P_0) \qquad \text{(Gibbs' equation),}
+\]
+where $P_0$ is the vapor pressure when no foreign gas is present.
+\item In the case of water at 0\degC, at which $P_0 = 4.58\unit{mm\,Hg}$, show that, when there is sufficient air above the water to make the total pressure equal to 10\,atm, $p = 4.62\unit{mm\,Hg}$.
+\end{parts}
+\end{problem}
+
+\begin{problem}{17.9}
+The Gibbs function $G$ of a liquid phase consisting of a solvent and very small amounts of several solutes is
+\[
+G = \mu_0n_0 + \mu_1n_1 + \mu_2n_2 + \cdots,
+\]
+where the subscript zero refers to the solvent, and
+\[
+\mu_j = g_j + RT\ln x_j.
+\]
+\begin{parts}
+\item Using the relation $V = (\partial G/\partial P)_T$, show that
+\[
+V = \sum n_jv_j.
+\]
+\item Using the relation $H = G - T(\partial G/\partial T)_P$, show that
+\[
+H = \sum n_jh_j,
+\]
+which means that there is no heat of dilution.
+\end{parts}
+\end{problem}
+
+\begin{problem}{17.10}
+A very small amount of sugar is dissolved in water, and the solution is in equilibrium with pure water vapor.
+\begin{parts}
+\item Show that the equation of phase equilibrium is
+\[
+g''' = g'' + RT\ln\,(1 - x),
+\]
+where $g'''$ is the molar Gibbs function of water vapor, $g''$ is the molar Gibbs function of pure liquid water, and $x$ is the mole fraction of the sugar in solution.
+\item For an infinitesimal change in $x$ at constant temperature, show that
+\[
+(v''' - v'')\,dP = RT\,d\,\ln\,(1 - x).
+\]
+\item Assuming the vapor to behave like an ideal gas and regarding $v''$ as constant, integrate the preceding equation at constant temperature from an initial state $x = 0$, $P = P_0$, to a final state $x = x$, $P = P_x$, and derive
+\[
+\ln\frac{P_x}{P_0} = \ln\,(1 - x) + \frac{v''}{RT}(P_x - P_0),
+\]
+where $P_0$ is the vapor pressure of the pure liquid and $P_x$ is the vapor pressure of the dilute solution.
+% Source PDF 478
+\item
+\origpage{456}Justify neglecting the last term on the right, and show that
+\[
+P_x = P_0(1 - x) \qquad \text{(Raoult's law),}
+\]
+\wordeq{or}{\frac{P_0 - P_x}{P_0} = x.}
+\end{parts}
+\end{problem}
+
+\begin{figure}[tp]
+  \centering
+  \input{figures/fig17-P2}
+  \figcaption{P17-2}{}
+\end{figure}
+\begin{problem}{17.11}
+Consider the system of Prob.~\probr{17.10}, and let $x$ stand for the mole fraction of the sugar.
+\begin{parts}
+\item For an infinitesimal change in $x$ at constant pressure, show that
+\[
+-s'''\,dT = -s''\,dT + R\,\ln\,(1 - x)\,dT + RT\,d\,\ln\,(1 - x).
+\]
+\item Substituting for $R\,\ln\,(1 - x)$ the value obtained from the equation of phase equilibrium, show that the equation in part~(\emph{a}) reduces to
+\[
+0 = \frac{h''' - h''}{T}\,dT + RT\,d\,\ln\,(1 - x).
+\]
+\item Taking into account that $x \ll 1$ and calling $h''' - h''$ the latent heat of vaporization $l_V$, show that the elevation of the boiling point is
+\[
+\Delta T = \frac{RT^2}{l_V}\,x.
+\]
+\end{parts}
+\end{problem}
+
+\begin{problem}{17.12}
+A very small amount of sugar is dissolved in water, and the solution is in equilibrium with pure ice. The equation of phase equilibrium is
+\[
+g' = g'' + RT\,\ln\,(1 - x),
+\]
+where $g'$ is the molar Gibbs function of pure ice, $g''$ is the molar Gibbs function of pure water, and $x$ is the mole fraction of sugar in solution.
+\begin{parts}
+\item For an infinitesimal change in $x$ at constant pressure, show that
+\[
+-s'\,dT = -s''\,dT + R\,\ln\,(1 - x)\,dT + RT\,d\,\ln\,(1 - x).
+\]
+\item Substituting for $R\,\ln\,(1 - x)$ the value obtained from the equation of phase equilibrium, show that the equation in part~(\emph{a}) reduces to
+\[
+\frac{h'' - h'}{T}\,dT = RT\,d\ln\,(1 - x).
+\]
+\item Taking into account that $x \ll 1$ and calling $h'' - h'$ the latent heat of fusion $l_F$, show that the depression of the freezing point is
+\[
+\Delta T = -\frac{RT^2}{l_F}\,x.
+\]
+\end{parts}
+\end{problem}
+
+\begin{problem}{17.13}
+In the osmotic pressure apparatus depicted in Fig.~\fr{P17-2}, let the pressure of the pure solvent be $P_0$ and that of the dilute solution be $P$, the temperature being $T$ throughout the system. The molar Gibbs function of the pure solvent is $g''$.
+\begin{parts}
+\item Show that, at equilibrium,
+\[
+g''(T, P_0) = g''(T, P) + RT\,\ln\,(1 - x),
+\]
+where $x$ is the mole-fraction of the solute.
+\item For an infinitesimal change of $x$ at constant $T$, show that
+\[
+0 = v''\,dP + RT\,d\,\ln\,(1 - x).
+\]
+% Source PDF 479
+\item
+\origpage{457}Integrating $P$ from $P_0$ to $P$, and $x$ from 0 to $x$, show that
+\[
+\Pi v'' = xRT,
+\]
+where $\Pi = P - P_0$. Compare this equation with the ideal-gas law.
+\end{parts}
+\end{problem}

@@ -1,0 +1,33 @@
+% Figure 14-21 (scan page 405): Debye Theta_0 against molar volume for solid 4He and 3He; every point read off the scan
+\begin{tikzpicture}[scan]
+\draw[thinline] (159.3,359.4) -- (159.3,522.5) (236.4,359.4) -- (236.4,522.5) (299.9,359.4) -- (299.9,522.5);
+\draw[thinline] (95.7,368.8) -- (306.5,368.8) (95.7,394.5) -- (306.5,394.5) (95.7,420.1) -- (306.5,420.1) (95.7,445.7) -- (306.5,445.7) (95.7,471.3) -- (306.5,471.3) (95.7,496.9) -- (306.5,496.9);
+\foreach \y in {382.1,407.8,433.5,459,484.6,510.7} \draw[thinline] (95.7,\y) -- +(4,0);
+\node[lab,anchor=base west,fill=white,draw=white,line width=2pt,outer sep=0pt] at (154.3,420.2) {$^3$He\,(hcp)};
+\node[lab,anchor=base west,fill=white,draw=white,line width=2pt,outer sep=0pt] at (111.6,437.1) {$^4$He\,(hcp)};
+\node[lab,anchor=base west,fill=white,draw=white,line width=2pt,outer sep=0pt] at (276.2,492.3) {$^3$He\,(bcc)};
+\draw[axis] (95.7,522.5) -- (95.7,350.8); \draw[axis] (95.7,522.5) -- (317,522.5);
+\foreach \p in {(120,393.53)} \draw[fill=white,line width=.55pt] \p ++(0,-1.7) -- ++(1.48,2.55) -- ++(-2.95,0) -- cycle;
+\draw[curve] (126.55,376.02) .. controls (131.34,388.39) and (137.92,400.01) .. (145.53,410.90) .. controls (153.15,421.79) and (161.80,431.96) .. (171.52,440.94) .. controls (181.24,449.93) and (192.03,457.73) .. (203.53,464.28) .. controls (215.03,470.83) and (227.25,476.12) .. (239.98,479.85);
+\draw[curve] (108.44,363.50) .. controls (112.72,375.93) and (117.97,387.88) .. (124.17,399.37) .. controls (130.37,410.87) and (137.51,421.92) .. (145.86,431.93) .. controls (154.20,441.94) and (163.75,450.91) .. (175.09,457.72);
+\draw[curve] (178.79,459.70) .. controls (190.28,467.72) and (202.77,473.99) .. (215.69,479.22) .. controls (228.62,484.45) and (241.97,488.64) .. (255.47,492.22) .. controls (268.97,495.80) and (282.62,498.76) .. (296.42,500.91);
+% filled and hollow circles, triangles, squares: read off the scan
+\foreach \p in {(120.5,397.5),(130.8,405.1),(139.9,413),(160.2,431.8),(176.1,445.6),(192.8,459.9),(222.4,471.4),(229.7,475.5),(232.6,474.7),(231.7,477.6)} \draw[fill=white,line width=.55pt] \p circle[radius=1.5];
+\foreach \p in {(128.1,380.2),(138.3,397),(140.8,402.1),(148.7,413.2),(159.2,427.6),(168,437.2),(181.3,449.4),(183.5,450.9),(185.7,452.3)} \node[dot,minimum size=1.5mm] at \p {};
+\foreach \p in {(117.7,382.27),(123.4,392.47),(153.2,435.27),(175,458.67)} \draw[fill=white,line width=.55pt] \p ++(0,1.7) -- ++(1.48,-2.55) -- ++(-2.95,0) -- cycle;
+\foreach \p in {(106.3,366.53),(122.8,399.63),(157.4,445.93),(176.3,457.33)} \draw[fill=black,line width=.55pt] \p ++(0,-1.83) -- ++(1.57,2.75) -- ++(-3.15,0) -- cycle;
+\foreach \p in {(123.6,407.33),(131.2,418.53),(141.3,424.43),(153.2,438.83),(159.2,447.23),(160.8,448.13),(181.4,463.93),(205.9,477.53),(230.4,483.93),(249.9,491.63)} \draw[fill=white,line width=.55pt] \p ++(0,-1.7) -- ++(1.48,2.55) -- ++(-2.95,0) -- cycle;
+\foreach \p in {(233.9,485.7),(241.5,487.9),(244.4,487.9),(256.6,491.7),(267,494.5),(282.6,498.4),(292.9,499.8)} \draw[fill=white,line width=.55pt] \p +(-1.35,-1.35) rectangle +(1.35,1.35);
+\node[lab,anchor=base east] at (91.8,371.6) {120};
+\node[lab,anchor=base east] at (91.8,397.7) {100};
+\node[lab,anchor=base east] at (91.8,423.1) {80};
+\node[lab,anchor=base east] at (91.8,448.4) {60};
+\node[lab,anchor=base east] at (91.8,474.4) {40};
+\node[lab,anchor=base east] at (91.8,500.2) {20};
+\node[lab,anchor=base] at (95.6,531) {10};
+\node[lab,anchor=base] at (159.6,531) {15};
+\node[lab,anchor=base] at (236.8,531) {20};
+\node[lab,anchor=base] at (299.3,531) {25};
+\node[lab,anchor=base west] at (85.9,345) {$\Theta_0$, K};
+\node[lab,anchor=base west] at (179.8,541.2) {$v$, cm$^3$/mol};
+\end{tikzpicture}

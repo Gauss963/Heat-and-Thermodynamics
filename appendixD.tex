@@ -1,0 +1,34 @@
+% Appendix D (book pages 464--465, source PDF 486--487)
+% Source PDF 486
+\chapter{Riemann Zeta Functions}\label{app:D}
+\origpage{464}%
+
+\begin{gather}
+  \sum_{n=1}^\infty \frac{(-1)^{n-1}}{n^2} = \frac{\pi^2}{12}, \aeqn{D}{1}\\
+  \zeta(2) = \sum_{n=1}^\infty \frac{1}{n^2} = \frac{\pi^2}{6}, \aeqn{D}{2}\\
+  \zeta(4) = \sum_{n=1}^\infty \frac{1}{n^4} = \frac{\pi^4}{90}. \aeqn{D}{3}
+\end{gather}
+To obtain Eqs.~\aer{D}{1} and \aer{D}{2}, expand the function
+\[f(x) = x^2 \qquad (-\pi \le x \le \pi)\]
+in a Fourier series:
+\begin{align*}
+  f(x) &= \sum_{n=0}^\infty a_n\cos nx,\\
+  a_0 &= \frac{1}{\pi}\int_0^\pi x^2\,dx = \frac{\pi^2}{3},\\
+  a_n &= \frac{2}{\pi}\int_0^\pi x^2\cos nx\,dx = (-1)^n\frac{4}{n^2}.
+\end{align*}
+\wordeq{Hence,}{x^2 = \frac{\pi^2}{3} + 4\sum_{n=1}^\infty \frac{(-1)^n}{n^2}\cos nx.}
+Setting $x = 0$ gives Eq.~\aer{D}{1}, and setting $x = \pi$ gives Eq.~\aer{D}{2}.
+
+To obtain Eq.~\aer{D}{3}, expand
+\[f(x) = x^4 \qquad (-\pi \le x \le \pi)\]
+% Source PDF 487
+\origpage{465}%
+in a Fourier series:\ednote{The minus sign before the first term of $a_n$ is a misprint; integration gives $a_n = (-1)^n\,8\pi^2/n^2 - (-1)^n\,48/n^4$, as used in the line after it.}
+\begin{align*}
+  a_0 &= \frac{1}{\pi}\int_0^\pi x^4\,dx = \frac{\pi^4}{5},\\
+  a_n &= \frac{2}{\pi}\int_0^\pi x^4\cos nx\,dx = -(-1)^n\frac{8\pi^2}{n^2} - (-1)^n\frac{48}{n^4}.
+\end{align*}
+\wordeq{Hence,}{x^4 = \frac{\pi^4}{5} + 8\pi^2\sum_{n=1}^\infty \frac{(-1)^n}{n^2}\cos nx - 48\sum_{n=1}^\infty \frac{(-1)^n}{n^4}\cos nx.}
+Setting $x = \pi$ gives
+\[\pi^4 = \frac{\pi^4}{5} + 8\pi^2\sum_{n=1}^\infty \frac{1}{n^2} - 48\sum_{n=1}^\infty \frac{1}{n^4}.\]
+Substituting Eq.~\aer{D}{2} and solving for $\displaystyle\sum_{n=1}^\infty \frac{1}{n^4}$ gives Eq.~\aer{D}{3}.

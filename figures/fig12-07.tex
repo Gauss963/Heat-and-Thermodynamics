@@ -1,0 +1,32 @@
+% Fig. 12-7: path of the atomic beam from the oven O through the slits F and C to the detector D
+\begin{tikzpicture}[scan,wall/.style={line width=.9pt,line cap=butt}]
+\draw[wall] (33.9,442.6) rectangle (358.9,564.9);
+\draw[wall] (77.1,442.6) -- (77.1,509.2) -- (63.9,509.2) (63.9,516.4) -- (77.1,516.4) -- (77.1,551.8) (77.1,560.2) -- (77.1,564.9);
+\draw[wall] (55.2,510) -- (55.2,491.4) -- (40.6,491.4) -- (40.6,533.5) -- (55.2,533.5) -- (55.2,516.2);
+\foreach \x in {99.8,218.9} \draw[wall] (\x,483.2) -- (\x,510.3) (\x,515.3) -- (\x,542.2);
+\draw[wall] (338.2,483.2) -- (338.2,533.2);
+\draw[dashes] (55.2,512.8) -- (358.9,512.8);
+\draw[dashes] (99.8,512.8) -- (160.2,493.8);
+\draw[thinline] (99.8,512.8) ++(0:52.2) arc[start angle=0,end angle=17.46,x radius=52.2,y radius=-52.2];
+\draw[line width=1.5pt] (99.8,512.8) .. controls (118.88,506.8) and (164.89,502.41) .. (218.9,512.8) .. controls (257.29,520.18) and (296.58,526.5) .. (333.9,538.6);
+\draw[line width=.9pt] (338.2,540) circle[radius=4.4];
+\fill (338.2,540) circle[radius=1.1];
+\draw[thinline] (344.6,540) -- (356.6,540) (55.2,537.9) -- (55.2,561.2);
+\foreach \x in {99.8,218.9} \draw[thinline] (\x,548) -- (\x,561.2);
+\draw[thinline] (338.2,548) -- (338.2,561.2);
+\draw[thinline,{Latex[length=2mm,width=1.6mm]}-{Latex[length=2mm,width=1.6mm]}] (348.5,512.8) -- (348.5,540);
+\foreach \a/\b/\c/\d in {55.2/66.6/87.6/99.8, 99.8/147/166.6/218.9, 218.9/267.2/286.9/338.2} {
+  \draw[pointer] (\b,556) -- (\a,556);
+  \draw[pointer] (\c,556) -- (\d,556);}
+\node[lab] at (77.1,556) {0.1\,m};
+\node[lab] at (156.8,556) {1\,m};
+\node[lab] at (277,556) {1\,m};
+\node[lab] at (54.9,457.6) {Oven\\ chamber};
+\node[lab] at (218.6,453.2) {Beam chamber};
+\node[lab] at (47.6,486.2) {$O$};
+\node[lab] at (100.4,476.9) {$F$};
+\node[lab] at (219.3,476.9) {$C$};
+\node[lab] at (338.4,476.9) {$D$};
+\node[lab] at (156.6,500.6) {$\theta$};
+\node[lab,anchor=west] at (350.2,526.6) {$s$};
+\end{tikzpicture}
