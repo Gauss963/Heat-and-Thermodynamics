@@ -1,0 +1,28 @@
+% Fig. P6-1: Joule ideal-gas cycle
+\begin{tikzpicture}[scan]
+% the arrow on the curve 1-2 points from 2 to 1, as printed
+\draw[axis] (62.2,416.3) -- (62.2,257.3);
+\draw[axis] (62.2,416.3) -- (212.3,416.3);
+\draw[dashes] (62.2,318.2) -- (71.2,318.2);
+\draw[curve] (133.7,318.2) .. controls (143.71,349.77) and (164.27,378.38) .. (190,392.5);
+\draw[curve] (71.2,318.2) .. controls (76.44,349.36) and (93.39,377.76) .. (119.7,392.5);
+\draw[curve] (71.2,318.2) -- (133.7,318.2);
+\draw[curve] (62.2,392.5) -- (190,392.5);
+\draw[-{Latex[length=2.5mm,width=2.2mm]}] (151.49,355.5) -- (153.15,357.99);
+\draw[-{Latex[length=2.5mm,width=2.2mm]}] (84.3,355.99) -- (85.77,358.6);
+\draw[-{Latex[length=2.5mm,width=2.2mm]}] (104,318.2) -- (107,318.2);
+\draw[-{Latex[length=2.5mm,width=2.2mm]}] (79.8,392.5) -- (82.8,392.5);
+\draw[-{Latex[length=2.5mm,width=2.2mm]}] (99.6,392.5) -- (96.6,392.5);
+\draw[-{Latex[length=2.5mm,width=2.2mm]}] (153,392.5) -- (150,392.5);
+\foreach \p in {(62.2,392.5),(119.7,392.5),(71.2,318.2),(133.7,318.2),(190,392.5)} \node[dot] at \p {};
+\node[lab] at (54.6,318.6) {$P_2$};
+\node[lab] at (54.8,392.2) {$P_1$};
+\node[lab] at (71.4,311.8) {2};
+\node[lab] at (133.7,311.8) {3};
+\node[lab] at (119.7,399.8) {1};
+\node[lab] at (192.5,399.8) {4};
+\node[lab] at (134.5,427.6) {Volume $V$};
+\node[lab,anchor=east] at (56.5,260.5) {Pressure $P$};
+\node[lab,rotate=-57] at (94,353.6) {Adiabatic};
+\node[lab,rotate=-54] at (161,353.6) {Adiabatic};
+\end{tikzpicture}

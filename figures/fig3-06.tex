@@ -1,0 +1,12 @@
+\begin{tikzpicture}[scan]
+\filldraw[fill=gray!24] (93.8,561.6) rectangle (155.9,577.3);
+\draw[line width=.9pt] (91,561.6) -- (159.1,561.6) (91,577.3) -- (159.1,577.3);
+\draw (38.6,566.1) -- (38.6,544.2) -- (125.4,544.2) -- (125.4,561.6) (125.4,577.3) -- (125.4,595.3) -- (38.6,595.3) -- (38.6,573.4);
+\foreach \y in {566.1,571} \draw[line width=.8pt,line cap=butt] (32.3,\y) -- (44.9,\y);
+\foreach \y in {568.5,573.4} \draw[line width=1.1pt,line cap=butt] (35.4,\y) -- (41.8,\y);
+\node[lab] at (45.5,560.6) {$+$}; \node[lab] at (45,578.3) {$-$};
+\node[lab] at (25.4,569.6) {$\emf$};
+% brace
+\draw[line width=.7pt] (162.8,561) .. controls (166,561.6) and (162.6,568.9) .. (165.4,569.3) .. controls (162.6,569.7) and (166,577) .. (162.8,577.6);
+\node[lab] at (169,569.3) {$l$};
+\end{tikzpicture}

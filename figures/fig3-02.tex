@@ -1,0 +1,23 @@
+\begin{tikzpicture}[scan]
+% curves I and II are the same in the three parts
+\fill[gray!24] (45.20,440.00) .. controls (62.48,440.74) and (88.26,465.70) .. (102.60,514.30) -- (102.6,534.1) -- (45.2,534.1) -- cycle;
+\fill[gray!24] (150.90,440.00) .. controls (156.57,455.34) and (174.78,513.81) .. (208.30,514.30) -- (208.3,534.1) -- (150.9,534.1) -- cycle;
+\fill[gray!24] (256.70,440.00) .. controls (273.98,440.74) and (299.76,465.70) .. (314.10,514.30)  .. controls (280.58,513.81) and (262.37,455.34) .. (256.70,440.00) -- cycle;
+\foreach \x in {34.3,140,245.8} { \draw[axis] (\x,534.1) -- (\x,420.7); \draw[axis] (\x,534.1) -- +(85.6,0); }
+\foreach \x in {45.2,150.9,256.7} { \draw[dashes] (\x,440) -- (\x,534.1); \draw[dashes] (\x+57.4,514.3) -- (\x+57.4,534.1); }
+\draw[curve] (45.20,440.00) .. controls (62.48,440.74) and (88.26,465.70) .. (102.60,514.30);
+\draw[curve] (150.90,440.00) .. controls (156.57,455.34) and (174.78,513.81) .. (208.30,514.30);
+\draw[curve] (256.70,440.00) .. controls (273.98,440.74) and (299.76,465.70) .. (314.10,514.30);
+\draw[curve] (256.70,440.00) .. controls (262.37,455.34) and (280.58,513.81) .. (314.10,514.30);
+\draw[curve,-{Latex[length=2.3mm,width=2.1mm]}] (78.55,463.35) -- (82.41,469.19);
+\draw[curve,-{Latex[length=2.3mm,width=2.1mm]}] (176.27,494.15) -- (172.49,488.26);
+\draw[curve,-{Latex[length=2.3mm,width=2.1mm]}] (290.69,464.22) -- (294.49,470.09);
+\foreach \x in {0,105.7,211.5} { \node[lab] at (27.7+\x,423.2) {$P$}; \node[lab] at (116.5+\x,542.5) {$V$}; }
+\foreach \x in {0,105.7} { \node[lab] at (41,440) {$i$}; \node[lab] at (41+105.7,440) {$i$}; \node[lab] at (107.5+\x,514) {$f$}; }
+\node[lab] at (90.2,469.5) {I}; \node[lab] at (170.8,469.3) {II};
+\node[lab] at (288.6,451.2) {I}; \node[lab] at (269.5,487.8) {II};
+\node[lab,font=\fontsize{9}{11}\selectfont] at (71,511) {$-\!\int_{V_i}^{V_f}\!P\,dV$};
+\node[lab,font=\fontsize{8}{10}\selectfont] at (168.2,513) {$-\!\int_{V_f}^{V_i}\!P\mkern2mu dV$};
+\node[lab,font=\fontsize{8}{10}\selectfont] at (288.8,484) {$\oint\mkern-4mu P\mkern2mu dV$};
+\node[lab] at (73.7,548.8) {(\textit{a})}; \node[lab] at (180,548.8) {(\textit{b})}; \node[lab] at (285.6,548.8) {(\textit{c})};
+\end{tikzpicture}

@@ -1,0 +1,1068 @@
+% Chapter 5 (book pages 106--139, source PDF 128--161)
+% Source PDF 128
+\chapter{Ideal Gas}\label{ch:5}
+\origpage{106}%
+
+\sect{Equation of State of a Gas}
+
+It was emphasized in Chap.~\chr{1} that a gas is the best-behaved thermometric substance because of the fact that the ratio of the pressure $P$ of a gas at any temperature to the pressure $P_{\TP}$ of the same gas at the triple point, as both $P$ and $P_{\TP}$ approach zero, approaches a value independent of the nature of the gas. The limiting value of this ratio, multiplied by 273.16\,K, was defined to be the ideal-gas temperature $T$ of the system at whose temperature the gas exerts the pressure $P$. The reason for this regular behavior may be found by investigating the way in which the product $PV$ of a gas depends on $P$.
+
+Suppose that the pressure $P$ and the volume $V$ of $n$ moles of gas held at any constant temperature are measured over a wide range of values of the pressure, and the product $Pv$, where the molar volume $v = V/n$, is plotted as a function of $P$. Experiments of this sort were first performed by Amagat in France in 1870 and later by Holborn and Otto in Berlin and by Kamerlingh-Onnes and Keesom in Leiden. The relation between $Pv$ and $P$ may be expressed for a real gas by means of a power series (or \emph{virial expansion}) of the form
+\begin{equation}
+Pv = A(\mathit{1} + BP + CP^2 + \cdots),
+\eqn{5.1}
+\end{equation}
+where $A$, $B$, $C$, etc., are called \emph{virial coefficients} ($A$ being the first virial coefficient, $B$ the second, etc.) and depend on the temperature and on the nature of the gas. In the pressure range from 0 to about 40 standard atmospheres, the relation between $Pv$ and $P$ is practically linear, so that only the first two terms in the expansion are significant. In general, the greater the pressure range, the larger the number of terms in the virial expansion.
+
+% Source PDF 129
+\origpage{107}%
+The remarkable property of gases that makes them so valuable in thermometry is displayed in Fig.~\fr{5-1}, where the product $Pv$ is plotted against $P$ for four different gases, all at the temperature of boiling water in the top graph, all at the triple point of water in the middle graph, and all at the temperature of solid CO$_2$ in the bottom graph. In each case, it is seen that, as the pressure approaches zero, the product $Pv$ approaches the same value for all gases at the same temperature. It follows from this that the \emph{first virial coefficient $A$ is independent of the nature of the gas and depends only on temperature}. Thus,
+\begin{figure}[tp]
+  \centering
+  \input{figures/fig5-01}
+  \figcaption{5-1}{A fundamental property of gases is that $\lim\,(Pv)_T$ is independent of the species of chemical and depends only on the temperature of the gas.}
+\end{figure}
+\begin{equation}
+\lim_{P\to 0}(Pv) = \mathrm{A} = \begin{cases}
+\text{ function of temperature only,}\\
+\text{ independent of gas.}
+\end{cases}
+\eqn{5.2}
+\end{equation}
+The ideal-gas temperature $T$ is defined in Eq.~\er{1.7} as
+\[
+T = 273.16\unit{K}\lim_{P_{\TP}\to 0}\left(\frac{P}{P_{\TP}}\right) \qquad (\text{const.\ } V),
+\]
+% Source PDF 130
+\origpage{108}%
+\wordeq{so that}{T = 273.16\unit{K}\,\lim\frac{PV/n}{P_{\TP}V/n} = 273.16\unit{K}\,\frac{\lim\,(Pv)}{\lim\,(Pv)_{\TP}},}
+\wordeq{and}{\lim\,(Pv) = \left[\frac{\lim\,(Pv)_{\TP}}{\mathit{273.16}\unit{K}}\right] T.}
+The bracketed term is called the \emph{molar gas constant} and is denoted by $R$. Thus,
+\begin{equation}
+R = \frac{\lim\,(Pv)_{\TP}}{273.16\unit{K}}.
+\eqn{5.3}
+\end{equation}
+In 1972, Batuecas determined $\lim\,(Pv)_{0^\circ\mathrm{C}}$ for oxygen to be 22.4132\,liter\,$\cdot$\,atm/\allowbreak mol (2.27102\,kJ/mol). Hence, the gas constant $R$ was determined to have the value of 8.31441\,J/mol\,$\cdot$\,K with an uncertainty of 31 parts per million in the 1973 recommendations of physical constants by the international Committee on Data for Science and Technology (CODATA). However, measurements of volume in the determination of $R$ by the method of limiting density are beset with the problem of adsorption of gas on the walls of the container. Furthermore, the uncertainty in the normal melting temperature of ice is greater than the uncertainty of the triple-point temperature of water. For these reasons, an improved method for determining a more precise value of the molar gas constant $R$ will be presented in Sec.~\sr{5.7}.
+
+Finally, substituting for $v$ its value $V/n$, we may write the equation of state of a gas in the limit of low pressures in the form
+\begin{equation}
+\boxed{\;\lim\,(PV) = nRT,\;}
+\eqn{5.4}
+\end{equation}
+which is the experimental equation of state for the ideal gas. Since $\lim\,(Pv) = A = RT$, Eq.~\er{5.1} becomes
+\[
+\frac{Pv}{RT} = 1 + BP + CP^2 + DP^3 + \cdots.
+\]
+
+The virial coefficients play an important role, not only in practical thermodynamics, but also in theoretical physics, where they are related to molecular properties. Except at very low temperatures, the virial coefficients are quite small, as shown in Table~\tr{5.1},%
+\ednote{In the headings of Table~5.1 the powers of ten of $C$ and $D$ are printed $10^{18}$ and $10^{27}$; $10^{-18}\unit{Pa^{-2}}$ and $10^{-27}\unit{Pa^{-3}}$ are meant.}
+where the virial coefficients are given for nitrogen in the temperature range 150 to 500\,K.
+\begin{table}[tp]
+  \small
+  \tabcaption{5.1}{Virial coefficients for nitrogen}
+  \setlength{\tabcolsep}{0pt}
+  \begin{tabular}{*{4}{>{\centering\arraybackslash}p{.25\linewidth}}}
+    \tablebar
+    $\bm{T}$\textbf{,} & $\bm{B}$\textbf{,} & $\bm{C}$\textbf{,} & $\bm{D}$\textbf{,}\\
+    \textbf{K} & $\mathbf{10^{-9}\,Pa^{-1}}$ & $\mathbf{10^{18}\,Pa^{-2}}$ & $\mathbf{10^{27}\,Pa^{-3}}$\\
+    \tablerule
+    150 & $-55.13$ & $-2425\phantom{.00}$ & $-9992$\\
+    200 & $-20.97$ & $\phantom{0}{-7.80}$ & $55{,}050$\\
+    250 & $\phantom{0}{-7.79}$ & $\phantom{-}229\phantom{.0}$ & $14{,}270$\\
+    300 & $\phantom{0}{-1.81}$ & $\phantom{-}203\phantom{.0}$ & $\phantom{0,}2860$\\
+    350 & $\phantom{-0}1.18$ & $\phantom{-}152\phantom{.0}$ & $\phantom{0}{-202}$\\
+    400 & $\phantom{-0}2.75$ & $\phantom{-}111\phantom{.0}$ & $\phantom{0}{-932}$\\
+    450 & $\phantom{-0}3.59$ & $\phantom{-0}81.6$ & $\phantom{0}{-990}$\\
+    500 & $\phantom{-0}4.03$ & $\phantom{-0}60.7$ & $\phantom{0}{-856}$\\
+    \tableend
+  \end{tabular}
+\end{table}
+
+\sect{Internal Energy of a Real Gas}
+
+Imagine a thermally insulated vessel with rigid walls, divided into two compartments by a partition. Suppose that there is a gas in one compartment and that the other contains a vacuum. If the partition is removed, the gas will undergo what is known as an adiabatic \emph{free expansion} in which no work is done and no heat is transferred. From the first law, since both $Q$ and $W$ are zero, it follows that \emph{the internal energy remains unchanged during a free
+% Source PDF 131
+\origpage{109}%
+expansion.} The question of whether or not the temperature of a gas changes during a free expansion and, if it does, of the magnitude of the temperature change has engaged the attention of scientists for about a hundred years. Starting with Joule in 1843, many attempts have been made to measure either the quantity $(\partial T/\partial V)_U$, which is called the \emph{Joule coefficient}, or related quantities that are all a measure, in one way or another, of the effect of an adiabatic free expansion, or as it is often called, \emph{Joule expansion.}
+
+In order to study the free expansion of a gas and to measure $(\partial T/\partial V)_U$, Joule connected two vessels by a short tube and stopcock, which were immersed in a water bath. One vessel contained air at high pressure, and the other was evacuated. The temperature of the water was measured before and after the expansion, the idea being to measure indirectly the drop in temperature of the gas from the decrease in temperature of the water. Since the heat capacity of the vessels and the water was approximately 1000 times as large as the heat capacity of the air, Joule was unable to detect any temperature change of the water, although, in the light of our present knowledge, the air must have undergone a temperature decrease of several degrees. A direct measurement of the temperature change associated with a free expansion is so difficult that it is necessary to give up directly measuring the Joule coefficient $(\partial T/\partial V)_U$. Instead of measuring a temperature change during a free expansion for which the internal energy is constant, consider measuring a change of internal energy for constant temperature.
+
+In general, the internal energy of any gas is a function of any two of the coordinates $P$, $V$, and $T$. The differential of $U$ as a function of $T$ and $V$ is
+\[
+dU = \pdc{U}{T}{V} dT + \pdc{U}{V}{T} dV.
+\]
+If no temperature change ($dT = 0$) takes place in a free expansion ($dU = 0$), then it follows that
+\[
+\pdc{U}{V}{T} = 0;
+\]
+% Source PDF 132
+\origpage{110}%
+or, in other words, $U$ does not depend on $V$. Considering $U$ to be a function of $T$ and $P$, we have
+\[
+dU = \pdc{U}{T}{P} dT + \pdc{U}{P}{T} dP.
+\]
+If no temperature change ($dT = 0$) takes place in a free expansion ($dU = 0$), then it follows that
+\[
+\pdc{U}{P}{T} = 0;
+\]
+or, in other words, $U$ does not depend on $P$. Then, it is apparent that, if no temperature change takes place in a free expansion of a gas, $U$ is independent of $V$ and of $P$, and, therefore, \emph{$U$ is a function of $T$ only}. Thus, to determine if the internal energy is a function of temperature, one must perform an experiment where the temperature is constant and measure whether either $(\partial U/\partial V)_T$ or $(\partial U/\partial P)_T$ is zero.
+
+Later methods of attacking the question of the temperature dependence of the internal energy of a gas involved the measurement of the quantity $(\partial u/\partial P)_T$, where $u$ is the molar internal energy, by having the gas undergo an isothermal expansion in which heat is transferred and work is done. The most extensive series of measurements of this kind was performed by Rossini and Frandsen in 1932 at the National Bureau of Standards. The apparatus is shown in Fig.~\fr{5-2}. A container $B$ holds $n$ moles of gas at a pressure $P$ and communicates with the atmosphere through a long coil wrapped around the
+\begin{figure}[tp]
+  \centering
+  \input{figures/fig5-02}
+  \figcaption{5-2}{Apparatus for measuring $(\partial u/\partial P)_T$ of a gas. (F.~D. Rossini and M. Frandsen: \emph{Journal of Research of the National Bureau of Standards}, vol.~9, pp.~733--747, 1932.)}
+\end{figure}
+% Source PDF 133
+\origpage{111}%
+container. The whole apparatus is immersed in a water bath whose temperature can be maintained constant at exactly the same value as that of the surrounding atmosphere.
+
+The experiment is performed as follows. When the valve is opened slightly, the gas flows slowly through the long coil and out into the air. At the same time, the temperature of the gas, the container, the coils, and the water is maintained constant by an electric heating coil immersed in the water. The electrical energy supplied to the water is, therefore, the heat $Q$ absorbed by the gas during the expansion. The work done by the gas is evidently
+\[
+W = -P_0(nv_0 - V),
+\]
+where $P_0$ is atmospheric pressure, $v_0$ is the molar volume at atmospheric temperature and pressure, $V$ is the volume of the container, and $nv_0$ is larger than $V$.
+
+If $u(P, T)$ is the molar internal-energy at pressure $P$ and temperature $T$ and if $u(P_0, T)$ is the molar internal-energy at atmospheric pressure and the same temperature, then, from the first law, the change of molar internal-energy can be expressed in terms of the measured quantities $Q$ and $W$ as
+\[
+u(P, T) - u(P_0, T) = \frac{Q + W}{n},
+\]
+provided that corrections have been made to take account of the energy changes due to the contraction of the walls of the container.%
+\ednote{As printed. The gas expands from $P$ to $P_0$, so that the first law gives $u(P_0, T) - u(P, T) = (Q + W)/n$; the difference plotted in Fig.~5-3 is negative, $Q + W$ being positive.}
+In this way, the change of molar internal-energy $\Delta u$ was measured for various values of the initial pressure $P$ at constant temperature $T$. The values of $\Delta u$ were plotted against the corresponding pressure $P$, as shown in Fig.~\fr{5-3}. Since $u(P_0, T)$ is constant, the slope of the resulting curve is equal to $(\partial u/\partial P)_T$ at any value of $P$. Within the pressure range of 1 to 40 standard atmospheres, the experimental points fall on a straight line, meaning that $(\partial u/\partial P)_T$ has the same value at every pressure; that is, $(\partial u/\partial P)_T$ \emph{is independent of the pressure}, depending only on the temperature. Thus,
+\begin{figure}[tp]
+  \centering
+  \input{figures/fig5-03}
+  \figcaption{5-3}{Dependence of change of molar internal energy of a real gas on pressure, where $P_0$ is atmospheric pressure.}
+\end{figure}
+\[
+\pdc{u}{P}{T} = f(T).
+\]
+
+Rossini and Frandsen's experiments with air, oxygen, and mixtures of oxygen and carbon dioxide led to the conclusion that the internal energy of a real gas is a function of both temperature and pressure. They found no pressure or temperature range in which the quantity $(\partial u/\partial P)_T$ was equal to zero. In other words, their real gases did not reach the low-pressure limit of the ideal gas.
+
+Their experiment has somewhat the same disadvantage as Joule's original experiment, in that the heat capacity of the gas is much smaller than that of the calorimeter and water bath. To keep the temperature of the gas constant within reasonable limits, the temperature of the water must be kept constant to within less than a thousandth of a degree. In Rossini and Frandsen's measurements, the final precision was estimated to be $2\frac12$ percent.
+
+% Source PDF 134
+\sect{Ideal Gas}
+\origpage{112}%
+
+We have seen that, in the case of a real gas, only in the limit as the pressure approaches zero does the equation of state assume the simple form $PV = nRT$. Furthermore, the internal energy of a real gas is a function of pressure as well as temperature. It is convenient at this point to define the \emph{ideal gas} whose properties, while not corresponding to those of any existing gas, are approximately those of a real gas at low pressures. By definition, the ideal gas satisfies the equations
+\begin{equation}
+\boxed{\;\begin{gathered}
+PV = nRT\\[.4ex]
+\pdc{U}{P}{T} = 0
+\end{gathered}\;}
+\qquad (\text{ideal gas}).
+\eqn{5.5}
+\end{equation}
+The requirement that $(\partial U/\partial P)_T = 0$ may be written in other ways. Thus,
+\[
+\pdc{U}{V}{T} = \pdc{U}{P}{T}\pdc{P}{V}{T},
+\]
+and since $(\partial P/\partial V)_T = -nRT/V^2 = -P/V$, and, therefore, is not zero, while $(\partial U/\partial P)_T$ is zero, it follows that for the ideal gas
+% Source PDF 135
+\origpage{113}%
+\begin{equation}
+\boxed{\;\pdc{U}{V}{T} = 0\;}
+\qquad (\text{ideal gas}).
+\eqn{5.6}
+\end{equation}
+Finally, since both $(\partial U/\partial P)_T$ and $(\partial U/\partial V)_T$ are zero,
+\begin{equation}
+U = f(T)\text{ only.}
+\eqn{5.7}
+\end{equation}
+
+Whether a real gas may be treated as the ideal gas depends upon the error that may be tolerated in a given calculation. A real gas at pressures below about twice standard atmospheric pressure may be treated as the ideal gas without introducing an error greater than a few percent. Even in the case of a saturated vapor in equilibrium with its liquid, the ideal-gas equation of state may be used with only a small error if the vapor pressure is low.
+
+For an infinitesimal quasi-static process of a hydrostatic system, the first law is
+\[
+\dbar Q = dU + P\,dV,
+\]
+and the heat capacity at constant volume is given by
+\[
+C_V = \pdc{U}{T}{V}.
+\]
+In the special case of the ideal gas, $U$ is a function of $T$ only; therefore, the partial derivative with respect to $T$ is the same as the total derivative. Consequently,
+\[
+C_V = \frac{dU}{dT},
+\]
+\wordeqn{and}{5.8}{\boxed{\;\dbar Q = C_V\,dT + P\,dV.\;}}
+Now, all equilibrium states are represented by the ideal-gas equation,
+\[
+PV = nRT,
+\]
+and, for an infinitesimal quasi-static process,
+\[
+P\,dV + V\,dP = nR\,dT.
+\]
+Substituting the above in Eq.~\er{5.8}, we get
+\[
+\dbar Q = (C_V + nR)dT - V\,dP,
+\]
+and dividing by $dT$ yields
+\[
+\frac{\dbar Q}{dT} = C_V + nR - V\frac{dP}{dT}.
+\]
+At constant pressure, the left-hand member becomes $C_P$ and $dP = 0$; therefore,
+\begin{equation}
+\boxed{\;C_P = C_V + nR\;}
+\qquad (\text{ideal gas}).
+\eqn{5.9}
+\end{equation}
+% Source PDF 136
+\origpage{114}%
+We have the result, therefore, that the heat capacity of an ideal gas at constant pressure is always larger than the heat capacity at constant volume, the difference remaining constant and equal to $nR$. The reason that $C_P$ is always larger than $C_V$ is the following: As heat is supplied to a system at constant pressure, the gas expands and works against the external pressure, which, of course, is equal to the pressure of the gas in a quasi-static process. Thus, $C_P$ includes work of expansion, which is not found in the constant volume ($\int P\,dV = 0$) heat capacity $C_V$.
+
+Since $U$ is a function of $T$ only for an ideal gas, it follows that
+\[
+C_V = \frac{dU}{dT} = \text{a function of $T$ alone,}
+\]
+\wordeq{and so}{C_P = C_V + nR = \text{a function of $T$ alone.}}
+
+One more useful equation can be obtained. Since
+\[
+\dbar Q = (C_V + nR)dT - V\,dP,
+\]
+\wordeqn{we find}{5.10}{\boxed{\;\dbar Q = C_P\,dT - V\,dP.\;}}
+
+\sect{Experimental Determination of Heat Capacities}
+
+The heat capacities of real gases are measured by the electrical method. To measure $C_V$, the gas is contained in a thin-walled steel flask with a heating wire wound around it. By maintaining an electric current in the wire, an equivalent amount of heat is supplied to the gas, and the heat capacity at constant volume is obtained by measuring the temperature rise of the gas. The same method is used to measure $C_P$ except that, instead of confining the gas to a constant volume, the gas is allowed to flow at constant pressure through a calorimeter, where it receives electrically a known equivalent heat per unit of time. From the initial (inlet) and final (outlet) temperatures, the rate of supply of heat, and the rate of flow of gas, the value of $C_P$ is calculated.
+
+The results of such measurements on gases at \emph{low pressures}, that is, ideal gases, can be stated in a simple manner in terms of \emph{molar} heat capacities.
+\begin{enumerate}
+\item \emph{All ideal gases:}
+\begin{parts}
+\item $c_V$ is a function of $T$ only.
+\item $c_P$ is a function of $T$ only, and is greater than $c_V$.
+\item $c_P - c_V$ is \emph{not} a function of $T$, but equal to $R$.
+\item the ratio $c_P/c_V = \gamma$ is a function of $T$ only, and is greater than 1.
+\end{parts}
+\item \emph{Monatomic gases}, such as He, Ne, and A, and most metallic vapors, such as the vapors of Na, Cd, and Hg:
+% Source PDF 137
+\origpage{115}%
+\begin{parts}
+\item $c_V$ is constant over a wide temperature range and is very nearly equal to $\frac32 R$.
+\item $c_P$ is constant over a wide temperature range and is very nearly equal to $\frac52 R$.
+\item the ratio $c_P/c_V = \gamma$ is constant over a wide temperature range and is very nearly equal to $\frac53$.
+\end{parts}
+\item \emph{So-called permanent diatomic gases}, namely, air, H$_2$, D$_2$, O$_2$, N$_2$, NO, and CO:
+\begin{parts}
+\item $c_V$ is constant at ordinary temperatures, being equal to about $\frac52 R$, and increases as the temperature is raised.
+\item $c_P$ is constant at ordinary temperatures, being equal to about $\frac72 R$, and increases as the temperature is raised.
+\item the ratio $c_P/c_V = \gamma$ is constant at ordinary temperatures, being equal to about $\frac75$, and decreases as the temperature is raised.
+\end{parts}
+\item \emph{Polyatomic gases and gases that are chemically active}, such as CO$_2$, NH$_3$, CH$_4$, Cl$_2$, and Br$_2$:
+\begin{parts}
+\item[] $c_P$, $c_V$, and $c_P/c_V$ vary with the temperature, the variation being different for each gas.
+\end{parts}
+\end{enumerate}
+
+These experimental results indicate that the molar gas constant $R = 8.315\unit{J/mol\cdot K}$ is a natural unit with which to express the molar heat capacity of a gas. It is a very interesting consequence of theory that the universal gas constant is also the natural unit for solids. In the remainder of this book, we shall specify not the molar heat capacities themselves but the ratios $c_V/R$ and $c_P/R$.
+
+The behavior of hydrogen gas (H$_2$) is quite exceptional, as shown in Fig.~\fr{5-4}. At very low temperatures, $c_P/R$ drops to a value of $\frac52$, appropriate to a \emph{monatomic} gas, even though hydrogen is a diatomic gas. At room temperature, $c_P/R$ for hydrogen has its expected value of $\frac72$. For all other diatomic gases, $c_P/R$ may always be written
+\begin{figure}[tp]
+  \centering
+  \input{figures/fig5-04}
+  \figcaption{5-4}{Experimental values of $c_P/R$ for hydrogen as a function of temperature, plotted on a logarithmic scale.}
+\end{figure}
+\[
+\frac{c_P}{R} = \tfrac72 + f(T),
+\]
+where $f(T)$ is often one or more functions of the type
+\[
+\left(\frac{b}{T}\right)^2 \frac{e^{b/T}}{(e^{b/T} - 1)^2}.
+\]
+
+Exact equations of the above type are difficult to handle and are not suitable for the practical calculations of the laboratory scientist; consequently, approximate empirical equations are used. Empirical equations for $c_P/R$ of some of the most important gases, compiled by H.~M. Spencer, are given in Table~\tr{5.2}, within the temperature range 300 to 1500\,K.
+% Source PDF 138
+\origpage{116}%
+\begin{table}[tp]
+  \small
+  \tabcaption{5.2}{$\bm{c_P/R}$ of important gases\\ \normalfont\small $c_P/R = a + bT + cT^2$ (from 300 to 1500\,K)}
+  \setlength{\tabcolsep}{0pt}
+  \begin{tabular}{>{\hspace*{.09\linewidth}}p{.25\linewidth}*{3}{>{\centering\arraybackslash}p{.25\linewidth}}}
+    \tablebar
+    \textbf{Gas} & $\bm{a}$ & $\bm{b}$\textbf{,} & $\bm{c}$\textbf{,}\\
+    & & $\mathbf{10^{-3}\,K^{-1}}$ & $\mathbf{10^{-6}\,K^{-2}}$\\
+    \tablerule
+    H$_2$  & 3.495 & $-0.101$ & $\phantom{-}0.243$\\
+    O$_2$  & 3.068 & $\phantom{-}1.638$ & $-0.512$\\
+    Cl$_2$ & 3.813 & $\phantom{-}1.220$ & $-0.486$\\
+    Br$_2$ & 4.240 & $\phantom{-}0.490$ & $-0.179$\\
+    N$_2$  & 3.247 & $\phantom{-}0.712$ & $-0.041$\\
+    CO     & 3.192 & $\phantom{-}0.924$ & $-0.141$\\
+    HCl    & 3.389 & $\phantom{-}0.218$ & $\phantom{-}0.186$\\
+    HBr    & 3.311 & $\phantom{-}0.481$ & $\phantom{-}0.079$\\
+    CO$_2$ & 3.206 & $\phantom{-}5.082$ & $-1.714$\\
+    H$_2$O & 3.634 & $\phantom{-}1.195$ & $\phantom{-}0.135$\\
+    NH$_3$ & 3.116 & $\phantom{-}3.970$ & $-0.366$\\
+    H$_2$S & 3.214 & $\phantom{-}2.871$ & $-0.608$\\
+    CH$_4$ & 1.702 & $\phantom{-}9.083$ & $-2.164$\\
+    \tableend
+  \end{tabular}
+\end{table}
+
+\sect{Quasi-Static Adiabatic Process}
+
+When an ideal gas undergoes a quasi-static adiabatic process, the pressure, volume, and temperature change in a manner that is described by a relation between $P$ and $V$, $T$ and $V$, or $P$ and $T$. In order to derive the relation between $P$ and $V$, we start with Eqs.~\er{5.8} and~\er{5.10}. Thus,
+% Source PDF 139
+\origpage{117}%
+\[
+\dbar Q = C_V\,dT + P\,dV,
+\]
+\wordeq{and}{\dbar Q = C_P\,dT - V\,dP.}
+In an adiabatic process, $\dbar Q = 0$, so
+\[
+V\,dP = C_P\,dT,
+\]
+\wordeq{and}{P\,dV = -C_V\,dT.}
+Dividing the first equation by the second, we obtain
+\[
+\frac{dP}{P} = -\frac{C_P}{C_V}\,\frac{dV}{V},
+\]
+and denoting the ratio of the heat capacities by the symbol $\gamma$, we have
+\[
+\frac{dP}{P} = -\gamma\frac{dV}{V}.
+\]
+
+This equation cannot be integrated until we know the structure of the gas, which determines $\gamma$. We have seen that for monatomic gases, $\gamma$ is constant. For diatomic and polyatomic gases, $\gamma$ varies with the temperature; a very large change of temperature produces an appreciable change in $\gamma$. For example, in the case of the carbon monoxide, a temperature rise from 300 to 3000\,K produces a decrease in $\gamma$ from 1.40 to 1.29. Most adiabatic processes that we encounter do not involve such a large temperature change. Therefore, in an adiabatic process that involves only a moderate temperature change, we are entitled to neglect the small accompanying change in $\gamma$. Regarding $\gamma$, therefore, as constant, and integrating, we obtain
+\[
+\ln P = -\gamma\ln V + \ln\text{const.},
+\]
+\wordeqn{or}{5.11}{\boxed{\;PV^\gamma = \text{const.}\;}}
+This equation of state holds at all equilibrium states through which the ideal gas passes during a \emph{quasi-static} adiabatic process. It is important to understand that a free expansion is an adiabatic process but is not quasi-static, because the gas rushing into the vacuum passes through nonequilibrium states before finally achieving equilibrium. Therefore, Eq.~\er{5.11} cannot be applied to the states traversed by the ideal gas during a free expansion or any adiabatic process that is not quasi-static.
+
+A family of curves representing quasi-static adiabatic processes may be plotted on a $PV$ diagram by assigning different values to the constant in Eq.~\er{5.11}. The slope of any adiabatic curve is
+\[
+\pdc{P}{V}{S} = -\gamma\,\text{const.\ }V^{-\gamma-1}
+\]
+\wordeqn{or}{5.12}{\pdc{P}{V}{S} = -\gamma\frac{P}{V},}
+where the subscript $S$ is used to denote a reversible adiabatic process.
+
+% Source PDF 140
+\origpage{118}%
+Quasi-static isothermal processes are represented by a family of equilateral hyperbolas obtained by assigning different values to $T$ in the equation $PV = nRT$. Since
+\begin{equation}
+\pdc{P}{V}{T} = -\frac{P}{V},
+\eqn{5.13}
+\end{equation}
+it follows that an adiabatic curve has a steeper negative slope than does an isothermal curve at the same point, since $\gamma > 1$.
+
+The isothermal curves and adiabatic curves of the ideal gas may be shown in a revealing way on a \emph{PVT} surface. If $P$, $V$, and $T$ are plotted along rectangular axes, the resulting surface is shown in Fig.~\fr{5-5}, where it may be seen that the adiabatic curves cut across the isotherms.
+\begin{figure}[tp]
+  \centering
+  \input{figures/fig5-05}
+  \figcaption{5-5}{The \emph{PVT} surface for the ideal gas and its projection onto a \emph{PV} diagram. (Isotherms are shown as dashed curves, and adiabatics as full curves.)}
+\end{figure}
+
+\sect{R\"uchhardt's Method of Measuring \tmath{\gamma}{γ}}
+
+An ingenious method of measuring $\gamma$, developed by R\"uchhardt in 1929, makes use of elementary mechanics, rather than thermodynamics. The gas is contained in a large jar of volume $V$. Fitted to the jar (see Fig.~\fr{5-6}) is a glass tube with an accurate bore of cross-sectional area $A$, into which a metal ball of mass $m$ fits snugly like a piston. Since the gas is slightly compressed by the
+\begin{figure}[tp]
+  \begin{minipage}[b]{.45\linewidth}\input{figures/fig5-06}\end{minipage}\hfill
+  \begin{minipage}[b]{.5\linewidth}
+    \figcaption{5-6}{Mechanical apparatus for measuring the ratio of heat capacities $\gamma$. (E.~R\"uchhardt: \emph{Physikalische Zeitschrift}, vol.~30, pp.~58--59, 1929.)}
+  \end{minipage}
+\end{figure}
+% Source PDF 141
+\origpage{119}%
+steel ball in its equilibrium position, its pressure $P$ is slightly larger than atmospheric pressure $P_0$. Thus, neglecting friction,
+\[
+P = P_0 + \frac{mg}{A}.
+\]
+If the ball is given a slight downward displacement and then let go, it will oscillate with a period $\tau$. Friction will cause the ball to come to rest eventually. Let the displacement of the ball from its equilibrium position at any moment be denoted by $y$, where $y$ is positive when the ball is above the equilibrium position and negative below. A small positive displacement causes an increase in volume which is very small compared with the equilibrium volume $V$ and which, therefore, can be denoted by $dV$, where
+\[
+dV = yA.
+\]
+Similarly, a small positive displacement causes a decrease in pressure which is very small compared with the equilibrium pressure $P$ and which, therefore, can be denoted by $dP$, where $dP$ is a negative quantity. The resultant force $F$ acting on the ball is equal to $A\,dP$ if we neglect friction, or
+\[
+dP = \frac{F}{A}.
+\]
+Notice that, when $y$ is positive, $dP$ is negative and, therefore, $F$ is negative; that is, $F$ is a restoring force.
+
+Now, as the ball oscillates fairly rapidly, the variations of $P$ and $V$ are adiabatic, because there is not enough time for appreciable heat transfer. Since the variations are also quite small, the states through which the gas passes can be considered to be approximately states of equilibrium. Therefore, we may assume that the changes of $P$ and $V$ represent an approximately quasi-static adiabatic process, and we may write
+% Source PDF 142
+\origpage{120}%
+\[
+PV^\gamma = \text{const.},
+\]
+\wordeq{and}{\gamma PV^{\gamma-1}\,dV + V^\gamma\,dP = 0.}
+Substituting for $dV$ and $dP$, we get
+\[
+F = -\frac{\gamma PA^2}{V}\,y.
+\]
+This equation expresses the fact that the restoring force is directly proportional to the displacement and is in the opposite direction, which is Hooke's law. This is precisely the condition for \emph{simple harmonic motion}, for which the period $\tau$ is
+\[
+\tau = 2\pi\sqrt{\frac{m}{-F/y}}.
+\]
+\wordeq{Consequently,}{\tau = 2\pi\sqrt{\frac{mV}{\gamma PA^2}},}
+and, as a result,
+\begin{equation}
+\gamma = \frac{4\pi^2 mV}{A^2P\tau^2}.
+\eqn{5.14}
+\end{equation}
+The mass of the ball, the volume, the cross-sectional area of the tube, and the pressure are all known beforehand, and only the period has to be measured to obtain $\gamma$. The values obtained by R\"uchhardt's mechanical measurements for air and for CO$_2$ were in good agreement with those obtained from calorimetric measurements of heat capacities.
+
+R\"uchhardt's method involves errors due to three simplifying assumptions: (1)~that the gas is ideal; (2)~that there is no friction; and (3)~that volume changes are strictly adiabatic. It is estimated that the second assumption is responsible for the largest error, amounting to about 3 percent.
+
+A modification of R\"uchhardt's experiment in which accurate account is taken of the real equation of state of the gas, the friction present, and the departure from strict adiabatic conditions, was achieved by Clark and Katz in 1940. The method was adapted for an undergraduate teaching laboratory by D.~G. Smith in 1979. A steel piston at the center of a cylindrical tube divides the gas into two equal parts, as shown in Fig.~\fr{5-7}. It is set in vibration at any desired frequency by external coils in which an alternating current of suitable frequency is maintained. The cylinder is kept in a horizontal position, and friction between the piston and the cylinder is reduced by balancing the weight of the piston by the attraction of an electromagnet.
+\begin{figure}[tp]
+  \centering
+  \input{figures/fig5-07}
+  \figcaption{5-7}{Resonance method of measuring the ratio of heat capacities $\gamma$ of a real gas as a function of pressure. (A.~L. Clark and L. Katz: \emph{Canadian Journal of Research}, ser.~A, vol.~21, pp.~1--17, 1943.)}
+\end{figure}
+
+The amplitude of vibration of the piston is measured, using a microscope equipped with a micrometer eyepiece, at a number of values of the frequency of the impressed alternating current, and the resonance curve is plotted. From the resonance frequency and very elaborate calculations not involving the assumptions made by R\"uchhardt, the value of $\gamma$ is calculated. Since friction
+% Source PDF 143
+\origpage{121}%
+was reduced to a great extent by the lift magnet, the corrections amounted to only about 1 percent. The authors measured $\gamma$ at various pressures from 1 to 25 standard atmospheric pressures and expressed the results in the form of empirical equations, as shown in Table~\tr{5.3}.
+\begin{table}[tp]
+  \small
+  \tabcaption{5.3}{Pressure variation of $\bm{\gamma}$ ($\bm{\gamma = a + bP + cP^2}$)}
+  \setlength{\tabcolsep}{0pt}
+  \begin{tabular*}{\linewidth}{@{\hspace{1em}}l@{\extracolsep{\fill}}ccclc@{\hspace{1em}}}
+    \tablebar
+    \textbf{Gas} & \textbf{Temp.,} & $\bm{a}$ & $\bm{b}$\textbf{,} & \multicolumn{1}{c}{$\bm{c}$\textbf{,}} & $\bm{\gamma}$ \textbf{extrapolated to zero}\\
+    & \textbf{K} & & $\mathbf{10^{-9}\,Pa^{-1}}$ & $\mathbf{10^{-12}\,Pa^{-2}}$ & \textbf{pressure (ideal gas)}\\
+    \tablerule
+    He     & 296.25 & 1.6669 & $\phantom{0}{-1.97}$ & \hspace{.9em}0      & 1.667\\
+    Ar     & 297.35 & 1.6667 & $\phantom{-}34.8\phantom{0}$ & \hspace{.9em}0      & 1.667\\
+    H$_2$  & 296.55 & 1.4045 & $\phantom{-0}2.47$ & \hspace{.9em}0      & 1.405\\
+    N$_2$  & 296.15 & 1.4006 & $\phantom{-}21.8\phantom{0}$ & \hspace{.9em}0      & 1.401\\
+    CO$_2$ & 303.05 & 1.2857 & $\phantom{-}62.1\phantom{0}$ & \hspace{.9em}0      & 1.286\\
+    N$_2$O & 298.45 & 1.2744 & $\phantom{-}22.2\phantom{0}$ & \hspace{.9em}0.0948 & 1.274\\
+    CH$_4$ & 298.25 & 1.3029 & $-10.4\phantom{0}$ & \hspace{.9em}0.0472 & 1.303\\
+    \tableend
+  \end{tabular*}
+\end{table}
+
+\sect{Velocity of a Longitudinal Wave}
+
+Let us consider a gas enclosed in a cylinder and held in place by a piston exerting pressure $P$, as shown in the upper part of Fig.~\fr{5-8}. If a compression is produced by moving the piston to the right at constant velocity $w_0$, the wave
+\begin{figure}[tp]
+  \centering
+  \input{figures/fig5-08}
+  \figcaption{5-8}{Propagation of a compression with constant velocity $w$ through a gas caused by the motion of a piston with constant velocity $w_0$. Upper diagram at the start; lower diagram after time $t$.}
+\end{figure}
+% Source PDF 144
+\origpage{122}%
+front of the pressure pulse will travel with a different constant velocity $w$, depending on properties of the gas that we shall now proceed to determine. The ``free body'' for Newton's second law is volume $V$ of the gas whose initial uncompressed length is $wt$ and whose uncompressed volume $V = Awt$, where $A$ is the cross-sectional area of the cylinder. If $\rho$ is the density of the normal or uncompressed gas, the mass of the free body is $\rho Awt$.
+
+Let us suppose that the piston shown in the lower part of Fig.~\fr{5-8} exerts a force $A(P + \Delta P)$ as the piston moves to the right with a constant velocity $w_0$. The compression moves with constant velocity $w$, so that in time $t$ the compression has traveled a distance $wt$ while the piston has traveled a distance $w_0t$. At time $t$,
+\[
+\left.\begin{gathered}
+\text{Rate of increase of mass}\\
+\text{of the compressed column}
+\end{gathered}\right\} = \frac{\rho Awt}{t} = \rho Aw.
+\]
+The entire compressed column has a velocity $w_0$ equal to that of the piston. Therefore,
+\[
+\left.\begin{gathered}
+\text{Rate of increase of momentum}\\
+\text{of the compressed column}
+\end{gathered}\right\} = \rho Aww_0.
+\]
+The free body is acted on by a force $A(P + \Delta P)$ to the right and a force $AP$ to the left. Therefore,
+% Source PDF 145
+\origpage{123}%
+\[
+\left.\begin{gathered}
+\text{Unbalanced force on the}\\
+\text{compressed column}
+\end{gathered}\right\} = A\,\Delta P.
+\]
+
+From Newton's second law, the unbalanced force is equal to the rate of change of momentum,
+\[
+A\,\Delta P = \rho Aww_0,
+\]
+\wordeq{or}{\Delta P = \rho w^2\,\frac{w_0}{w}.}
+
+The ``uncompressed free body'' of volume $V = Awt$ has undergone a compression $(-\Delta V) = Aw_0t$. That is,
+\[
+-\frac{\Delta V}{V} = \frac{Aw_0t}{Awt} = \frac{w_0}{w}.
+\]
+\wordeq{Therefore,}{\Delta P = \rho w^2\left(-\frac{\Delta V}{V}\right),}
+which may be written
+\begin{equation}
+w^2 = \frac{-1}{\dfrac{\rho}{V}\left(\dfrac{\Delta V}{\Delta P}\right)}.
+\eqn{5.15}
+\end{equation}
+
+This formula was first obtained by Newton, who regarded the quantity $(1/V)(\Delta V/\Delta P)$ as the isothermal compressibility.%
+\ednote{The minus sign of the compressibility is missing here; compare $(-1/V)(\Delta V/\Delta P)$ on the next page of the book.}
+It was shown later by Laplace that the expression is really the adiabatic compressibility. To see why this is so, let us consider a column of gas of cross section $A$, bounded by two planes, one at the center of a compression and the other at the center of a rarefaction, a distance $\lambda/2$ apart, where $\lambda$ is the wavelength. Let us suppose that the temperature at the center of the compression exceeds the temperature at the center of the rarefaction by an amount $\Delta T$. Then, the heat conducted a distance $\lambda/2$ in the time $\lambda/2w$ (time for the wave to travel the distance $\lambda/2$) is given by
+\[
+\left.\begin{gathered}
+\text{Heat conducted in the time for the}\\
+\text{wave to travel a distance $\lambda/2$}
+\end{gathered}\right\} = KA\,\frac{\Delta T}{\lambda/2}\,\frac{\lambda}{2w} = KA\,\frac{\Delta T}{w},
+\]
+where $K$ is the thermal conductivity of the medium. The mass of material between the compression and rarefaction is $\rho A\lambda/2$, and the heat necessary to raise the temperature of this mass by the amount $\Delta T$ is
+\[
+\left.\begin{gathered}
+\text{Heat necessary to raise temperature}\\
+\text{of mass $\rho\mathrm{A}\lambda/2$ by $\Delta T$}
+\end{gathered}\right\} = \rho A\,\frac{\lambda}{2}\,c_V\Delta T,
+\]
+where $c_V$ is the molar heat capacity at constant volume.%
+\ednote{As printed. The product with the mass $\rho A\lambda/2$ requires the heat capacity per kilogram, and that is the value used below (kJ/kg\,$\cdot$\,K).}
+
+The propagation of the wave would be adiabatic if the conducted heat were much too small to raise the temperature of the mass $\rho A\lambda/2$ by the amount $\Delta T$, or
+% Source PDF 146
+\origpage{124}%
+\[
+\frac{KA\Delta T}{w} \ll \rho A\,\frac{\lambda}{2}\,c_V\Delta T \qquad (\text{adiabatic condition}).
+\]
+This may be written
+\[
+\frac{2K}{w\rho c_V} \ll \lambda \qquad (\text{adiabatic condition}).
+\]
+The usual range of wavelengths of compressional waves is from a few centimeters to a few hundred centimeters. Let us compare these values with $2K/w\rho c_V$. Taking a gas like air as a typical case, we have, roughly,
+\begin{align*}
+K &= 0.02\unit{W/m\cdot K},\\
+w &= 3 \times 10^2\unit{m/s},\\
+\rho &= 1\unit{kg/m^3},\\
+c_V &= 0.4\unit{kJ/kg\cdot K},
+\end{align*}
+\wordeq{and}{\begin{aligned}
+\frac{2K}{w\rho c_V} &= \frac{2(0.02\unit{W/m\cdot K})}{(3 \times 10^2\unit{m/s})(1\unit{kg/m^3})(0.4\unit{kJ/kg\cdot K})}\\[.4ex]
+&= 330 \times 10^{-9}\unit{m}\\
+&= 330\unit{nm}
+\end{aligned}}
+In the case of a metal, $K$ would be much larger, but this would be compensated by the much larger values of $w$ and $\rho$, and the quantity $2K/w\rho c_V$ would be still smaller than 330\,nm. This quantity is, therefore, seen to be so much smaller than the usual value of a wavelength of a compressional wave (330\,nm is the wavelength of ultraviolet light) that the adiabatic condition is well fulfilled. Therefore, we conclude that, in view of the properties of ordinary matter, \emph{the volume changes which take place under the influence of a longitudinal wave at ordinary frequencies are adiabatic}, not isothermal.
+
+Returning now to Eq.~\er{5.15} for the velocity of a longitudinal wave and identifying $(-1/V)(\Delta V/\Delta P)$ as the \emph{reversible adiabatic} compressibility $\kappa_S$,\fn{The compressibility introduced in Eq.~\er{2.4} is the \emph{isothermal} compressibility.} we have, finally,
+\begin{equation}
+w^2 = \frac{1}{\rho\kappa_S}.
+\eqn{5.16}
+\end{equation}
+The adiabatic compressibility can be calculated for the ideal gas using Eq.~\er{5.12}; thus,
+\[
+\kappa_S = -\frac{1}{V}\pdc{V}{P}{S} = \frac{1}{\gamma P}.
+\]
+Since the density is
+% Source PDF 147
+\origpage{125}%
+\[
+\rho = \frac{M}{v},
+\]
+where $M$ is the molar mass and the $v$ is the molar volume, Eq.~\er{5.16} becomes
+\[
+w^2 = \frac{\gamma Pv}{M},
+\]
+\wordeqn{or}{5.17}{w^2 = \frac{\gamma RT}{M}.}
+Equation~\er{5.17} allows us to calculate $\gamma$ from experimental measurements of $w$ and $T$. For example, the speed of sound in air at 0\degC{} is about 331\,m/s. Therefore, using the values
+\begin{align*}
+w &= 331\unit{m/s}\\
+T &= 273\unit{K},\\
+R &= 8.31\unit{J/mol\cdot K},\\
+M &= 0.029\unit{kg/mol},
+\end{align*}
+\wordeq{we get}{\begin{aligned}
+\gamma &= \frac{Mw^2}{RT}\\[.4ex]
+&= \frac{(0.029\unit{kg/mol})(331\unit{m/s})^2}{(8.31\unit{J/mol\cdot K})(273\unit{K})}\\[.4ex]
+&= 1.40.
+\end{aligned}}
+
+The speed of a sound wave in a gas can be measured roughly by means of Kundt's tube. The gas is admitted to a horizontal cylinder tube, closed at one end and supplied at the other end with a movable piston capable of being set in vibration parallel to the axis of the tube. In the tube is a small amount of light powder. For a given frequency, a position of the piston can be found at which standing waves are set up. Under these conditions, small heaps of powder pile up at the nodes. The distance between any two adjacent nodes is one-half a wavelength, and the speed of the waves is the product of the frequency and the wavelength. Values of $\gamma$ obtained by this mechanical method are in good agreement with those obtained from measurements of heat capacity.
+
+Much greater accuracy is achieved by replacing Kundt's tube with an acoustic interferometer, at one end of which is a source of waves such as a piezoelectric crystal and at the other end a receiver. When the distance between source and receiver is kept constant and the frequency varied, the various resonances corresponding to different numbers of antinodes are noted. The frequency of the compressional waves can be varied from audible to ultrasonic frequency, but corrections for errors due to viscosity, heat conduction, and boundary layer absorption must be applied.
+
+Equation~\er{5.17} can be used to determine the molar gas constant $R$ by plotting the square of the speed of sound as a function of pressure. Then, in
+% Source PDF 148
+\origpage{126}%
+the limit of zero pressure, which assures ideal-gas conditions, Eq.~\er{5.17} becomes
+\begin{equation}
+R = \frac{Mw_0^2}{\gamma T},
+\eqn{5.18}
+\end{equation}
+where $w_0^2$ is the extrapolation of the square of the speed of sound to zero pressure. In 1984, A.~R. Colclough and colleagues at the National Physical Laboratory in England used an acoustic interferometer operating at the only defined temperature, namely, the triple point of water at 273.16\,K, to determine $w_0^2$ for argon, a monatomic gas for which $\gamma = \frac53$. The Committee on Data for Science and Technology used the value of $w_0^2 = 94{,}756.75\unit{m^2/s^2}$ to calculate a new value of the molar gas constant $R$ in its 1986 table of fundamental physical constants, namely, $R$ equals 8.314510\,J/mol\,$\cdot$\,K, with an uncertainty of 8.4 parts per million. All the earlier data, including the 1973 recommendation based on Batuecas' measurement of $R$ based on Eq.~\er{5.3}, were excluded in the determination of the latest value of the molar gas constant. Systematic errors were introduced by the presence of water adsorbed on the surface of the gas container, which could not be accounted for in an error analysis.
+
+\sect{The Microscopic Point of View}
+
+We have emphasized that the point of view of classical thermodynamics is entirely macroscopic. Systems are described with the aid of their gross, or large-scale, properties. The first law of thermodynamics is a relation among the fundamental physical quantities of work, internal energy, and heat. When the first law is applied to a class of systems, a general relation is obtained which holds for \emph{any} member of the class but which contains no quantities or properties of a particular system that would distinguish it from another. For example, Eq.~\er{4.13},
+\[
+C_V = \pdc{U}{T}{V},
+\]
+is true for all hydrostatic systems, whether solid, liquid, or gas. It enables one to calculate $C_V$ of a hydrostatic system, \emph{provided that one knows the internal energy} as a function of $T$ and $V$. The heat transferred during an isochoric process, Eq.~\er{4.16}, which is
+\[
+Q_V = \int_{T_i}^{T_f} C_V\,dT,
+\]
+may be calculated once the $C_V$ of the particular system under consideration is known as a function of $T$. But there is nothing in classical thermodynamics that provides detailed information concerning $U$ or $C_V$.
+
+% Source PDF 149
+\origpage{127}%
+Another example of the limitation of classical thermodynamics is its inability to provide the equation of state of any desired system. To make use of any thermodynamic equation involving $P$, $V$, $T$, and the derivatives $(\partial P/\partial V)_T$, $(\partial V/\partial T)_P$, and $(\partial T/\partial P)_V$, one must have an equation of state. Experimental values are very often useful, but there are occasions when it is not feasible to perform the necessary experiments. If an experiment is performed on, let us say, oxygen, the numerical constants in the equation of state of oxygen only are obtained, and no clue is at hand concerning the values of the constants for any other gas.
+
+To obtain detailed information concerning the thermodynamic coordinates and thermal properties of systems without having to resort to experimental measurements, we require calculations based on the properties and behavior of the particles of the system. There are two such microscopic theories: one is called \emph{kinetic theory}, and the other is \emph{statistical mechanics}. Both theories deal with particles, their internal and external motion, their collisions with one another and with any existing walls, and their forces of interaction. Making use of the laws of mechanics and statistics, kinetic theory concerns itself with the average motion of atoms and their collisions with walls and other objects in order to calculate the equation of state for the ideal gas. Statistical mechanics avoids the mechanical aspects of particles and deals with the energy aspects of aggregates or ensembles of particles. It relies heavily on statistics and quantum mechanics. Only equilibrium states can be handled --- but in a uniform, straightforward manner, so that once the energy levels of the atom or of systems of atoms are understood, a program of calculations yields the equation of state, the energy, and other thermodynamic functions as well.
+
+In this chapter, we shall limit ourselves to a small part of the kinetic theory of the ideal gas. Statistical mechanics will be presented in Chap.~\chr{12}.
+
+\sect{Kinetic Theory of the Ideal Gas}
+
+The kinetic theory of gases was the result of the early nineteenth century work of Avogadro and Loschmidt, who calculated the number of atoms or molecules in a molar volume of a gas. In unpublished work, Waterston recognized that temperature is a function of the motion of the particles of a gas, but Kr\"onig is commonly recognized as the originator of the kinetic theory of gases in 1856. In order to formulate a microscopic theory of gases, which will be limited to \emph{monatomic} gases, several simplifying assumptions about the behavior of atoms of the ideal gas are made:
+\begin{enumerate}
+\item Any small sample of gas consists of an enormous number of particles $N$. For any one chemical species, all atoms are identical and inert. If $m$ is the mass of each atom, then the total mass is $mN$. If $M$ denotes the molar mass
+% Source PDF 150
+\origpage{128}%
+in kilograms per mole (formerly called the \emph{atomic} or \emph{molecular weight}), then the number of moles $n$ is given by
+\[
+n = \frac{mN}{M}.
+\]
+The number of particles per mole of gas is called \emph{Avogadro's number} $N_{\mathrm{A}}$, where
+\[
+N_{\mathrm{A}} = \frac{N}{n} = \frac{M}{m} = 6.0221 \times 10^{23}\,\frac{\text{particles}}{\text{mole}}.
+\]
+Since a mole of ideal gas at the freezing point of water and at standard atmospheric pressure occupies a volume of $22.4 \times 10^3\unit{cm^3}$, there are approximately $3 \times 10^{19}$ atoms in a volume of only 1\,cm$^3$, $3 \times 10^{16}$ atoms per cubic millimeter, and even a volume as small as a cubic micrometer contains as many as $3 \times 10^7$ atoms.
+\item The atoms of an ideal gas are supposed to resemble small hard spheres that are in perpetual random motion. Within the temperature and pressure range of an ideal gas, the average distance between neighboring atoms is large compared with the size of an atom. The diameter of an atom is of the order of 2 or $3 \times 10^{-10}\unit{m}$. Under standard conditions, the average distance between atoms is about 50 times their diameter.%
+\ednote{As printed. With $3 \times 10^{19}$ atoms per cubic centimeter the average distance is about $3 \times 10^{-9}\unit{m}$, that is, between 10 and 20 diameters.}
+\item The atoms of an ideal gas are assumed to exert no forces of attraction or repulsion on other atoms except when they collide with one another and with a wall. Between collisions, they therefore move with uniform rectilinear motion.
+\item The portion of a wall with which an atom collides is considered to be smooth, and the collision is assumed to be perfectly elastic. If $w$ is the speed of an atom approaching a wall, only the perpendicular component of velocity $w_\perp$ is changed upon collision with the wall, from $w_\perp$ to $-w_\perp$, or a total change of $-2w_\perp$.
+\item When there is no external field of force, the atoms are distributed uniformly throughout a container. The \emph{number density} $N/V$ is assumed constant, so that in any small element of volume $dV$ there are $dN$ atoms, where
+\[
+dN = \frac{N}{V}\,dV.
+\]
+The infinitesimal $dV$ must satisfy the same conditions in kinetic theory as in thermodynamics, namely, that it is small compared with $V$ but large enough to make $dN$ a large number. If, for example, a volume of 1\,cm$^3$ contains $10^{19}$ atoms, then one-millionth of a cubic centimeter would still contain $10^{13}$ atoms and would qualify as a differential volume element.
+\item There is no preferred direction for the velocity of any atom, so that at any moment there are as many atoms moving in one direction as in another.
+\item Not all atoms have the same speed. A few atoms at any moment move slowly and a few move very rapidly, so that speeds may be considered to cover the
+% Source PDF 151
+\origpage{129}%
+range from zero to the speed of light. Since most atomic speeds are so far below the speed of light, no error is introduced in integrating the speed from 0 to $\infty$. If $dN_w$ represents the number of atoms with speeds between $w$ and $w + dw$, it is assumed that $dN_w$ remains constant at equilibrium, even though the atoms are perpetually colliding and changing their speeds.
+\end{enumerate}
+
+Since the velocity vectors of the atoms of gas have no preferred direction, consider an arbitrary velocity vector $\vectw$ directed from the point $O$ in Fig.~\fr{5-9} to the elementary area $dA'$. It is important to know how many atoms have velocity vectors in the neighborhood of $\vectw$. The calculation of this quantity involves the concept of a \emph{solid angle}. Taking $O$ as the origin of polar coordinates $r$, $\theta$, and $\phi$, we construct a sphere of radius $r$. The area $dA'$ on the surface of this sphere, formed by two circles of latitude differing by $d\theta$ and two circles of longitude differing by $d\phi$, has the magnitude
+\begin{figure}[tp]
+  \centering
+  \input{figures/fig5-09}
+  \figcaption{5-9}{The solid angle $d\Omega = \sin\theta\,d\theta\,d\phi$.}
+\end{figure}
+\[
+dA' = (r\,d\theta)(r\sin\theta\,d\phi).
+\]
+The solid angle $d\Omega$, formed by lines radiating from $O$ and touching the edge of $dA'$, is by definition
+\[
+d\Omega = \frac{dA'}{r^2} = \frac{(r\,d\theta)(r\sin\theta\,d\phi)}{r^2}.
+\]
+\wordeqn{or}{5.19}{d\Omega = \sin\theta\,d\theta\,d\phi.}
+% Source PDF 152
+\origpage{130}%
+Since the largest area on the surface of the sphere is that of the entire sphere $4\pi r^2$, the maximum solid angle is $4\pi$ sr (\emph{steradians}).
+
+The fraction of atoms with velocity vectors in the neighborhood of $\vectw$ will have speeds between $w$ and $w + dw$ and directions within the solid angle $d\Omega$ about $\vectw$. If $dN_w$ is the number of atoms with speeds between $w$ and $w + dw$, then the fraction of \emph{these} atoms whose directions lie within the solid angle $d\Omega$ is $d\Omega/4\pi$, so that the number of atoms within the speed range $dw$, in the $\theta$ range of $d\theta$ and the $\phi$ range of $d\phi$, is given by
+\begin{equation}
+d^3N_{w,\theta,\phi} = dN_w\frac{d\Omega}{4\pi},
+\eqn{5.20}
+\end{equation}
+an equation expressing the fact that \emph{atomic velocities have no preferred direction.}
+
+Now consider this group of atoms approaching a small area $dA$ of the wall of the containing vessel. Many of these atoms will undergo collisions along the way, but if we consider only those members of the group that lie within the cylinder (Fig.~\fr{5-10}) whose side is of length $w\,dt$, where $dt$ is such a short time interval that no collisions are made, then \emph{all} the $d^3N_{w,\theta,\phi}$ atoms \emph{within this cylinder} will collide with $dA$. The volume of the cylinder $dV$ is
+\begin{equation}
+dV = w\,dt\cos\theta\,dA,
+\eqn{5.21}
+\end{equation}
+and if $V$ is the total volume of the container, only the fraction $dV/V$ of the atoms will be contained within the cylinder. Therefore the number of atoms (speed range, $dw$; $\theta$ range, $d\theta$; $\phi$ range, $d\phi$) striking $dA$ in time $dt$ is expressed as
+\begin{equation}
+\text{No.\ of } w, \theta, \phi \text{ atoms striking $dA$ in time } dt = d^3N_{w,\theta,\phi}\frac{dV}{V},
+\eqn{5.22}
+\end{equation}
+which expresses the fact that \emph{atoms have no preferred location.}
+
+According to our fundamental assumptions, an atomic collision is perfectly elastic. It follows, therefore, that an atom moving with speed $w$ in a direction making an angle $\theta$ with the normal to a wall will undergo a change only in its perpendicular component of velocity, as shown in Fig.~\fr{5-10}. Furthermore, it follows that the total change in momentum per collision is%
+\ednote{Eq.~(5.23) is printed with $v$; the speed $w$ is meant, as in the lines below it.}
+\begin{equation}
+\text{Change of momentum per collision} = -2mv\cos\theta.
+\eqn{5.23}
+\end{equation}
+\[
+\setlength{\arraycolsep}{.45em}
+\begin{array}{@{}r@{\;}ccc@{}}
+\begin{array}{@{}l@{}}\text{Total change}\\ \text{of momentum}\end{array} = &
+\left[\begin{gathered}\text{No.\ of atoms}\\ \text{of speed $w$ in}\\ \text{solid angle $d\Omega$}\end{gathered}\right] &
+\left[\begin{gathered}\text{Fraction of}\\ \text{these atoms}\\ \text{striking $dA$}\\ \text{in time $dt$}\end{gathered}\right] &
+\left[\begin{gathered}\text{Change in}\\ \text{momentum}\\ \text{per collision}\end{gathered}\right]\\[5ex]
+= & \left(dN_w\dfrac{d\Omega}{4\pi}\right) & \left(\dfrac{dV}{V}\right) & (-2mw\cos\theta)\\[3ex]
+= & \left(\dfrac{dN_w}{4\pi}\sin\theta\,d\theta\,d\phi\right) & \left(\dfrac{1}{V}\,w\,dt\cos\theta\,dA\right) & (-2mw\cos\theta)\\[2.6ex]
+& [\text{Eq.~\er{5.19}}] & [\text{Eq.~\er{5.21}}] & [\text{Eq.~\er{5.23}}]
+\end{array}
+\]
+\begin{figure}[tp]
+  \centering
+  \input{figures/fig5-10}
+  \figcaption{5-10}{All the atoms in the cylinder of length $w\,dt$ strike the area $dA$ at the angle $\theta$ to the normal. The perpendicular component of velocity $w\cos\theta$ is reversed, but the parallel component $w\sin\theta$ is unchanged.}
+\end{figure}%
+% Source PDF 153
+\origpage{131}%
+The change in momentum per unit time and per unit area due to collisions from all directions is the pressure $dP_w$ exerted by the wall on the $dN_w$ gas atoms. Reversing the sign of the momentum change, we get the pressure $dP_w$ exerted by the $dN_w$ atoms \emph{on the wall}:
+\begin{equation}
+dP_w = mw^2\,\frac{dN_w}{V}\left(\frac{1}{2\pi}\int_0^{2\pi} d\phi \int_0^{\pi/2} \cos^2\theta\sin\theta\,d\theta\right).
+\eqn{5.24}
+\end{equation}
+The quantity in parentheses may be integrated at sight and is found to be $\frac13$, so that the total pressure due to atoms of all speeds is given by
+\[
+PV = \tfrac13 m\int_0^\infty w^2\,dN_w.
+\]
+% Source PDF 154
+\origpage{132}%
+The average of the square of the atomic speeds $\langle w^2\rangle$ is defined to be
+\begin{equation}
+\langle w^2\rangle = \frac{1}{N}\int_0^\infty w^2\,dN_w,
+\eqn{5.25}
+\end{equation}
+so that we have
+\begin{equation}
+PV = \frac{Nm}{3}\langle w^2\rangle.
+\eqn{5.26}
+\end{equation}
+
+From the macroscopic point of view, at the beginning of this chapter, we saw that the experimental equation of state of the ideal gas is given by Eq.~\er{5.4},
+\[
+PV = nRT.
+\]
+From the microscopic point of view of the kinetic theory of the ideal gas, we found Eq.~\er{5.26}. A comparison of these two equations leads to
+\[
+\frac{Nm}{3}\langle w^2\rangle = nRT.
+\]
+The \emph{average kinetic energy} of the gas atoms is $\frac12 m\langle w^2\rangle$. Solving for $T$, we find
+\begin{equation}
+T = \frac{2N}{3nR}\left(\tfrac12 m\langle w^2\rangle\right).
+\eqn{5.27}
+\end{equation}
+Equation~\er{5.27} provides an interpretation of temperature based on kinetic theory: \emph{Temperature is proportional to the average kinetic energy of the atoms in the} \textbf{\emph{ideal gas}}.
+
+In kinetic theory, it is assumed that atoms behave as noninteracting particles, so the potential energy of their interaction may be neglected. The only form of energy these particles may possess is translational kinetic energy. They may not possess, for example, rotational or vibrational energies. Therefore, the internal energy $U$ of the ideal monatomic gas is the sum of the kinetic energies of all its atoms:
+\[
+U = \sum_j \tfrac12 mw_j^2 = N\left(\tfrac12 m\langle w^2\rangle\right).
+\]
+Using Eq.~\er{5.27} to replace the kinetic energy, we obtain a calculated expression for the internal energy of a monatomic ideal gas,
+\begin{equation}
+\boxed{\;U = \tfrac32 nRT.\;}
+\eqn{5.28}
+\end{equation}
+The interpretation of Eq.~\er{5.28} is that the internal energy of the ideal monatomic gas, calculated from the kinetic theory of gases, is proportional to the thermodynamic temperature $T$ only, in agreement with the experimental result expressed in Eq.~\er{5.7}. In the kinetic theory of gases, the concept of temperature is primarily a foreign element, since, in fact, the individual atoms are characterized by their speed alone. But, it is suggestive that we should
+% Source PDF 155
+\origpage{133}%
+define the ideal-gas temperature $T$ in terms of the mean kinetic energy. The importance of Eq.~\er{5.28} is that it has been derived from the laws of physics and statistics, rather than being formulated from experimental data.
+
+As a result of Eq.~\er{5.28}, there is an explicit calculated function for $U(T)$ for an ideal monatomic gas. One can now calculate $C_V$ from Eq.~\er{4.13}, with the result that $C_V = \frac32 nR$, that is, $C_V$ is independent of temperature. From Eq.~\er{5.9}, $C_P$ is also independent of temperature and, for a monatomic gas, $C_P = \frac52 nR$.
+
+Equation~\er{5.28} can be rewritten using the relation of the number of particles per mole, $n = N/N_{\mathrm{A}}$, where $N_{\mathrm{A}}$ is Avogadro's number; thus,
+\[
+k = \frac{R}{N_{\mathrm{A}}} = 1.3807 \times 10^{-23}\unit{J/K},
+\]
+where $k$ is \emph{Boltzmann's constant}, given by
+\[
+U = \tfrac32\,\frac{N}{N_{\mathrm{A}}}RT = \tfrac32 NkT.
+\]
+So, we can rewrite Eq.~\er{5.27} for the average kinetic energy per particle,
+\begin{equation}
+\tfrac12 m\langle w^2\rangle = \tfrac32 kT.
+\eqn{5.29}
+\end{equation}
+In this derivation, the average energy per atom, $\frac12 m\langle w^2\rangle$, is wholly kinetic energy of translation. This is the only kind of energy that a hard, spherical atom, uninfluenced by its neighbors or fields, can possess. Therefore, we have limited ourselves to a monatomic gas only. Diatomic and polyatomic molecules can also rotate and vibrate and may, therefore, be expected to possess energies of rotation and vibration, even though there are no forces between interacting molecules.
+
+It is worthwhile, at this point, to compare the symbolism used in our treatment of kinetic theory with that used in thermodynamics. This is shown in Table~\tr{5.4}. The equation of state for the ideal monatomic gas has a simple form, namely,%
+\ednote{Eq.~(5.30) is printed $PV = nKT$; in the symbols of Table~5.4 it should read $PV = NkT$.}
+\begin{equation}
+PV = nKT.
+\eqn{5.30}
+\end{equation}
+\begin{table}[tp]
+  \small
+  \tabcaption{5.4}{Comparison of symbols}
+  \setlength{\tabcolsep}{0pt}
+  \begin{tabular}{p{.55\linewidth}p{.45\linewidth}}
+    \tablebar
+    \textbf{Thermodynamics} & \textbf{Kinetic theory}\\
+    \tablerule
+    $m = {}$Mass of system & $m = {}$Mass of particle\\
+    $n = {}$Number of moles & $N = {}$Number of particles\\
+    $M = {}$Mass per mole${} = m/n$ & $N_{\mathrm{A}} = {}$Particles per mole${} = N/n$\\
+    \hspace*{2.8em}(molar mass; molecular ``weight'') & \hspace*{3.2em}(Avogadro's number)\\
+    $R = {}$Molar gas constant & $k = {}$Boltzmann's constant${} = R/N_{\mathrm{A}}$\\
+    $V = {}$Volume & $V = {}$Volume\\
+    $\rho = {}$Mass density${} = m/V$ & \hspace*{2.4em}Number density${} = N/V$\\
+    \tableend
+  \end{tabular}
+\end{table}
+
+% Source PDF 156
+\origpage{134}%
+Of course, the severe assumptions of point-mass atoms and noninteracting atoms in the earliest version of the kinetic theory of gases were recognized as shortcomings in a discussion of \emph{real} gases. So, in 1881, van der Waals%
+\ednote{Van der Waals published this equation in his dissertation of 1873.}
+proposed an equation of state that accounted for the finite volume of the atoms themselves and interactions between atoms:
+\[
+\left(P + \frac{n^2a}{V^2}\right)(V - nb) = nRT,
+\]
+where the constant $a$ accounts for cohesive forces between atoms, thereby decreasing the measured pressure $P$, and $b$ accounts for the volume occupied by the atoms themselves inside the system volume $V$.
+
+\problems
+
+\begin{problem}{5.1}
+A stream of air moves with a speed $w$. Assume that a mass $m$ of air is stopped adiabatically by an obstacle.
+\begin{parts}
+\item Prove that the rise in temperature of this mass of air is given by
+\[
+\Delta T = \frac{w^2M}{5R},
+\]
+where $M$ is the molar mass of air.
+\item Calculate $\Delta T$ when $w = 600\unit{miles/h}$.
+\item Apply the equation in part (\emph{a}) to a meteor moving through a stationary atmosphere at a speed of 20\,miles/s. What would happen?
+\end{parts}
+\end{problem}
+
+\begin{problem}{5.2}
+A vertical tank of length greater than 0.76\,m has its top end closed by a tightly fitting frictionless piston of negligible weight. The air inside the cylinder is at an absolute pressure of 1\,atm (1\,atm${} = 101{,}325$\,Pa). The piston is depressed by pouring mercury on it slowly, so that the temperature of the air is maintained constant. What is the height of the air column when mercury starts to spill over the top of the cylinder?
+\end{problem}
+
+\begin{problem}{5.3}
+Mercury is poured into the open end of a J-shaped glass tube, which is closed at the short end, trapping air in that end. How much mercury can be poured in before the mercury overflows? Assume air to act like an ideal gas. The long and short arms are 1\,m and 0.5\,m long, respectively, and effects due to the curvature of the bottom may be neglected. Take atmospheric pressure to be 76\,cm Hg.
+\end{problem}
+
+\begin{problem}{5.4}
+A cylindrical cocktail glass 15\,cm high and 35\,cm$^2$ in cross section contains water up to the 10-cm mark. A card is placed over the top and held there while the glass is inverted. When the support for the card is removed, what mass of water must leave the glass in order that the rest of the water will remain in the glass, if one neglects the weight of the card? (\emph{Caution}: Try this over a sink.)
+\end{problem}
+
+\begin{problem}{5.5}
+Two bulbs containing air, one of which has a volume three times the other, are connected by a tube of negligible volume and are initially at the same temperature. To what temperature must the air in the larger bulb be raised in order that the pressure be doubled? Neglect heat conduction through the air in the connecting tube.
+\end{problem}
+
+% Source PDF 157
+\begin{problem}{5.6}
+\origpage{135}%
+Expand the following equations in the form
+\[
+Pv = RT(\mathit{1} + BP + CP^2 + \cdots),
+\]
+and determine the second virial coefficient $B$ in each case:
+\begin{parts}
+\setlength{\itemsep}{1.2ex}
+\item $\displaystyle\left(P + \frac{a}{v^2}\right)(v - b) = RT$ \qquad (van der Waals equation of state).
+\item $\displaystyle\left(Pe^{a/RTv}\right)(v - b) = RT$ \qquad (Dieterici equation of state).
+\item $\displaystyle\left(P + \frac{a}{v^2T}\right)(v - b) = RT$ \qquad (Berthelot equation of state).
+\item $\displaystyle\left[P + \frac{a}{(v + c)^2T}\right](v - b) = RT$ \qquad (Clausius equation of state).
+\item $\displaystyle Pv = RT\left(\mathit{1} + \frac{B'}{v} + \frac{C'}{v^2} + \cdots\right)$ \qquad (another type of virial expansion).
+\end{parts}
+\end{problem}
+
+\begin{problem}{5.7}
+An ideal gas is contained in a cylinder equipped with a frictionless, nonleaking piston of area $A$. When the pressure is atmospheric $P_0$, the piston face is a distance $l$ from the closed end. The gas is compressed by moving the piston a distance $x$. Calculate the spring constant $\tension/x$ of the gas:
+\begin{parts}
+\item Under isothermal conditions.
+\item Under adiabatic conditions.
+\item In what respect is a gas cushion superior to a steel spring?
+\item Using Eq.~\er{4.14}, show that $C_P - C_V = nR$ for the ideal gas.
+\end{parts}
+\end{problem}
+
+\begin{problem}{5.8}
+The temperature of an ideal gas in a tube of very small, constant cross-sectional area varies linearly from one end ($x = 0$) to the other end ($x = L$) according to the equation
+\[
+T = T_0 + \frac{T_L - T_0}{L}\,x.
+\]
+If the volume of the tube is $V$ and the pressure $P$ is uniform throughout the tube, show that the equation of state for $n$ moles of gas is given by
+\[
+PV = nR\,\frac{T_L - T_0}{\ln(T_L/T_0)}.
+\]
+Show that, when $T_L = T_0 = T$, the equation of state reduces to the obvious one, $PV = nRT$.
+\end{problem}
+
+\begin{problem}{5.9}
+Prove that the work done \emph{by} an ideal gas with constant heat capacities during a quasi-static adiabatic expansion is equal to:%
+\ednote{The expressions (\emph{a}) to (\emph{c}) follow the sign convention of the book, $W = -\int P\,dV$: they are negative in an expansion and give the work done \emph{on} the gas.}
+\begin{parts}
+\setlength{\itemsep}{1.2ex}
+\item $W = -C_V(T_i - T_f)$.
+\item $W = \dfrac{P_fV_f - P_iV_i}{\gamma - 1}$.
+% Source PDF 158
+\origpage{136}%
+\item $W = \dfrac{P_fV_f}{\gamma - 1}\left[1 - \left(\dfrac{P_i}{P_f}\right)^{(\gamma-1)/\gamma}\right]$.
+\end{parts}
+\end{problem}
+
+\begin{problem}{5.10}
+\begin{parts}
+\item Show that the heat transferred during an infinitesimal quasi-static process of an ideal gas can be written
+\[
+\dbar Q = \frac{C_V}{nR}\,V dP + \frac{C_P}{nR}\,P dV.
+\]
+Applying this equation to an adiabatic process, show that $PV^\gamma = \text{const.}$
+\item An ideal gas of volume 0.05\,ft$^3$ and pressure 120\,lb/in$^2$ undergoes a quasi-static adiabatic expansion until the pressure drops to 15\,lb/in$^2$. Assuming $\gamma$ to remain constant at the value 1.4, calculate the final volume. Calculate the work.
+\end{parts}
+\end{problem}
+
+\begin{problem}{5.11}
+\begin{parts}
+\item Derive the following formula for a quasi-static adiabatic process for the ideal gas, assuming $\gamma$ to be constant:
+\[
+TV^{\gamma-1} = \text{const.}
+\]
+\item At about 0.1\,ms after detonation of a 20-kiloton nuclear fission bomb, the ``fireball'' consists of a sphere of gas with a radius of about 40\,ft and a uniform temperature of 300,000\,K. Making rough assumptions, estimate the radius at a temperature of 3000\,K.
+\end{parts}
+\end{problem}
+
+\begin{problem}{5.12}
+\begin{parts}
+\item Derive the following formula for a quasi-static adiabatic process for the ideal gas, assuming $\gamma$ to be constant:
+\[
+\frac{T}{P^{(\gamma-1)/\gamma}} = \text{const.}
+\]
+\item Helium ($\gamma = \frac53$) at 300\,K and 1\,atm pressure is compressed quasi-statically and adiabatically to a pressure of 5\,atm. Assuming that the helium behaves like the ideal gas, calculate the final temperature.
+\end{parts}
+\end{problem}
+
+\begin{problem}{5.13}
+A horizontal, insulated cylinder contains a frictionless nonconducting piston. On each side of the piston is 54 liters of an inert monatomic ideal gas at 1\,atm and 273\,K. Heat is slowly supplied to the gas on the left side until the piston has compressed the gas on the right side to 7.59\,atm.
+\begin{parts}
+\item How much work is done on the gas on the right side?
+\item What is the final temperature of the gas on the right side?
+\item What is the final temperature of the gas on the left side?
+\item How much heat was added to the gas on the left side?
+\end{parts}
+\end{problem}
+
+\begin{problem}{5.14}
+An evacuated bottle with nonconducting walls is connected through a valve to a large supply of gas, where the pressure is $P_0$ and the temperature is $T_0$. The valve is opened slightly, and helium flows into the bottle until the pressure inside the bottle is $P_0$. Assuming that the helium behaves like an ideal gas with constant heat capacities, show that the final temperature of the helium in the bottle is $\gamma T_0$.
+\end{problem}
+
+\begin{problem}{5.15}
+A thick-walled insulated chamber contains $n_i$ moles of helium at high pressure $P_i$. It is connected through a valve with a large, almost empty container of helium at constant pressure $P_0$, very nearly atmospheric. The valve is opened slightly, and
+% Source PDF 159
+\origpage{137}%
+the helium flows slowly and adiabatically into the container until the pressures on the two sides of the valve are equal. Assuming the helium to behave like an ideal gas with constant heat capacities, show that:
+\begin{parts}
+\item The final temperature of the gas in the chamber is
+\[
+T_f = T_i\left(\frac{P_f}{P_i}\right)^{(\gamma-1)/\gamma}.
+\]
+\item The number of moles left in the chamber is
+\[
+n_f = n_i\left(\frac{P_f}{P_i}\right)^{1/\gamma}.
+\]
+\item The final temperature of the gas in the container is
+\[
+T_f = \frac{T_i}{\gamma}\,\frac{1 - P_f/P_i}{1 - (P_f/P_i)^{1/\gamma}}.
+\]
+\end{parts}
+(\emph{Hint}: See Prob.~\probr{4.9}.)
+\end{problem}
+
+\begin{problem}{5.16}
+\begin{parts}
+\item If $y$ is the height above sea level, show that the decrease of atmospheric pressure due to a rise of $dy$ is given by
+\[
+\frac{dP}{P} = -\frac{Mg}{RT}\,dy,
+\]
+where $M$ is the molar mass of air, $g$ is the acceleration of gravity, and $T$ is the temperature at the height $y$.
+\item If the decrease of pressure in part (\emph{a}) is due to an adiabatic expansion, show that
+\[
+\frac{dP}{P} = \frac{\gamma}{\gamma - 1}\,\frac{dT}{T}.
+\]
+\item From parts (\emph{a}) and (\emph{b}), using some of the numerical data of Sec.~\sr{5.7}, calculate $dT/dy$ in kelvin per kilometer.
+\end{parts}
+\end{problem}
+
+\begin{problem}{5.17}
+A steel ball of mass 10\,g is placed in the tube of cross-sectional area 1\,cm$^2$ in R\"uchhardt's apparatus. The tube is connected to a jar of air having a capacity of 5 liters, the pressure of the air being 76\,cm Hg.
+\begin{parts}
+\item What is the period of vibration for the ball?
+\item If the ball is held initially at a position where the air pressure is exactly atmospheric and then allowed to fall, how far will the ball drop before it starts to come up?
+\end{parts}
+\end{problem}
+
+\begin{problem}{5.18}
+Carbon dioxide is contained in R\"uchhardt's apparatus, which has a volume of 5270\,cm$^3$. A ball of mass 16.65\,g, placed in the tube of cross-sectional area 2.01\,cm$^2$, vibrates with a period of 0.834\,s. What is $\gamma$ when the barometer reads 72.3\,cm?
+\end{problem}
+
+\begin{problem}{5.19}
+Mercury is poured into a U-tube open at both ends until the total length of mercury is $h$.
+\begin{parts}
+\item If the level of mercury on one side of the tube is depressed and the mercury is allowed to oscillate with small amplitude, show that, neglecting friction, the period $\tau_1$ is given by
+\[
+\tau_1 = 2\pi\sqrt{\frac{h}{2g}}.
+\]
+% Source PDF 160
+\origpage{138}%
+\item One end of the U-tube is now closed so that the length of the entrapped air column is $L$, and again the mercury is caused to oscillate. Assuming friction to be negligible, the air to be ideal, and the changes of volume to be adiabatic, show that the period $\tau_2$ is now
+\[
+\tau_2 = 2\pi\sqrt{\frac{h}{2g + \gamma h_0g/L}},
+\]
+where $h_0$ is the height of the barometric column.
+\item Show that
+\[
+\gamma = \frac{2L}{h_0}\left(\frac{\tau_1^2}{\tau_2^2} - 1\right).
+\]
+\end{parts}
+\end{problem}
+
+\begin{problem}{5.20}
+Prove that the expression for the speed of a longitudinal wave in an ideal gas may be written
+\[
+w = \sqrt{\pdc{P}{\rho}{S}}.
+\]
+\end{problem}
+
+\begin{problem}{5.21}
+What is the speed of a longitudinal wave in argon at 293\,K?
+\end{problem}
+
+\begin{problem}{5.22}
+A standing wave of frequency 1100\,Hz in a column of methane at 293\,K produces nodes that are 20\,cm apart. What is $\gamma$?
+\end{problem}
+
+\begin{problem}{5.23}
+The speed of a longitudinal wave in a mixture of helium and neon at 300\,K was found to be 758\,m/s. What is the composition of the mixture?
+\end{problem}
+
+\begin{problem}{5.24}
+The molar mass of iodine is 127\,g. A standing wave in iodine vapor at 400\,K produces nodes that are 6.77\,cm apart when the frequency is 1000\,Hz. Is iodine vapor monatomic or diatomic?
+\end{problem}
+
+\begin{problem}{5.25}
+An open glass tube of uniform cross-section is bent into the shape of an L. One arm is immersed in a liquid of density $\rho$, and the other arm of length $l$ remains in the air in a horizontal position. The tube is rotated with constant angular speed $\omega$ about the axis of the vertical arm. Prove that the height $y$ to which the liquid rises in the vertical arm is equal to
+\[
+y = \frac{P_0(1 - e^{-\omega^2L^2M/2RT})}{g\rho},
+\]
+where $P_0$ is atmospheric pressure,%
+\ednote{The $L$ in the exponent is the length $l$ of the horizontal arm.}
+$M$ is the molar mass of air, and $g$ is the acceleration of gravity.
+\end{problem}
+
+\begin{problem}{5.26}
+One mole of an ideal paramagnetic gas obeys Curie's law, with a Curie constant $C_{\text{C}}$. Assume that the internal energy $U$ is a function of $T$ only, so that $dU = C_{V,\Mtot}\,dT$, where $C_{V,\Mtot}$ is a constant heat capacity.
+\begin{parts}
+\item Show that the equation of the family of adiabatic surfaces is
+\[
+\frac{C_{V,\Mtot}}{nR}\ln T + \ln V = \frac{\mu_0\Mtot^2}{2nRC_{\text{C}}} + \ln A,
+\]
+where $A$ is a constant for one surface.
+% Source PDF 161
+\origpage{139}%
+\item Sketch one of these surfaces on a $TV\!\Mtot$ diagram.
+\end{parts}
+\end{problem}
+
+\begin{problem}{5.27}
+The definition of the average speed of a particle in an ideal gas is
+\[
+\langle w\rangle = \frac{\displaystyle\sum_j w_j}{N}.
+\]
+Prove that the number of particles striking a unit area of the wall of the container in unit time is equal to
+\[
+\frac{N\langle w\rangle}{4V}.
+\]
+\end{problem}
+
+\begin{problem}{5.28}
+The root-mean-square speed $w_{\text{rms}}$ is defined as $\sqrt{\langle w\rangle^2}$.%
+\ednote{The radicand is printed $\langle w\rangle^2$; the mean of the squares, $\langle w^2\rangle$, is meant.}
+Show that:
+\begin{parts}
+\setlength{\itemsep}{1ex}
+\item $w_{\text{rms}} = \sqrt{\dfrac{3kT}{m}}$.
+\item $w_{\text{rms}} = \sqrt{3/\gamma}$ \qquad times the speed of sound.
+\end{parts}
+\end{problem}

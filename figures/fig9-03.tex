@@ -1,0 +1,26 @@
+\begin{tikzpicture}[scan]
+% phase diagram (PT) for H2O
+\draw[axis] (107,544.1) -- (107.2,371.7);
+\draw[axis] (107,544.1) -- (311,544.1);
+\draw[line width=.5pt,dash pattern=on 1.8pt off 1.8pt] (240,390.4) -- (239.9,544.1);
+% the three curves meet at the triple point
+\draw[curve,line width=1.6pt] (138.9,390.4) .. controls (140.46,436.71) and (145.8,482.77) .. (151.5,528.7);
+\draw[curve,line width=1.6pt] (107,544.1) .. controls (120.83,540.56) and (140.63,539.15) .. (151.5,528.7);
+\draw[curve,line width=1.6pt] (151.5,528.7) .. controls (171.27,526.17) and (189.03,515.84) .. (203.65,502.52) .. controls (218.27,489.2) and (229.77,472.89) .. (239.9,456);
+\node[dot,minimum size=1.65mm] at (239.9,456) {};
+\node[lab,anchor=east] at (102.8,374.3) {Pressure $P$};
+\node[lab,anchor=west] at (161,397.6) {Fusion curve};
+\draw[pointer] (158.5,397.2) -- (139.9,402.6);
+\node[lab] at (124,435.8) {Solid}; \node[lab] at (124,445) {region};
+\node[lab] at (189,435.3) {Liquid}; \node[lab] at (189,444.5) {region};
+\node[lab] at (255.8,450.4) {Critical}; \node[lab] at (255.8,459.6) {point};
+\node[lab,anchor=east] at (212.1,469.7) {Vaporization curve};
+\draw[pointer] (213.3,470) -- (224.3,478.4);
+\node[lab] at (169.4,497.6) {Triple}; \node[lab] at (169.4,506.8) {point};
+\draw[pointer] (166.6,511) -- (152.9,527.2);
+\node[lab] at (221,509.2) {Vapor}; \node[lab] at (221,518.4) {region};
+\node[lab] at (270.4,508.6) {Gaseous}; \node[lab] at (270.4,517.8) {region};
+\node[lab,anchor=west] at (163.3,538.4) {Sublimation curve};
+\draw[pointer] (161.2,537.5) -- (144.2,534.3);
+\node[lab,anchor=east] at (312,554.2) {Temperature $T$};
+\end{tikzpicture}

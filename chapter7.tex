@@ -1,0 +1,461 @@
+% Chapter 7 (book pages 168--185, source PDF 190--207)
+% Source PDF 190
+\chapter[The Carnot Cycle and the Thermodynamic Temperature Scale]{The Carnot Cycle and the\\ Thermodynamic Temperature Scale}\label{ch:7}
+\chaptermark{The Carnot Cycle}
+\origpage{168}%
+
+\sect{Carnot Cycle}
+
+During a part of the cycle performed by the working substance in an engine, some heat is absorbed from a hotter reservoir; during another part of the cycle, a smaller amount of heat is rejected to a cooler reservoir. Therefore, the engine is said to operate between these two reservoirs. Since it is a fact of experience that some heat is always rejected to the cooler reservoir, the efficiency of an actual engine is never 100 percent. If we assume that we have at our disposal two reservoirs at given temperatures, it is important to answer the following questions: (1) What is the maximum thermal efficiency that can be achieved by an engine operating between these two reservoirs, inasmuch as 100 percent efficiency is not allowed by the second law? (2) What are the characteristics of such an engine? (3) Of what effect is the nature of the working substance?
+
+The importance of these questions was recognized by Nicolas L\'eonard Sadi Carnot, a brilliant young French engineer who, in 1824, before the first law of thermodynamics was firmly established, described in a paper entitled ``R\'eflexions sur la Puissance Motrice du Feu'' (``Reflections on the Motive Power of Fire'') an ideal engine operating in a particularly simple cycle known today as the \emph{Carnot cycle}.
+
+In describing and explaining the behavior of the idealized heat engine, Carnot made use of three terms: \emph{feu}, \emph{chaleur}, and \emph{calorique}. By \emph{feu}, he meant fire or flame, and, when the word is so translated, no misconceptions arise. Carnot gave, however, no definitions for \emph{chaleur} and \emph{calorique}, but in a footnote stated that they had the same meaning. If both of these words are translated as heat, then Carnot's reasoning is contrary to the first law of thermodynamics. There is, however, some evidence that, in spite of the
+% Source PDF 191
+\origpage{169}%
+unfortunate footnote, Carnot did not mean the same thing by \emph{chaleur} and \emph{calorique}. Carnot used \emph{chaleur} when referring to heat in general, but when referring to the motive power of fire that is brought about when heat enters an engine at high temperature and leaves at low temperature, he used the expression \emph{chute de calorique}, never \emph{chute de chaleur}. It is the opinion of some scientists that Carnot had in the back of his mind the concept of entropy, for which he reserved the term \emph{calorique}. This seems incredible, and yet it is a remarkable circumstance that, if the expression \emph{chute de calorique} is translated as ``fall of entropy,'' many of the objections to Carnot's work raised by Kelvin, Clapeyron, Clausius, and others are no longer valid. In spite of possible mistranslation, Kelvin recognized the importance of Carnot's ideas and put them in the form in which they appear today.
+
+A Carnot cycle is a set of processes that can be performed by any thermodynamic system whatsoever, whether hydrostatic, chemical, electrical, magnetic, or otherwise. The system or working substance is imagined first to be in thermal equilibrium with a reservoir at the low temperature $T_L$. Four processes are then performed in the following order:
+\begin{enumerate}
+\item A reversible adiabatic process is performed in such a direction that the temperature rises to that of the high-temperature reservoir, $T_H$.
+\item The working substance is maintained in contact with the reservoir at $T_H$, and a reversible isothermal process is performed in such a direction and to such an extent that heat $|Q_H|$ is absorbed from the reservoir.
+\item A reversible adiabatic process is performed in a direction opposite to process 1 until the temperature drops to that of the low-temperature reservoir, $T_L$.
+\item The working substance is maintained in contact with the reservoir at $T_L$, and a reversible isothermal process is performed in a direction opposite to process 2 until the working substance and the surroundings are in their initial states. During this process, heat $|Q_L|$ is rejected to the low-temperature reservoir.
+\end{enumerate}
+
+An engine operating in a Carnot cycle is called a \emph{Carnot engine}. A Carnot engine operates between two reservoirs in a particularly simple way. All the absorbed heat enters the system at a \emph{constant} high temperature, namely, that of the hotter reservoir. Also, all the rejected heat leaves the system at a \emph{constant} low temperature, that of the cooler reservoir. Notice that the exchange of heat in the Carnot cycle is unlike the situation for idealized real engines, which need a series of reservoirs to exchange heat during the constant-volume or constant-pressure processes in order to achieve reversibility. In the Carnot cycle, a \emph{single} reservoir exchanges heat during a constant-temperature process. Since all four processes are reversible, \emph{the Carnot engine is a reversible engine.}
+
+% Source PDF 192
+\sect{Examples of Carnot Cycles}
+\origpage{170}%
+
+The simplest example of a Carnot cycle is that of a gas (not necessarily an ideal gas) depicted on a $PV$ diagram in Fig.~\fr{7-1}. The dashed lines marked $T_H$ and $T_L$ are isothermal curves. The gas is initially in the state represented by the point 1. The four processes are then:
+\begin{enumerate}
+\item Process $1 \rightarrow 2$, reversible adiabatic compression until the temperature rises to $T_H$.
+\item Process $2 \rightarrow 3$, reversible isothermal expansion until any desired point, such as 3, is reached.
+\item Process $3 \rightarrow 4$, reversible adiabatic expansion until the temperature drops to $T_L$.
+\item Process $4 \rightarrow 1$, reversible isothermal compression until the original state is reached.
+\end{enumerate}
+During the isothermal expansion $2 \rightarrow 3$, heat $|Q_H|$ is absorbed from the hotter reservoir at $T_H$. During the isothermal compression $4 \rightarrow 1$, heat $|Q_L|$ is rejected to the cooler reservoir at $T_L$.
+
+\begin{figure}[tp]
+  \begin{minipage}[b]{.58\linewidth}\input{figures/fig7-01}\end{minipage}\hfill
+  \begin{minipage}[b]{.39\linewidth}
+    \figcaption{7-1}{Carnot cycle of a real gas.}
+  \end{minipage}
+\end{figure}
+
+\begin{figure}[tp]
+  \begin{minipage}[b]{.58\linewidth}\input{figures/fig7-02}\end{minipage}\hfill
+  \begin{minipage}[b]{.39\linewidth}
+    \figcaption{7-2}{Carnot cycle of a mixture of liquid and vapor, such as water, plotted with pressure as a function of volume. To the left of the dashed line marked $L_AL_B$, the substance is completely liquefied; to the right of the dashed line marked $V_AV_B$, the substance is completely vaporized.}
+  \end{minipage}
+\end{figure}
+
+For a two-phase system, such as steam and water, the Carnot cycle has a shape quite different from a gaseous system. This is shown on a $PV$ diagram in Fig.~\fr{7-2}. The dashed line $L_AV_A$ denotes the isothermal and isobaric vaporization of the liquid at the higher temperature $T_H$; the (dashed) line $L_BV_B$ denotes the isothermal and isobaric condensation of the vapor at the lower temperature $T_L$. Any point between the dashed lines $L$ and $V$ represents a
+% Source PDF 193
+\origpage{171}%
+mixture of liquid and vapor. Starting at the point 1, the four processes in the Carnot cycle are as follows:
+\begin{enumerate}
+\item Process $1 \rightarrow 2$, reversible adiabatic compression until the temperature rises to $T_H$.
+\item Process $2 \rightarrow 3$, reversible isothermal isobaric vaporization until any arbitrary point, such as 3, is reached.
+\item Process $3 \rightarrow 4$, reversible adiabatic expansion until the temperature drops to $T_L$.
+\item Process $4 \rightarrow 1$, reversible isothermal isobaric condensation until the initial state is reached.
+\end{enumerate}
+During the isothermal vaporization $2 \rightarrow 3$, heat $|Q_H|$ is absorbed from the hotter reservoir at $T_H$. During the isothermal condensation $4 \rightarrow 1$, heat $|Q_L|$ is rejected to the cooler reservoir at $T_L$.
+
+A Carnot cycle using an electrochemical cell (acid battery) is depicted on an $\emf Z$ diagram in Fig.~\fr{7-3}. The (dashed) lines marked $T_H$ and $T_L$ represent isothermal and constant emf curves at the two temperatures of the reservoirs. The point 1 indicates that the cell is well charged. The four processes are:
+\begin{enumerate}
+\item Process $1 \rightarrow 2$, reversible adiabatic flow of charge from $-$ to $+$ in the external circuit until the temperature rises to $T_H$.
+\item Process $2 \rightarrow 3$, reversible isothermal flow of charge from $+$ to $-$ in the external circuit until an arbitrary point 3 is reached.
+\item Process $3 \rightarrow 4$, reversible adiabatic flow of charge until the temperature drops to $T_L$.
+\item Process $4 \rightarrow 1$, reversible isothermal flow of charge until the initial state is restored.
+\end{enumerate}
+% Source PDF 194
+\origpage{172}%
+\begin{figure}[tp]
+  \begin{minipage}[b]{.56\linewidth}\input{figures/fig7-03}\end{minipage}\hfill
+  \begin{minipage}[b]{.41\linewidth}
+    \figcaption{7-3}{Carnot cycle of an electrochemical cell.}
+  \end{minipage}
+\end{figure}%
+During the isothermal process $2 \rightarrow 3$, heat $|Q_H|$ is absorbed from the hotter reservoir at $T_H$. During the isothermal process $4 \rightarrow 1$, heat $|Q_L|$ is rejected to the cooler reservoir at $T_L$.
+
+As a last example of a Carnot cycle, that of a paramagnetic substance which obeys Curie's law is shown on an $\Hfield\Mtot$ diagram in Fig.~\fr{7-4}. The (dashed) lines $0T_H$ and $0T_L$ represent isothermal lines at the temperatures $T_H$ and $T_L$, respectively. Starting at point 1, the four processes are:
+\begin{enumerate}
+\item Process $1 \rightarrow 2$, reversible adiabatic magnetization until the temperature rises to $T_H$.
+\item Process $2 \rightarrow 3$, reversible isothermal demagnetization until an arbitrary point 3 is reached.
+\item Process $3 \rightarrow 4$, reversible adiabatic demagnetization until the temperature drops to $T_L$.
+\item Process $4 \rightarrow 1$, reversible isothermal magnetization until the initial state is reached.
+\end{enumerate}
+During the isothermal demagnetization $2 \rightarrow 3$, heat $|Q_H|$ is absorbed from the hotter reservoir at $T_H$. During the isothermal magnetization $4 \rightarrow 1$, heat $|Q_L|$ is rejected to the cooler reservoir at $T_L$.
+
+\begin{figure}[tp]
+  \centering\input{figures/fig7-04}
+  \figcaption{7-4}{Carnot cycle of a paramagnetic substance.}
+\end{figure}
+
+The net work done in one cycle by any Carnot engine can be adjusted to any arbitrary amount by choosing the position of the point 3, that is, by adjusting the extent of the isothermal process $2 \rightarrow 3$, which controls the amount of heat $|Q_H|$ from the high-temperature reservoir. The nature of the working substance determines the thermodynamic coordinates used to plot a Carnot cycle, as well as the shape of the cycle. It will be shown, however, in the next chapter that it is possible to find two thermodynamic coordinates that
+% Source PDF 195
+\origpage{173}%
+form a rectangle for the graph of a Carnot cycle with \emph{any} working substance. Consequently, we shall represent a Carnot engine symbolically with the aid of a rectangle, as shown in Fig.~\fr{7-5}(\emph{a}). The letter $R$ inside the rectangle indicates that the Carnot cycle is a reversible cycle.
+
+If an engine is to operate between only two reservoirs and still operate in a \emph{reversible} cycle, then it must be a Carnot engine. For example, if an Otto cycle were performed between only two reservoirs, the heat transfers in the two isochoric processes would involve finite temperature differences and, therefore, could not be reversible. Conversely, if the Otto cycle were performed reversibly, it would require a series of reservoirs, not merely two reservoirs at different temperatures. The expression ``Carnot engine,'' therefore, means ``an ideal engine operating reversibly between only two reservoirs without the need for work to be done on the system.''
+
+\sect{Carnot Refrigerator}
+
+\begin{figure}[tp]
+  \centering\input{figures/fig7-05}
+  \figcaption{7-5}{Schematic representation of (\emph{a}) the Carnot engine, and (\emph{b}) the Carnot refrigerator.}
+\end{figure}
+
+Since a Carnot cycle consists of reversible processes, it may be performed in either direction. When it is performed in a direction opposite to that shown in the examples, it is a refrigeration cycle. A Carnot refrigerator is represented symbolically in Fig.~\fr{7-5}(\emph{b}). \emph{The important feature of a Carnot refrigeration
+% Source PDF 196
+\origpage{174}%
+cycle, which distinguishes it from any general reversed engine cycle, is that the quantities $|Q_H|$, $|Q_L|$, and $|W|$ are numerically equal to those quantities when the cycle is performed in the opposite direction.} For example, exactly the same amount of heat that is absorbed by the Carnot engine from the high-temperature reservoir is rejected to the high-temperature reservoir when the cycle is reversed. This would not be the case if the cycle were irreversible, because of dissipative effects.
+
+\sect{Carnot's Theorem and Corollary}
+
+We are now ready to prove Carnot's theorem, which is stated as follows: \emph{No heat engine operating between two given reservoirs can be more efficient than a Carnot engine operating between the same two reservoirs.} Imagine a Carnot engine $R$, which is reversible, and any other engine $I$, which is irreversible, working between the same two reservoirs and adjusted so that they both deliver the same amount of work $|W|$. Thus:
+\par\medskip
+\noindent
+\begin{minipage}[t]{.48\linewidth}
+\raggedright\centerline{Carnot engine $R$}\smallskip
+\begin{enumerate}
+\item Absorbs heat $|Q_H|$ from the high-temperature reservoir.
+\item Performs work $|W|$.
+\item Rejects heat $Q_H| - |W|$ to the low-temperature reservoir.\textsuperscript{*}
+\item Efficiency $\eta_R = |W|/|Q_H|$.
+\end{enumerate}
+\end{minipage}\hfill
+\begin{minipage}[t]{.48\linewidth}
+\raggedright\centerline{Irreversible engine $I$}\smallskip
+\begin{enumerate}
+\item Absorbs heat $|Q_H'|$ from the high-temperature reservoir.
+\item Performs work $|W|$.
+\item Rejects heat $|Q_H'| - |W|$ to the low-temperature reservoir.
+\item Efficiency $\eta_I = |W|/|Q_H'|$.
+\end{enumerate}
+\end{minipage}%
+% an \ednote cannot leave a minipage: its mark is set above, its text here
+\begingroup\stepcounter{ednote}\renewcommand{\thefootnote}{*}%
+\footnotetext[0]{\normalfont\footnotesize\emph{Transcription note.} The bar before $Q_H$ is missing in the book; read $|Q_H| - |W|$.}\endgroup
+\par\bigskip
+% Source PDF 197
+\origpage{175}%
+Let us assume that the efficiency of the engine $I$ is greater than that of $R$. Thus,
+\[
+\eta_I > \eta_R,
+\]
+\wordeq{or}{\frac{|W|}{|Q_H'|} > \frac{|W|}{|Q_H|},}
+\wordeq{so,}{|Q_H| > |Q_H'|.}
+
+\begin{figure}[tp]
+  \begin{minipage}[b]{.46\linewidth}\input{figures/fig7-06}\end{minipage}\hfill
+  \begin{minipage}[b]{.5\linewidth}
+    \figcaption{7-6}{Irreversible engine $I$ operating a Carnot refrigerator $R$.}
+  \end{minipage}
+\end{figure}
+
+Now let the engine $I$ drive the Carnot engine $R$ backward as a Carnot refrigerator. This is shown symbolically in Fig.~\fr{7-6}. The engine and the refrigerator coupled together in this way constitute a self-contained machine, since all the work needed to operate the refrigerator is supplied by the engine. The net heat extracted from the low-temperature reservoir is
+\[
+(|Q_H| - |W|) - (|Q_H'| - |W|) = |Q_H| - |Q_H'|,
+\]
+which is positive. The net heat delivered to the high-temperature reservoir is also $|Q_H| - |Q_H'|$. Therefore, the effect of this self-contained machine is to transfer $|Q_H| - |Q_H'|$ units of heat from a low-temperature reservoir to a high-temperature reservoir without work being done by the surroundings. Since this device violates the second law of thermodynamics (Clausius statement), our original assumption that $\eta_I > \eta_R$ is false and Carnot's theorem is proved. We may express this result in symbols, thus:
+\begin{equation}
+\eta_I \leq \eta_R.
+\eqn{7.1}
+\end{equation}
+
+The following corollary to Carnot's theorem may be easily proved: \emph{All Carnot engines operating between the same two reservoirs have the same efficiency.} Consider two Carnot engines $R_1$ and $R_2$, operating between the same
+% Source PDF 198
+\origpage{176}%
+two reservoirs. If we imagine $R_1$ driving $R_2$ backward, then Carnot's theorem states that
+\[
+\eta_{R_1} \leq \eta_{R_2}.
+\]
+If $R_2$ drives $R_1$ backward, then
+\[
+\eta_{R_2} \leq \eta_{R_1}.
+\]
+But, the efficiency of the first reversible engine cannot be both less than or equal to the efficiency of the second reversible engine, as well as greater than or equal to the efficiency of the second reversible engine. Therefore, it follows that the efficiencies can only be equal:
+\begin{equation}
+\eta_{R_1} = \eta_{R_2}.
+\eqn{7.2}
+\end{equation}
+It is clear from the above result that the nature of the working substance which is undergoing the Carnot cycle has no influence on the efficiency of the Carnot engine.
+
+To summarize, the maximum thermal efficiency that can be achieved by a heat engine operating between two heat reservoirs at different temperatures is the efficiency of a Carnot engine operating between the same two reservoirs. The essential characteristic of a Carnot engine is that it is reversible and operates between two reservoirs, rather than two series of reservoirs. The superior efficiency of the Carnot cycle is due to its absorbing all heat at the highest temperature and rejecting all heat at the lowest temperature. Furthermore, a Carnot engine is independent of the working substance of the system.
+
+\sect{The Thermodynamic Temperature Scale}
+
+In Chap.~\chr{1}, it was pointed out that the zeroth law of thermodynamics establishes the basis for the measurement of temperature, but an empirical temperature scale must be defined in terms of the thermometric property of a specific substance and thermometer, such as the ideal-gas temperature scale using the constant-volume gas thermometer. A temperature scale that is independent of the nature of the working substance, which is called an \emph{absolute} or \emph{thermodynamic} temperature scale, would be most desirable. In Sec.~\sr{7.4}, it was proven that the efficiency of a Carnot cycle is independent of the working substance and depends only on temperature. The Carnot engine provides the basis for the thermodynamic temperature scale.
+
+A Carnot engine absorbing $|Q_H|$ units of heat from a reservoir at a higher temperature $T_H$ and rejecting $|Q_L|$ units of heat to a reservoir at a lower temperature $T_L$ has an efficiency $\eta_R$ that is independent of the nature of the working substance. The thermal efficiency is given by Eq.~\er{6.2}, namely,
+% Source PDF 199
+\origpage{177}%
+\[
+\eta_R = 1 - \frac{|Q_L|}{|Q_H|}.
+\]
+The efficiency depends only on the two temperatures of the reservoirs,
+\[
+\eta_R = \phi(T_H, T_L),
+\]
+where $\phi(T_H, T_L)$ is an unknown function of the two temperatures. Rearranging the above two equations, we get
+\begin{equation}
+\frac{|Q_H|}{|Q_L|} = \frac{1}{1 - \phi(T_H, T_L)} = f(T_H, T_L),
+\eqn{7.3}
+\end{equation}
+where $f(T_H, T_L)$ is also an unknown function of the two temperatures.
+
+Let us apply Eq.~\er{7.3} to the three Carnot engines operating between the three reservoirs shown in Fig.~\fr{7-7}, where $T_1 > T_3 > T_2$. For engine $R_A$,
+\[
+\frac{|Q_1|}{|Q_2|} = f(T_1, T_2).
+\]
+Now consider the second Carnot engine $R_B$ and third Carnot engine $R_C$. Since the heat $|Q_3|$ rejected by the second Carnot engine $R_B$ is absorbed by the third Carnot engine $R_C$, both engines working together are equivalent to the first Carnot engine $R_A$. Thus, engine $R_B$ absorbs the same heat $|Q_1|$ from the reservoir at $T_1$ that engine $R_A$ absorbs. So, for engine $R_B$,
+\begin{figure}[tp]
+  \centering\input{figures/fig7-07}
+  \figcaption{7-7}{Schematic diagram of Carnot engines used to demonstrate the thermodynamic temperature scale.}
+\end{figure}%
+% Source PDF 200
+\origpage{178}%
+\[
+\frac{|Q_1|}{|Q_3|} = f(T_1, T_3).
+\]
+Engine $R_A$ rejects heat $|Q_2|$ to the low-temperature reservoir, so engine $R_C$ must also reject heat $|Q_2|$ to the low-temperature reservoir. Thus, for engine $R_C$,
+\[
+\frac{|Q_3|}{|Q_2|} = f(T_3, T_2).
+\]
+\wordeq{Since}{\frac{|Q_1|}{|Q_2|} = \frac{|Q_1|/|Q_3|}{|Q_2|/|Q_3|},}
+we have the result that
+\begin{equation}
+f(T_1, T_2) = \frac{f(T_1, T_3)}{f(T_2, T_3)}.
+\eqn{7.4}
+\end{equation}
+Now, the temperature $T_3$ is arbitrarily chosen; and since it does not appear in the left-hand member of Eq.~\er{7.4}, $T_3$ must, therefore, drop out of the ratio on the right. After it has been canceled, the numerator can be written $\psi(T_1)$ and the denominator $\psi(T_2)$, where $\psi$ is another unknown function of one temperature. Thus,
+\begin{equation}
+\frac{|Q_1|}{|Q_2|} = \frac{\psi(T_1)}{\psi(T_2)}.
+\eqn{7.5}
+\end{equation}
+The ratio on the right is defined as the ratio of \emph{two thermodynamic temperatures} and is denoted by $T_1/T_2$. We have, therefore, finally,
+\begin{equation}
+\boxed{\;\frac{|Q_1|}{|Q_2|} = \frac{T_1}{T_2}.\;}
+\eqn{7.6}
+\end{equation}
+Thus, \emph{two temperatures on the thermodynamic scale are to each other as the absolute values of the heats absorbed and rejected, respectively, by a Carnot engine operating between reservoirs at these temperatures.} It is seen that the thermodynamic temperature scale is independent of the specific characteristics of any particular substance. Thus, the Carnot engine supplies the universality that is lacking in the ideal-gas temperature scale. Finally, the thermodynamic temperatures are called ``absolute'' temperatures, because they are independent of any material.
+
+Equation~\er{7.5} is the fundamental relationship based on the second law of thermodynamics and the Carnot cycle. All that is necessary of the \emph{arbitrary} function $\psi$ is that $\psi$ be a function of the thermodynamic temperature. Any function will do. In 1848, Kelvin was forced to choose a linear function of temperature in Eq.~\er{7.6}, because all the scientific and engineering data had been obtained from the mercury-in-glass thermometer, which is essentially linear over its useful range. As a result, on the thermodynamic scales now
+% Source PDF 201
+\origpage{179}%
+in use (Kelvin or Rankine), the temperatures vary from 0 to $+\infty$ for ordinary systems. Kelvin recognized the asymmetry of the end-points of the linear scale and proposed, \emph{as his first choice}, that $\psi$ be a logarithmic function of the thermodynamic temperature. On the logarithmic scale, temperatures vary from $-\infty$ to $+\infty$. The advantage of the logarithmic scale is that absolute zero is far removed from the normal freezing point of water, whereas, on the linear scale, absolute zero is ``only'' a few hundred degrees below the ice point.
+
+At first thought, it might seem that the ratio of two Kelvin temperatures would be impossible to measure, since a Carnot engine is an ideal engine, quite impossible to construct. The situation, however, is not as bad as it seems. The ratio of two Kelvin temperatures is the ratio of two heats that are transferred during two isothermal processes bounded by the same two adiabatic curves. The two adiabatic boundaries may be located experimentally, and the heats transferred during two isothermal ``nearly reversible'' processes can be measured with considerable precision. As a matter of fact, this is one of the methods used in measuring temperatures below 1\,K.
+
+To complete the definition of the thermodynamic scale, we proceed to assign the arbitrary value of 273.16\,K to the temperature of the triple point of water $T_{\TP}$, as in Chap.~\chr{1}. Thus,
+\[
+\boxed{\;T_{\TP} = 273.16\unit{K}.\;}
+\]
+For a Carnot engine operating between reservoirs at the temperatures $T$ and $T_{\TP}$, we have
+\[
+\frac{|Q|}{|Q_{\TP}|} = \frac{T}{T_{\TP}},
+\]
+\wordeqn{or}{7.7}{T = 273.16\unit{K}\,\frac{|Q|}{|Q_{\TP}|}.}
+Comparing Eq.~\er{7.7} with the corresponding equation for the ideal-gas temperature, namely, Eq.~\er{1.7},
+\[
+T = 273.16\unit{K}\lim_{P_{\TP}\to 0}\left(\frac{P}{P_{\TP}}\right),
+\]
+it is seen that, in the thermodynamic scale, $|Q|$ plays the role of a ``thermometric property'' for a Carnot cycle, just as pressure is the thermometric property for a constant-volume gas thermometer. Heat does not, however, have the objection attached to the thermodynamic coordinate pressure of the arbitrarily chosen gas-thermometer, inasmuch as the behavior of a Carnot engine is independent of the nature of the working substance.
+
+% Source PDF 202
+\sect{Absolute Zero and Carnot Efficiency}
+\origpage{180}%
+
+It follows from Eq.~\er{7.7},
+\[
+T = 273.16\unit{K}\,\frac{|Q|}{|Q_{\TP}|},
+\]
+that the smaller the value of $|Q|$, the lower the corresponding $T$. The smallest possible value of $|Q|$ is zero, and the corresponding $T$ is absolute zero. \emph{Thus, if a system undergoes a reversible isothermal process without transfer of heat, the temperature at which this process takes place is called absolute zero.} In other words, at absolute zero, an isotherm and an adiabatic are identical.
+
+It should be noticed that the definition of absolute zero holds for all substances and is, therefore, independent of the specific properties of any arbitrarily chosen substance. Furthermore, the definition is in terms of purely macroscopic concepts. No reference is made to atoms or molecules. Whether absolute zero may be achieved is a question that is left to experiment.
+
+A Carnot engine absorbing heat $|Q_H|$ from a hotter reservoir at $T_H$ and rejecting heat $|Q_L|$ to a cooler reservoir at $T_L$ has an efficiency
+\[
+\eta_R = 1 - \frac{|Q_L|}{|Q_H|}.
+\]
+\wordeq{Since}{\frac{|Q_L|}{|Q_H|} = \frac{T_L}{T_H},}
+we have the result that the efficiency of a Carnot engine can be expressed in terms of the absolute temperatures of its two heat reservoirs, namely,
+\begin{equation}
+\boxed{\;\eta_R = 1 - \frac{T_L}{T_H}.\;}
+\eqn{7.8}
+\end{equation}
+For a Carnot engine to have an efficiency of 100 percent, it is clear that $T_L$ must be zero. Only when the lower reservoir is at absolute zero will all the heat be converted into work. Since nature does not provide us with a reservoir at absolute zero, a heat engine with 100 percent efficiency is a practical impossibility.
+
+\sect{Equality of Ideal-Gas and Thermodynamic Temperatures}
+
+In Chap.~\chr{1}, the ideal-gas temperature was defined in terms of the ratio of the pressure $P$ to the pressure of the system at the triple point of water $P_{\TP}$ in the limit as $P_{\TP}$ approaches zero. In anticipation of this section, the ideal-gas
+% Source PDF 203
+\origpage{181}%
+temperature was given the symbol $T$ for thermodynamic temperature, but let us return to the earlier symbol $\theta$ and proceed to prove their equality.
+
+\begin{figure}[tp]
+  \begin{minipage}[b]{.55\linewidth}\input{figures/fig7-08}\end{minipage}\hfill
+  \begin{minipage}[b]{.42\linewidth}
+    \figcaption{7-8}{Carnot cycle of an ideal gas. (\emph{Note}: The processes are shown with exaggerated line segments in order to separate clearly the adiabatic curves from the isothermal curves.)}
+  \end{minipage}
+\end{figure}
+
+A Carnot cycle of an ideal gas is depicted on a $PV$ diagram in Fig.~\fr{7-8}.\fn{It is customary, in most thermodynamics books, to emphasize the difference between the adiabatic and isothermal processes by distorting the processes, as shown in Fig.~\fr{7-8}. Accurately drawn figures for the Carnot cycle of the ideal gas are shown in the problems at the end of this chapter.} The two isothermal processes $2 \rightarrow 3$ at temperature $\theta_1$ and $4 \rightarrow 1$ at temperature $\theta_2$ are represented by equilateral hyperbolas whose equations are, respectively,
+\[
+PV = nR\theta_1
+\]
+\wordeq{and}{PV = nR\theta_2.}
+
+For any infinitesimal reversible process of an ideal gas, the first law may be written
+\[
+\dbar Q = C_V\,d\theta + P\,dV.
+\]
+Applying this equation to the isothermal process $2 \rightarrow 3$, the heat absorbed is found to be
+\begin{align*}
+|Q_1| &= \int_{V_2}^{V_3} P\,dV\\
+&= nR\theta_1 \ln\frac{V_3}{V_2}.
+\end{align*}
+Similarly, for the isothermal process $4 \rightarrow 1$, the heat rejected is
+\[
+|Q_2| = nR\theta_2 \ln\frac{V_4}{V_1},
+\]
+% Source PDF 204
+\origpage{182}%
+where the rejection of heat interchanged the limits of integration. Therefore,
+\begin{equation}
+\frac{|Q_1|}{|Q_2|} = \frac{\theta_1 \ln(V_3/V_2)}{\theta_2 \ln(V_4/V_1)}.
+\eqn{7.9}
+\end{equation}
+
+Since the process $1 \rightarrow 2$ is adiabatic, we may write, for any infinitesimal portion,
+\[
+-C_V\,d\theta = P\,dV,
+\]
+\wordeq{or}{-C_V\,d\theta = \frac{nR\theta}{V}\,dV.}
+Integrating from $1 \rightarrow 2$, we get
+\[
+\frac{1}{nR}\int_{\theta_1}^{\theta_2} C_V\,\frac{d\theta}{\theta} = \ln\frac{V_2}{V_1}.
+\]
+Similarly, for the adiabatic process $3 \rightarrow 4$,
+\[
+\frac{1}{nR}\int_{\theta_2}^{\theta_1} C_V\,\frac{d\theta}{\theta} = \ln\frac{V_4}{V_3}.
+\]
+\wordeq{Therefore,}{\ln\frac{V_2}{V_1} = \ln\frac{V_3}{V_4},}
+\wordeqn{or}{7.10}{\ln\frac{V_3}{V_2} = \ln\frac{V_4}{V_1}.}
+Combining Eqs.~\er{7.9} and \er{7.10}, we obtain
+\begin{equation}
+\frac{|Q_1|}{|Q_2|} = \frac{\theta_1}{\theta_2}.
+\eqn{7.11}
+\end{equation}
+
+The thermodynamic temperature scale, defined by Eq.~\er{7.6}, allows us to replace the ratio of heats by the ratio of the thermodynamic temperatures to yield
+\[
+\frac{T_1}{T_2} = \frac{\theta_1}{\theta_2}.
+\]
+If $\theta_1$ and $T_1$ refer to any temperature, and $\theta_2$ and $T_2$ refer to the triple point of water, then the preceding equation becomes
+\[
+\frac{\theta}{\theta_{\TP}} = \frac{T}{T_{\TP}}.
+\]
+Since $\theta_{\TP} = T_{\TP} = 273.16\unit{K}$, it follows that
+\[
+\boxed{\;\theta = T.\;}
+\]
+% Source PDF 205
+\origpage{183}%
+The thermodynamic temperature is, therefore, numerically equal to the ideal-gas temperature and, in the proper range, may be measured with a gas thermometer.
+
+\problems
+
+\begin{problem}{7.1}
+Take an ideal monatomic gas ($\gamma = \tfrac{5}{3}$) around the Carnot cycle, where $T_H = 600\unit{K}$ and $T_L = 300\unit{K}$. Point 1 at the beginning of the adiabatic compression has pressure $P_1 = P_0$ (atmospheric pressure) and volume $V_1 = 50\unit{liters}$. Point 3 has a volume $V_3 = 75\unit{liters}$. The resulting Carnot cycle is shown in Fig.~\fr{P7-1}. Calculate the values of volume and pressure at all four points, which have the same meaning as those in Fig.~\fr{7-8}.
+\end{problem}
+
+\begin{figure}[tp]
+  \begin{minipage}[b]{.55\linewidth}\input{figures/fig7-P1}\end{minipage}\hfill
+  \begin{minipage}[b]{.42\linewidth}
+    \figcaption{P7-1}{An accurately drawn Carnot cycle for an ideal gas with the ratio $V_3/V_1 = \tfrac{3}{2}$.}
+  \end{minipage}
+\end{figure}
+
+\begin{problem}{7.2}
+Take an ideal monatomic gas ($\gamma = \tfrac{5}{3}$) around the Carnot cycle, where point 1 at the beginning of the adiabatic compression has pressure $P_1 = P_0$ (atmospheric pressure), volume $V_1 = 13\unit{liters}$, and temperature $T_1 = 300\unit{K}$. Point 3 has pressure $P_3 = 2P_0$ and volume $V_3 = 26\unit{liters}$. The resulting Carnot cycle is shown in Fig.~\fr{P7-2}. Calculate the values of volume and pressure at all four points, which have the same meaning as those in Fig.~\fr{7-8}.
+\end{problem}
+
+\begin{problem}{7.3}
+An inventor claims to have developed an engine that takes in 100,000\,Btu at a temperature of 400\,K, rejects 40,000\,Btu at a temperature of 200\,K, and delivers $15\unit{kW\cdot h}$ of work. Would you advise investing money to put this engine on the market?
+\end{problem}
+
+\begin{problem}{7.4}
+A Carnot engine absorbs 100\,J of heat from a reservoir at the temperature of the normal boiling point of water and rejects heat to a reservoir at the temperature of the triple point of water. Find the heat rejected, the work done by the engine, and the thermal efficiency.
+\end{problem}
+
+% Source PDF 206
+\origpage{184}%
+\begin{figure}[tp]
+  \centering\input{figures/fig7-P2}
+  \figcaption{P7-2}{An accurately drawn Carnot cycle for an ideal gas with the ratio $V_3/V_1 = 2$.}
+\end{figure}%
+\begin{problem}{7.5}
+Which is the more effective way to increase the thermal efficiency of a Carnot engine: to increase $T_H$, keeping $T_L$ constant; or to decrease $T_L$, keeping $T_H$ constant?
+\end{problem}
+
+\begin{problem}{7.6}
+Imagine an irreversible engine $I$ and a Carnot engine $R$ operating between the same two reservoirs. Suppose that they absorb different amounts of heat from the high-temperature reservoir, perform different amounts of work, but reject the \emph{same} amounts of heat to the low-temperature reservoir. Prove Carnot's theorem with the aid of the Kelvin-Planck statement of the second law.
+\end{problem}
+
+\begin{problem}{7.7}
+In Sec.~\sr{7.4}, suppose that engine $I$ executes an irreversible cycle, and assume that $\eta_I = \eta_R$. Show that this assumption leads to a result that is inconsistent with the irreversibility of $I$, and, therefore, that $\eta_I < \eta_R$.
+\end{problem}
+
+\begin{problem}{7.8}
+Draw a symbolic diagram of a set of Carnot engines with the following characteristics: Each engine absorbs the heat rejected by the preceding one at the temperature at which it was rejected, and each engine delivers the same amount of work. Show that the temperature intervals between which these engines operate are all equal.
+\end{problem}
+
+\begin{problem}{7.9}
+Take a gas whose equation of state is $P(v - b) = R\theta$ and whose heat capacity $C_V$ is a function of $\theta$ only through a Carnot cycle, and prove that $\theta = T$.
+\end{problem}
+
+\begin{problem}{7.10}
+The initial state of 0.1\,mol of an ideal monatomic gas is $P_0 = 32\unit{Pa}$ and $V_0 = 8\unit{m^3}$. The final state is $P_1 = 1\unit{Pa}$ and $V_1 = 64\unit{m^3}$. Suppose that the gas undergoes a process along a \emph{straight line} joining these two states with an equation $P = aV + b$, where $a = -31/56$ and $b = 255/7$. Plot this straight line to scale on a $PV$ diagram. Calculate:
+\begin{parts}
+\item Temperature $T$ as a function of $V$ along the straight line.
+\item The value of $V$ at which $T$ is a maximum.
+\item The values of $T_0$, $T_{\mathrm{max}}$, and $T_1$.
+% Source PDF 207
+\origpage{185}%
+\item The heat $Q$ transferred from the volume $V_0$ to any other volume $V$ along the straight line.
+\item The values of $P$ and $V$ at which $Q$ is a maximum.
+\item The heat transferred along the line from $V_0$ to $V$ when $Q$ is a maximum.
+\item The heat transferred from $V$ at maximum $Q$ to $V_1$.
+\end{parts}
+\end{problem}
+
+\begin{problem}{7.11}
+Show that the two states specified in Prob.~\probr{7.10} lie on an adiabatic curve. A cycle described by J.~Willis and D.~Kirwan, and called the ``Sadly Cannot'' cycle, is obtained by proceeding from the initial state to the final state along the straight line specified in Prob.~\probr{7.10} and back to the initial state along the adiabatic curve. Calculate:
+\begin{parts}
+\item The work done on the gas during the adiabatic process.
+\item The net work done in the cycle.
+\item The net heat transferred \emph{to} the gas.
+\item The thermal efficiency of the cycle.
+\item The thermal efficiency of a Carnot cycle operating between a reservoir at the maximum temperature in the cycle and a reservoir at the minimum temperature in the cycle.
+\end{parts}
+\end{problem}
+
+\begin{problem}{7.12}
+A logarithmic thermodynamic temperature scale, which can be constructed to agree with the Celsius scale at NMP-H$_2$O and NBP-H$_2$O, is related to the Celsius scale by the formula
+\[
+L = (99.974)\,\frac{\log T - \log 273.15}{\log 373.124 - \log 273.15},
+\]
+where $L$ is any temperature on the logarithmic temperature scale and $T$ is the corresponding Kelvin temperature on the linear temperature scale. The formula reduces to
+\[
+L = 738.08 \log T - 1798.26.
+\]
+\begin{parts}
+\item Calculate logarithmic temperatures for several representative temperatures between $10^{-3}\unit{K}$ and $15 \times 10^6\unit{K}$.
+\item Consider two different temperature ranges on the linear scale that yield the same thermal efficiency for a Carnot cycle. Calculate the temperature ranges on the logarithmic scale and draw a conclusion about efficiency on the logarithmic scale.
+\end{parts}
+\end{problem}

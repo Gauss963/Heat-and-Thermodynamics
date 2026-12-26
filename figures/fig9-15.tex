@@ -1,0 +1,137 @@
+% Figure 9-15 (scan page 268): TS diagram for CO2 with the isobaric process ABCDEF
+% scales of the printed graph: x = 98.4 + 47.05 (s - 1) (kJ/kg K), y = 291 - 1.157 (T - 170) (K)
+\begin{tikzpicture}[scan]
+\draw[axis] (98.6,310.6) -- (98.6,49.8);
+\draw[axis] (98.6,310.6) -- (321.8,310.6);
+\draw[thinline] (98.6,291) -- +(5,0);\node[lab,anchor=east] at (94.4,291.6) {170};
+\draw[thinline] (98.6,267.86) -- +(5,0);\node[lab,anchor=east] at (94.4,268.46) {190};
+\draw[thinline] (98.6,244.72) -- +(5,0);\node[lab,anchor=east] at (94.4,245.32) {210};
+\draw[thinline] (98.6,221.58) -- +(5,0);\node[lab,anchor=east] at (94.4,222.18) {230};
+\draw[thinline] (98.6,198.44) -- +(5,0);\node[lab,anchor=east] at (94.4,199.04) {250};
+\draw[thinline] (98.6,175.3) -- +(5,0);\node[lab,anchor=east] at (94.4,175.9) {270};
+\draw[thinline] (98.6,152.16) -- +(5,0);\node[lab,anchor=east] at (94.4,152.76) {290};
+\draw[thinline] (98.6,129.02) -- +(5,0);\node[lab,anchor=east] at (94.4,129.62) {310};
+\draw[thinline] (98.6,105.88) -- +(5,0);\node[lab,anchor=east] at (94.4,106.48) {330};
+\draw[thinline] (98.6,82.74) -- +(5,0);\node[lab,anchor=east] at (94.4,83.34) {350};
+\draw[thinline] (98.6,59.6) -- +(5,0);\node[lab,anchor=east] at (94.4,60.2) {370};
+\draw (145.45,310.6) -- +(0,-5.2);
+\draw (192.5,310.6) -- +(0,-5.2);
+\draw (239.55,310.6) -- +(0,-5.2);
+\draw (286.6,310.6) -- +(0,-5.2);
+\draw (121.93,310.6) -- +(0,-2.6);
+\draw (168.97,310.6) -- +(0,-2.6);
+\draw (216.03,310.6) -- +(0,-2.6);
+\draw (263.07,310.6) -- +(0,-2.6);
+\node[lab] at (98.4,317.2) {1};
+\node[lab] at (145.45,317.2) {2};
+\node[lab] at (192.5,317.2) {3};
+\node[lab] at (239.55,317.2) {4};
+\node[lab] at (286.6,317.2) {5};
+% phase boundaries
+\draw[dashes] (149.60,114.10)
+  .. controls (148.70,127.46) and (147.19,140.73) .. (145.47,153.99)
+  .. controls (143.75,167.25) and (141.81,180.51) .. (139.61,193.69)
+  .. controls (137.41,206.86) and (134.94,219.96) .. (132.16,232.97)
+  .. controls (129.37,245.98) and (126.26,258.90) .. (123.00,271.96)
+  .. controls (119.74,285.01) and (116.34,298.20) .. (111.80,310.60);
+\draw[dashes] (164.25,114.10)
+  .. controls (164.50,124.42) and (164.84,134.64) .. (165.31,144.91)
+  .. controls (165.78,155.19) and (166.38,165.52) .. (167.16,175.74)
+  .. controls (167.95,185.97) and (168.91,196.08) .. (170.09,206.41)
+  .. controls (171.27,216.74) and (172.67,227.29) .. (175.00,236.85);
+\draw[dashes] (175.00,236.85)
+  .. controls (176.34,230.93) and (178.77,224.89) .. (180.83,219.01)
+  .. controls (182.89,213.13) and (184.60,207.42) .. (186.51,201.58)
+  .. controls (188.42,195.74) and (190.54,189.78) .. (192.63,183.80)
+  .. controls (194.72,177.82) and (196.79,171.83) .. (198.70,165.93)
+  .. controls (200.61,160.02) and (202.38,154.19) .. (205.16,148.45)
+  .. controls (207.94,142.71) and (211.73,137.05) .. (218.25,136.00);
+\draw[dashes] (218.25,136.00)
+  .. controls (224.65,137.06) and (228.37,142.36) .. (230.89,147.96)
+  .. controls (233.41,153.56) and (234.73,159.47) .. (236.11,165.41)
+  .. controls (237.48,171.35) and (238.91,177.33) .. (240.15,183.38)
+  .. controls (241.39,189.43) and (242.44,195.55) .. (243.54,201.47)
+  .. controls (244.64,207.39) and (245.79,213.11) .. (247.08,219.07)
+  .. controls (248.37,225.02) and (249.79,231.20) .. (251.60,236.85);
+\draw[dashes] (251.60,236.85)
+  .. controls (255.01,245.84) and (259.77,254.64) .. (264.54,263.06)
+  .. controls (269.31,271.49) and (274.09,279.55) .. (279.53,287.51)
+  .. controls (284.97,295.47) and (291.06,303.33) .. (297.20,310.60);
+% triple-point line, normal sublimation line, isobaric vaporization at 5 MPa
+\draw[line width=1pt] (131.3,236.85) -- (251.6,236.85) (125.5,261.4) -- (263.6,261.4) (202.4,154.8) -- (233.4,154.8);
+% isobars
+\draw[line width=1pt] (189.10,172.00)
+  .. controls (193.67,153.43) and (198.06,134.78) .. (202.38,116.14)
+  .. controls (206.69,97.50) and (210.93,78.86) .. (215.40,60.25);
+\draw[line width=1pt] (190.60,172.60)
+  .. controls (193.98,162.90) and (196.39,152.77) .. (199.79,143.03)
+  .. controls (203.19,133.29) and (207.57,123.95) .. (211.91,114.59)
+  .. controls (216.25,105.23) and (220.56,95.85) .. (224.08,86.16)
+  .. controls (227.60,76.46) and (230.33,66.45) .. (233.75,56.75);
+\draw[line width=1pt] (198.50,151.00)
+  .. controls (201.76,144.78) and (204.63,138.27) .. (208.56,132.50)
+  .. controls (212.49,126.74) and (217.48,121.73) .. (221.73,116.12)
+  .. controls (225.99,110.52) and (229.52,104.33) .. (232.22,97.85)
+  .. controls (234.93,91.38) and (236.82,84.62) .. (238.44,77.76)
+  .. controls (240.06,70.90) and (241.42,63.94) .. (242.40,57.00);
+\draw[line width=1pt] (201.25,150.5)
+  .. controls (205,143.2) and (211.8,137) .. (218.25,136.00)
+  .. controls (222.31,135.50) and (226.58,133.16) .. (229.54,130.00)
+  .. controls (232.50,126.83) and (234.15,122.83) .. (235.25,118.60);
+\draw[line width=1pt] (243.10,78.25)
+  .. controls (244.30,71.04) and (245.49,63.84) .. (246.50,56.60);
+\draw[line width=1pt] (233.40,154.80)
+  .. controls (238.44,147.75) and (239.56,139.32) .. (240.71,130.98)
+  .. controls (241.85,122.65) and (243.02,114.43) .. (244.18,106.16)
+  .. controls (245.34,97.90) and (246.50,89.60) .. (247.67,81.32)
+  .. controls (248.83,73.05) and (250.01,64.80) .. (251.10,56.50);
+\draw[line width=1pt] (251.60,236.85)
+  .. controls (255.70,206.78) and (259.69,176.71) .. (263.67,146.63)
+  .. controls (267.66,116.54) and (271.62,86.46) .. (275.75,56.40);
+\draw[line width=1pt] (263.60,261.40)
+  .. controls (267.83,227.25) and (272.52,193.17) .. (277.07,159.06)
+  .. controls (281.62,124.96) and (286.05,90.83) .. (290.75,56.75);
+% the process ABCDEF
+\begin{scope}[line width=1.9pt]
+\coordinate (A) at (119.3,242.5); \coordinate (B) at (133.5,226.4); \coordinate (C) at (172.8,226.4); \coordinate (D) at (188.9,194.4); \coordinate (E) at (242.25,194.4); \coordinate (F) at (259.38,77.4);
+\draw[] (119.30,242.50)
+  .. controls (125.14,238.24) and (129.56,232.36) .. (133.50,226.40);
+\draw (B) -- (C) -- (D) -- (E);
+\draw[line cap=butt] (242.25,194.40)
+  .. controls (249.30,148.44) and (255.57,102.38) .. (262.50,56.40);
+\end{scope}
+\foreach \p in {A,B,C,D,E,F} \node[dot,minimum size=1.8mm] at (\p) {};
+\node[lab,font=\fontsize{8.8}{10}\selectfont,rotate=76.7] at (206.6,76.5) {$P$\,=\,50\,MPa};
+\node[lab,font=\fontsize{8.8}{10}\selectfont,rotate=70] at (222.3,78.5) {$P$\,=\,15\,MPa};
+\node[lab,font=\fontsize{8.8}{10}\selectfont,rotate=72] at (231.9,83.6) {$P$\,=\,10\,MPa};
+\node[lab,font=\fontsize{8.8}{10}\selectfont,rotate=77.5] at (239.9,98.5) {$P$\,=\,7.38\,MPa};
+\node[lab,font=\fontsize{8.8}{10}\selectfont,rotate=80.5] at (248.6,107.8) {$P$\,=\,5\,MPa};
+\node[lab,font=\fontsize{8.8}{10}\selectfont,rotate=81] at (259,117.4) {$P$\,=\,2\,MPa};
+\node[lab,font=\fontsize{8.8}{10}\selectfont,rotate=81.7] at (267.3,160.1) {$P$\,=\,0.518\,MPa};
+\node[lab,font=\fontsize{8.8}{10}\selectfont,rotate=81.4] at (280.6,168.3) {$P$\,=\,0.1\,MPa};
+\node[lab] at (116.6,249.3) {$A$};
+\node[lab] at (127.8,222.2) {$B$};
+\node[lab] at (168.6,232.2) {$C$};
+\node[lab] at (182,194.6) {$D$};
+\node[lab] at (249,195) {$E$};
+\node[lab] at (265.6,78.6) {$F$};
+\node[lab] at (97.4,45) {Temperature, K};
+\node[lab] at (198.8,326.2) {Entropy, kJ/kg$\cdot$K};
+\node[lab] at (134.8,71.6) {CO$_2$};
+\node[lab] at (118.2,192.2) {Solid};
+\node[lab] at (153.6,201.4) {Solid\\ and\\ liquid};
+\node[lab] at (181,178.8) {Liquid};
+\node[lab] at (216.2,176.6) {Liquid};
+\node[lab] at (216.2,187.2) {and vapor};
+\node[lab] at (182.2,113.6) {Critical};
+\node[lab] at (182,123.2) {point};
+\draw[pointer] (192.2,121.6) .. controls (203,123) and (213,127) .. (218,135.5);
+\node[lab] at (196.2,245) {Triple point (line)};
+\draw[pointer] (164.8,245.2) .. controls (158,245.2) and (154,242.5) .. (152.2,237.2);
+\draw[pointer] (227.6,245.2) .. controls (233.4,245.2) and (237,242.5) .. (238.8,237.2);
+\node[lab] at (194.6,269.6) {Normal sublimation point (line)};
+\draw[pointer] (140.6,269.8) .. controls (134,269.8) and (129.8,267) .. (128,261.8);
+\draw[pointer] (248.6,269.8) .. controls (254.6,269.8) and (258.8,267) .. (260.6,261.8);
+\node[lab] at (196.2,292.8) {Solid and vapor};
+\node[lab] at (294.8,253.6) {Vapor};
+\end{tikzpicture}

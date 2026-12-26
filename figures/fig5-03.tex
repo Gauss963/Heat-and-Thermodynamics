@@ -1,0 +1,55 @@
+\begin{tikzpicture}[scan]
+% scales: x = 105.6 + 4.886 P (atm), y = 53.8 + 0.3715 |Delta u| (J/mol)
+\begin{scope}[line width=.55pt]
+\draw (130.03,53.8) -- (130.03,210.2);
+\draw (154.46,53.8) -- (154.46,144) (154.46,171.2) -- (154.46,210.2);
+\draw (178.89,53.8) -- (178.89,159.4) (178.89,171.6) -- (178.89,210.2);
+\draw (203.32,53.8) -- (203.32,159.4) (203.32,171.6) -- (203.32,210.2);
+\draw (227.75,53.8) -- (227.75,210.2);
+\draw (252.18,53.8) -- (252.18,69.4) (252.18,79.4) -- (252.18,210.2);
+\draw (276.61,53.8) -- (276.61,69.4) (276.61,79.4) -- (276.61,210.2);
+\draw (301.04,53.8) -- (301.04,210.2);
+\draw (325.47,53.8) -- (325.47,210.2);
+\draw (105.6,90.95) -- (334.2,90.95);
+\draw (105.6,128.1) -- (334.2,128.1);
+\draw (105.6,165.25) -- (150,165.25) (219.5,165.25) -- (334.2,165.25);
+\draw (105.6,202.4) -- (334.2,202.4);
+\end{scope}
+\draw[axis] (105.6,53.8) -- (350,53.8); \draw[axis] (105.6,53.8) -- (105.6,219.6);
+\draw[line width=1.6pt,line cap=butt] (111.2,53.8) -- (325.47,155.6);
+\draw[fill=white,line width=.6pt] (157.6,84) circle[radius=1.8];
+\draw[fill=white,line width=.6pt] (208.6,99.6) circle[radius=1.8];
+\draw[fill=white,line width=.6pt] (207,102.4) circle[radius=1.8];
+\draw[fill=white,line width=.6pt] (207.8,106) circle[radius=1.8];
+\draw[fill=white,line width=.6pt] (230.4,114.4) circle[radius=1.8];
+\draw[fill=white,line width=.6pt] (233.8,114.2) circle[radius=1.8];
+\draw[fill=white,line width=.6pt] (257.4,124) circle[radius=1.8];
+\draw[fill=white,line width=.6pt] (261.8,133.2) circle[radius=1.8];
+\draw[fill=white,line width=.6pt] (280,134) circle[radius=1.8];
+\draw[fill=white,line width=.6pt] (299.4,143.6) circle[radius=1.8];
+\draw[fill=white,line width=.6pt] (309.2,147.8) circle[radius=1.8];
+\draw[fill=white,line width=.6pt] (312.2,146.2) circle[radius=1.8];
+\draw[fill=white,line width=.6pt] (312.2,149.6) circle[radius=1.8];
+\node[lab] at (105.5,47.2) {0};
+\node[lab] at (129.93,47.2) {5};
+\node[lab] at (154.36,47.2) {10};
+\node[lab] at (178.79,47.2) {15};
+\node[lab] at (203.22,47.2) {20};
+\node[lab] at (227.65,47.2) {25};
+\node[lab] at (252.08,47.2) {30};
+\node[lab] at (276.51,47.2) {35};
+\node[lab] at (300.94,47.2) {40};
+\node[lab] at (325.37,47.2) {45};
+\node[lab,anchor=east] at (102.2,54.4) {0};
+\node[lab,anchor=east] at (102.2,91.35) {$-100$};
+\node[lab,anchor=east] at (102.2,128.5) {$-200$};
+\node[lab,anchor=east] at (102.2,165.65) {$-300$};
+\node[lab,anchor=east] at (102.2,202.8) {$-400$};
+\node[lab] at (222,37) {Pressure, atm};
+\node[lab] at (265.5,74.6) {Air at 28\degC};
+\node[lab] at (116.8,75.6) {$P_0$};
+\draw[pointer] (114.2,69.6) -- (111.4,55);
+\node[lab,anchor=east,font=\fontsize{8.5}{10}\selectfont] at (151.6,150.2) {$\nulldelimiterspace=0pt\Bigl(\dfrac{\partial u}{\partial P}\Bigr)_{\!T}$}; \node[lab,anchor=west] at (153.8,150) {$=$ slope};
+\node[lab,anchor=west] at (153.8,165.7) {$= -6.08$ J/mol\,$\cdot$\,atm};
+\node[lab,anchor=west] at (77.5,225) {$u(P, T) - u(P_0, T)$, J/mol};
+\end{tikzpicture}

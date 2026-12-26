@@ -1,0 +1,108 @@
+\begin{tikzpicture}[scan,proj/.style={line width=.5pt,dash pattern=on 3.8pt off 1.6pt,line cap=butt},edge/.style={line width=.9pt}]
+% PVT surface of H2O with its projection on the PT plane
+% --- faces ---
+\begin{scope} % front, seen edge-on
+\clip (178.6,110.4) -- (190,110.4)  .. controls (190.15,145.27) and (192.24,179.96) .. (193.9,214.8) -- (287.6,214.8) -- (287.6,221.2) -- (178.6,221.2) -- cycle;
+\shade[left color=black!48,right color=black!45] (178,110) rectangle (192.4,222);
+\shade[left color=black!45,right color=black!40] (192,110) rectangle (204.4,222);
+\shade[left color=black!40,right color=black!36] (204,110) rectangle (220.4,222);
+\shade[left color=black!36,right color=black!31] (220,110) rectangle (236.4,222);
+\shade[left color=black!31,right color=black!27] (236,110) rectangle (252.4,222);
+\shade[left color=black!27,right color=black!22] (252,110) rectangle (268.4,222);
+\shade[left color=black!22,right color=black!17] (268,110) rectangle (288,222);
+\end{scope}
+\begin{scope} % top
+\clip (178.6,110.4) -- (231.4,60) -- (254.2,60)  .. controls (243.18,65.59) and (233.17,72.86) .. (223.5,80.49) .. controls (213.82,88.11) and (204.47,96.09) .. (195,104) -- (198.7,104) -- (195,106.9) -- (190,110.4) -- cycle;
+\shade[left color=black!27,right color=black!23] (178,59) rectangle (200.4,111);
+\shade[left color=black!23,right color=black!18] (200,59) rectangle (225.4,111);
+\shade[left color=black!18,right color=black!15] (225,59) rectangle (255,111);
+\end{scope}
+\begin{scope} % solid, and solid-liquid
+\clip (190,110.4) -- (195,106.9) -- (198.7,104)  .. controls (200.22,113.07) and (201.74,122.1) .. (203.32,131.13) .. controls (204.9,140.17) and (206.53,149.21) .. (208.42,158.19) .. controls (210.31,167.16) and (212.46,176.07) .. (215.4,184.8)  .. controls (215.93,191.54) and (211.18,196.41) .. (206.94,201.2) .. controls (202.7,205.99) and (198.98,210.7) .. (193.9,214.8)  .. controls (192.24,179.96) and (190.15,145.27) .. (190,110.4) -- cycle;
+\shade[left color=black!37,right color=black!31] (189,103) rectangle (200.4,216);
+\shade[left color=black!31,right color=black!26] (200,103) rectangle (208.4,216);
+\shade[left color=black!26,right color=black!21] (208,103) rectangle (216,216);
+\end{scope}
+\begin{scope} % liquid, vapor and gas
+\clip (198.7,104) -- (195,104)  .. controls (204.47,96.09) and (213.82,88.11) .. (223.5,80.49) .. controls (233.17,72.86) and (243.18,65.59) .. (254.2,60)  .. controls (257.77,74.32) and (262.05,88.82) .. (269.49,101.56) .. controls (276.93,114.3) and (287.52,125.29) .. (299.41,134.23) .. controls (311.3,143.17) and (324.49,150.07) .. (339,153.8)  .. controls (326.9,170.55) and (313.84,187.05) .. (297.8,200.2)  .. controls (295.48,198.74) and (293.17,197.29) .. (291,195.7) .. controls (288.92,194.18) and (286.97,192.53) .. (285,190.8) .. controls (282.78,188.85) and (280.53,186.78) .. (278.3,184.8) -- (215.4,184.8)  .. controls (212.46,176.07) and (210.31,167.16) .. (208.42,158.19) .. controls (206.53,149.21) and (204.9,140.17) .. (203.32,131.13) .. controls (201.74,122.1) and (200.22,113.07) .. (198.7,104) -- cycle;
+\shade[left color=black!47,right color=black!45] (195,59) rectangle (205.4,201);
+\shade[left color=black!45,right color=black!42] (205,59) rectangle (212.4,201);
+\shade[left color=black!42,right color=black!38] (212,59) rectangle (220.4,201);
+\shade[left color=black!38,right color=black!32] (220,59) rectangle (228.4,201);
+\shade[left color=black!32,right color=black!28] (228,59) rectangle (236.4,201);
+\shade[left color=black!28,right color=black!25] (236,59) rectangle (246.4,201);
+\shade[left color=black!25,right color=black!24] (246,59) rectangle (260.4,201);
+\shade[left color=black!24,right color=black!23] (260,59) rectangle (290.4,201);
+\shade[left color=black!23,right color=black!22] (290,59) rectangle (305.4,201);
+\shade[left color=black!22,right color=black!19] (305,59) rectangle (320.4,201);
+\shade[left color=black!19,right color=black!14] (320,59) rectangle (340,201);
+\end{scope}
+\begin{scope} % liquid-vapor
+\clip (214.42,181.01) .. controls (214.52,180.88) and (214.61,180.74) .. (214.7,180.6) .. controls (216.43,177.98) and (218.49,174.65) .. (220.2,171.3) .. controls (222.16,167.46) and (223.64,163.62) .. (225.2,159.5) .. controls (227.05,154.6) and (229.01,149.32) .. (230.6,144.5) .. controls (231.64,141.34) and (232.53,138.38) .. (233.3,135.5) .. controls (233.85,133.44) and (234.34,131.41) .. (234.8,129.5) .. controls (235.18,127.95) and (235.53,126.48) .. (236.3,125) .. controls (236.8,124.04) and (237.46,123.07) .. (238.2,123) .. controls (239.02,122.92) and (239.92,123.92) .. (240.6,125) .. controls (241.97,127.16) and (242.45,129.6) .. (243.2,132) .. controls (243.99,134.55) and (245.08,137.05) .. (246.2,139.5) .. controls (247.38,142.1) and (248.59,144.65) .. (250,147.3) .. controls (252.03,151.1) and (254.47,155.11) .. (257,159) .. controls (259.59,162.97) and (262.27,166.82) .. (265,170.5) .. controls (267.25,173.54) and (269.54,176.46) .. (272,179) .. controls (274.02,181.08) and (276.15,182.9) .. (278.3,184.8) -- (215.4,184.8) -- cycle;
+\shade[top color=black!38,bottom color=black!35] (210,122) rectangle (280,131.4);
+\shade[top color=black!35,bottom color=black!30] (210,131) rectangle (280,139.4);
+\shade[top color=black!30,bottom color=black!25] (210,139) rectangle (280,148.4);
+\shade[top color=black!25,bottom color=black!20] (210,148) rectangle (280,157.4);
+\shade[top color=black!20,bottom color=black!22] (210,157) rectangle (280,163.4);
+\shade[top color=black!22,bottom color=black!30] (210,163) rectangle (280,172.4);
+\shade[top color=black!30,bottom color=black!34] (210,172) rectangle (280,178.4);
+\shade[top color=black!34,bottom color=black!40] (210,178) rectangle (280,185);
+\end{scope}
+\begin{scope} % solid-vapor
+\clip (215.4,184.8)  .. controls (215.93,191.54) and (211.18,196.41) .. (206.94,201.2) .. controls (202.7,205.99) and (198.98,210.7) .. (193.9,214.8) -- (287.6,214.8)  .. controls (291.7,212.09) and (297.36,205.39) .. (297.8,200.2)  .. controls (295.48,198.74) and (293.17,197.29) .. (291,195.7) .. controls (288.92,194.18) and (286.97,192.53) .. (285,190.8) .. controls (282.78,188.85) and (280.53,186.78) .. (278.3,184.8) -- cycle;
+\shade[top color=black!49,bottom color=black!47] (190,184) rectangle (300,188.4);
+\shade[top color=black!47,bottom color=black!39] (190,188) rectangle (300,193.4);
+\shade[top color=black!39,bottom color=black!30] (190,193) rectangle (300,200.4);
+\shade[top color=black!30,bottom color=black!20] (190,200) rectangle (300,208.4);
+\shade[top color=black!20,bottom color=black!11] (190,208) rectangle (300,215);
+\end{scope}
+\begin{scope} % end face
+\clip (297.8,200.2)  .. controls (313.84,187.05) and (326.9,170.55) .. (339,153.8) -- (339,172.2) -- (287.6,221.2) -- (287.6,214.8)  .. controls (291.7,212.09) and (297.36,205.39) .. (297.8,200.2) -- cycle;
+\shade[left color=black!40,right color=black!35] (287,153) rectangle (298.4,222);
+\shade[left color=black!35,right color=black!31] (298,153) rectangle (307.4,222);
+\shade[left color=black!31,right color=black!24] (307,153) rectangle (320.4,222);
+\shade[left color=black!24,right color=black!20] (320,153) rectangle (328.4,222);
+\shade[left color=black!20,right color=black!13] (328,153) rectangle (340,222);
+\end{scope}
+% --- edges ---
+\draw[edge] (178.6,110.4) -- (190,110.4) -- (195,106.9) -- (198.7,104) (178.6,110.4) -- (231.4,60) -- (254.2,60) (178.6,110.4) -- (178.6,221.2) -- (287.6,221.2) -- (287.6,214.8) -- (193.9,214.8) (287.6,221.2) -- (339,172.2) -- (339,153.8) (195,106.9) -- (195,104) -- (198.7,104);
+\draw[edge] (190,110.4) .. controls (190.15,145.27) and (192.24,179.96) .. (193.9,214.8);
+\draw[edge] (195,104) .. controls (204.47,96.09) and (213.82,88.11) .. (223.5,80.49) .. controls (233.17,72.86) and (243.18,65.59) .. (254.2,60)  .. controls (257.77,74.32) and (262.05,88.82) .. (269.49,101.56) .. controls (276.93,114.3) and (287.52,125.29) .. (299.41,134.23) .. controls (311.3,143.17) and (324.49,150.07) .. (339,153.8)  .. controls (326.9,170.55) and (313.84,187.05) .. (297.8,200.2)  .. controls (297.36,205.39) and (291.7,212.09) .. (287.6,214.8);
+\draw[edge] (198.7,104) .. controls (200.22,113.07) and (201.74,122.1) .. (203.32,131.13) .. controls (204.9,140.17) and (206.53,149.21) .. (208.42,158.19) .. controls (210.31,167.16) and (212.46,176.07) .. (215.4,184.8)  .. controls (215.93,191.54) and (211.18,196.41) .. (206.94,201.2) .. controls (202.7,205.99) and (198.98,210.7) .. (193.9,214.8);
+\draw[edge] (212.6,183.7) .. controls (213.28,182.71) and (213.96,181.72) .. (214.7,180.6) .. controls (216.43,177.98) and (218.49,174.65) .. (220.2,171.3) .. controls (222.16,167.46) and (223.64,163.62) .. (225.2,159.5) .. controls (227.05,154.6) and (229.01,149.32) .. (230.6,144.5) .. controls (231.64,141.34) and (232.53,138.38) .. (233.3,135.5) .. controls (233.85,133.44) and (234.34,131.41) .. (234.8,129.5) .. controls (235.18,127.95) and (235.53,126.48) .. (236.3,125) .. controls (236.8,124.04) and (237.46,123.07) .. (238.2,123) .. controls (239.02,122.92) and (239.92,123.92) .. (240.6,125) .. controls (241.97,127.16) and (242.45,129.6) .. (243.2,132) .. controls (243.99,134.55) and (245.08,137.05) .. (246.2,139.5) .. controls (247.38,142.1) and (248.59,144.65) .. (250,147.3) .. controls (252.03,151.1) and (254.47,155.11) .. (257,159) .. controls (259.59,162.97) and (262.27,166.82) .. (265,170.5) .. controls (267.25,173.54) and (269.54,176.46) .. (272,179) .. controls (274.02,181.08) and (276.15,182.9) .. (278.3,184.8) .. controls (280.53,186.78) and (282.78,188.85) .. (285,190.8) .. controls (286.97,192.53) and (288.92,194.18) .. (291,195.7) .. controls (293.17,197.29) and (295.48,198.74) .. (297.8,200.2);
+\draw[edge] (211.3,184.8) -- (278.3,184.8);
+% critical isotherm, and the solid boundary of the solid-liquid region
+\draw[proj] (227.2,77.6) .. controls (229.15,93.02) and (231.38,108.89) .. (238.2,123);
+\draw[proj] (238.2,123) .. controls (263.28,144.71) and (290.73,164.4) .. (322.3,175.5);
+\draw[proj] (195,106.9) .. controls (199.94,132.72) and (203.22,158.97) .. (211.6,184);
+% --- PT projection ---
+\draw[proj] (122.3,60) -- (231.4,60) (78.4,104) -- (195,104) (71,110.6) -- (178.6,110.4) (106.4,123) -- (238.2,123) (95.8,184.8) -- (211.3,184.8) (71,221.5) -- (178.6,221.2);
+\draw[axis] (71,221.5) -- (71,80.5);
+\draw[axis,line width=.6pt] (71,221.5) -- (136.2,155.4);
+\draw[line width=.6pt] (71,110.6) -- (122.3,60) -- (122.3,169.5);
+\draw[curve,line width=1.5pt] (78.4,103.4) .. controls (80.35,131.15) and (88.45,158.14) .. (95.8,184.8);
+\draw[curve,line width=1.5pt] (106.4,123) .. controls (107.57,144.06) and (103.89,165.31) .. (95.8,184.8);
+\draw[curve,line width=1.5pt] (95.8,184.8) .. controls (91.22,197.06) and (81.66,207.29) .. (71,214.6);
+\node[dot,minimum size=1.65mm] at (106.4,123) {}; \node[dot,minimum size=1.65mm] at (95.8,184.8) {};
+\node[lab] at (64.7,82.9) {$P$};
+\node[lab] at (101.7,120.2) {$C$};
+\node[lab] at (103.2,180.6) {$\mathit{TP}$};
+\node[lab] at (141,160) {$T$};
+\node[lab,rotate=90] at (78,152) {Fusion};
+\node[lab,rotate=75] at (99.8,153.9) {Vap};
+\node[lab,rotate=50] at (81.9,197.5) {Sub};
+% --- axes and labels of the surface ---
+\draw[axis] (178.6,110.4) -- (178.6,80.4);
+\draw[axis] (291,221.3) -- (344.8,221.3);
+\draw[axis,line width=.6pt] (318,203.7) -- (330.7,191.5);
+\node[lab] at (172.3,82.7) {$P$};
+\node[lab] at (341.5,228.4) {$V$};
+\node[lab] at (335.1,194) {$T$};
+\node[lab] at (242.8,118.3) {$C$};
+\node[lab] at (278,140.5) {Gas};
+\node[lab] at (301.5,158.6) {$T_C$};
+\node[lab] at (287.3,173.8) {Vapor};
+\node[lab] at (217,140.7) {Liq};
+\node[lab] at (200.3,176.1) {Sol};
+\node[lab] at (247.3,190.3) {Triple-point line};
+\end{tikzpicture}

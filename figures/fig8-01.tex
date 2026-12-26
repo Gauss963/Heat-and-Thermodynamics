@@ -1,0 +1,28 @@
+% Generalized work diagram: reversible process if and the zigzag path iabf with the same area under it.
+\begin{tikzpicture}[scan]
+\fill[black!14] (167.30,101.80) -- (172.50,110.95) -- (237.60,121.40) -- (256.10,160.60) -- (256.10,217.8) -- (167.30,217.8) -- cycle;
+\draw[axis] (141.6,217.8) -- (141.6,53);
+\draw[axis] (141.6,217.8) -- (314,217.8);
+\draw[dashes] (143.20,59.41) -- (182.90,129.24); % adiabatic through i and a
+\draw[dashes] (230.40,106.14) -- (267.60,184.97); % adiabatic through b and f
+\draw[dashes] (172.50,110.95) -- (237.60,121.40); % isothermal ab
+\draw[curve] (167.30,101.80) .. controls (202.42,100.81) and (236.89,134.18) .. (256.10,160.60);
+\draw[curve] (167.30,217.8) -- (167.30,101.80) (256.10,217.8) -- (256.10,160.60);
+\node[dot,minimum size=1.9mm] at (167.30,101.80) {};
+\node[dot,minimum size=1.9mm] at (172.50,110.95) {};
+\node[dot,minimum size=1.9mm] at (237.60,121.40) {};
+\node[dot,minimum size=1.9mm] at (256.10,160.60) {};
+\draw[pointer] (172.5,78.2) -- (156.80,83.33);
+\draw[pointer] (204.5,93) -- (188.80,113.56);
+\draw[pointer] (263,133) -- (247.00,141.32);
+\node[lab,anchor=base east] at (137.0,58.5) {Generalized force $Y$};
+\node[lab,anchor=base east] at (310.5,231.0) {Generalized displacement $X$};
+\node[lab,anchor=base west] at (174.5,79.8) {Adiabatic};
+\node[lab,anchor=base west] at (205.7,95.0) {Isothermal};
+\node[lab,anchor=base west] at (265.0,135.0) {Adiabatic};
+\node[lab,anchor=base] at (161.0,104.3) {$i$};
+\node[lab,anchor=base] at (177.8,109.3) {$a$};
+\node[lab,anchor=base] at (244.4,122.5) {$b$};
+\node[lab,anchor=base] at (263.5,162.5) {$f$};
+\node[lab] at (211.5,179.5) {Area under \textit{iabf}\\ equals area under\\ \textit{if}};
+\end{tikzpicture}

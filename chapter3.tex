@@ -1,0 +1,597 @@
+% Chapter 3 (book pages 49--71, source PDF 71--93)
+% Source PDF 71
+\chapter{Work}\label{ch:3}
+\origpage{49}%
+
+\sect{Work}
+
+If a system undergoes a displacement under the action of a force, \emph{work} is said to be done, the amount of work being equal to the product of the force and the component of the displacement parallel to the force. If a system as a \emph{whole} exerts a force on its surroundings and a displacement takes place, the work that is done either by the system or on the system is called \emph{external work}. Thus, a gas, confined in a cylinder and at uniform pressure, while expanding and imparting motion to a piston does external work on its surroundings. The work done, however, by one part of a system on another part is called \emph{internal work}. The interactions of molecules, atoms, or electrons on one another constitute internal work.
+
+Internal work cannot be discussed in macroscopic thermodynamics. Only the work that involves an interaction between a system and its surroundings is analyzed. When a system does external work, the changes that take place can be described by means of macroscopic quantities referring to the system as a whole, in which case the changes may be imagined to accompany the raising or lowering of a suspended weight, the winding or unwinding of a spring, or, in general, the alteration of the position or \emph{configuration} of some external mechanical device. This may be regarded as the ultimate criterion as to whether external work is done or not. It will often be found convenient throughout the remainder of this book to describe the performance of external work in terms of, or in conjunction with, the operation of a mechanical device, such as a suspended weight or deformed spring. \emph{Unless otherwise indicated, the word work, unmodified by any adjective, will mean external work.}
+
+A few additional examples may be helpful. If an electrochemical cell is disconnected from a circuit, changes that take place in the cell (such as
+% Source PDF 72
+\origpage{50}%
+diffusion) are not accompanied by the performance of work. If, however, the cell is connected to an external circuit through which charge flows, the current may be imagined to produce rotation of the armature of a motor, thereby lifting a weight or winding a spring. Therefore, \emph{for an electrochemical cell to do work, it must be connected to an external circuit.} As another example, consider a magnet far removed from any external electric conductor. A change of magnetization within the magnet is not accompanied by the performance of work. If, however, the magnet undergoes a change of magnetization while it is surrounded by an electric conductor, then eddy currents are set up in the conductor, constituting an external transfer of charge. Hence, \emph{for a magnetic system to do work, it must interact with an external electric conductor or with other magnets.}
+
+In mechanics, we are concerned with the behavior of systems acted on by external forces. When the resultant force exerted \emph{on} a mechanical system is in the same direction as the displacement of the system, the work of the force is positive, work is said to be done \emph{on} the system, and the energy of the system increases. For thermodynamics to be consistent with mechanics, we adopt the same sign convention for work. Thus, when work is done \emph{on} the system, the work is regarded as \emph{positive}. Conversely, when work is done \emph{by} the system, the work is regarded as \emph{negative}. This sign convention disagrees with engineering practice, in which positive work is done by the system on an external object.
+
+\sect{Quasi-Static Process}
+
+A system in thermodynamic equilibrium satisfies the following stringent requirements:
+\begin{enumerate}
+\item \emph{Mechanical equilibrium.}\quad There are no unbalanced forces or torques acting on any part of the system or on the system as a whole.
+\item \emph{Thermal equilibrium.}\quad There are no temperature differences between parts of the system or between the system and its surroundings.
+\item \emph{Chemical equilibrium.}\quad There are no chemical reactions within the system and no motion of any chemical constituent from one part of a system to another part.
+\end{enumerate}
+
+Once a system is in thermodynamic equilibrium and the surroundings are kept unchanged, no motion will take place and no work will be done. If, however, the sum of the external forces is changed so that there is a finite unbalanced force acting on the system, then the condition for mechanical equilibrium is no longer satisfied and the following situations may arise:
+\begin{enumerate}
+\item Unbalanced forces or torques may be created within the system; as a result, turbulence, waves, etc., may be set up. Also, the system as a whole may execute some sort of accelerated motion.
+% Source PDF 73
+\origpage{51}%
+\item As a result of this turbulence, acceleration, etc., a nonuniform temperature distribution may be brought about, as well as a finite difference of temperature between the system and its surroundings.
+\item The sudden change in the forces and in the temperature may produce a chemical reaction or the motion of a chemical constituent.
+\end{enumerate}
+
+It follows that a finite unbalanced force may cause the system to pass through nonequilibrium states. If it is desired, during a process, to describe every state of a system by means of system-wide thermodynamic coordinates, then the process must \emph{not} be performed using a finite unbalanced force or torque. We are led, therefore, to imagine an \emph{ideal} situation in which the external forces acting on a system are varied only slightly so that the unbalanced force is infinitesimal, and the process proceeds infinitesimally slowly. A process performed in this ideal way is said to be \emph{quasi-static. During a quasi-static process, the system is at all times infinitesimally near a state of thermodynamic equilibrium}, and all the states through which the system passes can be described by means of thermodynamic coordinates referring to the system as a whole. An equation of state is valid, therefore, for all these states. A quasi-static process is an \emph{idealization} that is applicable to all thermodynamic systems, including electric and magnetic systems. The conditions for such a process can never be rigorously satisfied in the laboratory, but they can be approached with almost any degree of accuracy.
+
+The purpose of introducing quasi-static processes is to allow us to make calculations without addressing the complications of friction within the system, for example. This approach is no different from that of mechanics with its massless springs and ideal pulleys, or that of circuit theory with wires with no resistance or batteries with constant voltage. At this point, a quasi-static process is synonymous with a reversible process, because dissipative processes are ignored. In Chap.~\chr{6}, it will be shown that quasi-static hydrostatic processes are irreversible when friction is taken into account.
+
+In the next few sections, it will be seen that all the systems introduced in the last chapter experience idealized quasi-static processes in exchanging work with the surroundings. The procedure will be to calculate an infinitesimal amount of work for each system by forming the dot-product of the force and the differential displacement. The force and displacement are parallel and yield positive work when work is done on the system. During the quasi-static process, the external force differs only by an infinitesimal amount from the internal force. In other words, the variables in an equation of state are essentially the same in both the system and the surroundings during a quasi-static process \emph{with the proper boundary}. For example, the temperature is the same on both sides of a diathermic wall, but not for an adiabatic wall; the pressure is the same on both sides of a movable piston, but not for a rigid wall. Let us begin with the most common system, the hydrostatic system.
+
+% Source PDF 74
+\sect{Work in Changing the Volume of a Hydrostatic System}
+\origpage{52}%
+
+Imagine any hydrostatic system contained in a closed cylinder equipped with a frictionless movable piston on which the system and the surroundings may act. Suppose that the cylinder has a cross-sectional area $A$, and that the pressure exerted \emph{by the system} at the piston face is $P$. The force on the internal face of the piston is, therefore, $PA$. The surroundings also exert an opposing force on the piston. The origin of the external force is irrelevant; it might be due to the force from a spring or a weight, or external friction, or a combination of these. The system within the cylinder does not have to know how the external force originated. The important condition that must be satisfied is that the force $F$ from the surroundings must differ only slightly from the force $PA$ of the system. If, under these conditions, the piston moves in an infinitesimal distance $dx$ during compression, as shown in Fig.~\fr{3-1}, then the surroundings perform an infinitesimal amount of positive work $\dbar W$ (the differential symbol with the line drawn through it, and read \emph{dee-bar W}, will be explained in Sec.~\sr{3.5}) on the system, equal to
+\begin{figure}[tp]
+  \begin{minipage}[b]{.44\linewidth}\input{figures/fig3-01}\end{minipage}\hfill
+  \begin{minipage}[b]{.5\linewidth}
+    \figcaption{3-1}{Quasi-static compression of a hydrostatic system enclosed by an adiabatic cylinder and piston.}
+  \end{minipage}
+\end{figure}
+\[
+\dbar W = F\,dx = PA\,dx.
+\]
+But, during compression, the volume of the system is decreasing, so
+\[
+A\,dx = -dV,
+\]
+\wordeqn{and, hence}{3.1}{\boxed{\;\dbar W = -P\,dV.\;}}
+
+The presence of the minus sign before $P\,dV$ ensures that a negative $dV$ (a compression) gives rise to positive work done \emph{on} the system and, conversely, a positive $dV$ (an expansion) yields negative work done \emph{by} the system, which is based on the convention that work done on a system increases the energy of
+% Source PDF 75
+\origpage{53}%
+the system. The SI unit of pressure $P$ is the pascal, abbreviated Pa, and that of volume $V$ is the cubic meter. The unit of work is, therefore, the joule, abbreviated J. It is often convenient to take standard atmospheric pressure (101,325\,Pa) as a unit of $P$ and the liter as a unit of $V$. The unit of work is then a liter-atm, which is equal to approximately 100\,J. In some books, the expression for work given in Eq.~\er{3.1} omits the negative sign in accordance with the convention from engineering that the expansion of a chamber in an engine performs positive work.
+
+During an expansion or contraction of a hydrostatic system, there might be a chemical reaction or a transport of a chemical from one point to another, taking place slowly enough to keep the system near mechanical equilibrium; or we might have some dissipative process, such as friction, taking place, or even all these processes. The lack of chemical equilibrium (and, therefore, of complete thermodynamic equilibrium) or the presence of dissipation \emph{does not preclude} writing $\dbar W = -P\,dV$, where $P$ is the system pressure. A lack of mechanical equilibrium, however, such as exists when there are waves or turbulence within the system, definitely prevents expressing $\dbar W = -P\,dV$, because the pressure of the system is no longer defined. It should be noted that the validity of Eq.~\er{3.1} does not depend upon the piston-and-cylinder device used in its derivation; it can be applied to any expanding or contracting hydrostatic system of arbitrary shape.
+
+In a \emph{finite} quasi-static process in which the volume changes from $V_i$ to $V_f$, the amount of work $W$ done by the system is
+\begin{equation}
+W = -\int_{V_i}^{V_f} P\,dV.
+\eqn{3.2}
+\end{equation}
+If the change in volume is performed quasi-statically, the system pressure $P$ is at all times not only equal to the external pressure, but the pressure is also a thermodynamic coordinate. Thus, the pressure can be expressed as a function of temperature $T$ and volume $V$ by means of an equation of state. The evaluation of the integral can be accomplished once the behavior of $T$ is specified, because then $P$ can be expressed as a function of $V$ only. If $P$ is expressed as a function of $V$, the \emph{path} of integration through successive equilibrium states is defined. Along a particular quasi-static path, the work done by a system in going from an initial volume $V_i$ to a larger volume $V_f$ is expressed as
+\[
+W_{if} = -\int_{V_i}^{V_f} P\,dV;
+\]
+however, in contracting from state $f$ to state $i$, \emph{along the same path of integration} but in the opposite direction (order of equilibrium states), the work done on the system is
+\[
+W_{fi} = \int_{V_f}^{V_i} P\,dV.
+\]
+% Source PDF 76
+\origpage{54}%
+When the integration occurs for a quasi-static process, the result is%
+\ednote{A minus sign is missing in the preceding formula: Eq.~(3.2) gives $W_{fi} = -\int_{V_f}^{V_i} P\,dV$, as the result $W_{if} = -W_{fi}$ requires.}
+\[
+W_{if} = -W_{fi}.
+\]
+Sufficient approximation to a quasi-static process may be achieved, in practice, by having the external pressure differ from the pressure of the system by only a small finite amount, so that the system passes through equilibrium states.
+
+\sect{\tmath{PV}{PV} Diagram}
+
+As the volume of a hydrostatic system (shown in Fig.~\fr{3-1}) changes because of the motion of a piston in a cylinder, the position of the piston at any moment is proportional to the volume. A chart recorder with a pen that follows exactly the motion of the piston will trace out a line along the $x$-axis that is proportional to the volume. Simultaneously, the pen moves along the $y$-axis according to the measured pressure. The resulting diagram, in which pressure is plotted along the $x$-axis and volume along the $y$-axis,%
+\ednote{The axes are interchanged by mistake: volume is plotted along the $x$-axis and pressure along the $y$-axis, as in the preceding sentences and in Fig.~3-2.}
+is called a \emph{PV diagram} (an \emph{indicator diagram} in engineering).
+
+In Fig.~\fr{3-2}(\emph{a}), the pressure and volume changes of a gas during expansion are indicated by curve~I. The integral $-\int_{V_i}^{V_f} P\,dV$ for this process is evidently the shaded area under curve~I. Similarly, for compression of the gas, the work is represented by the shaded area under curve~II in Fig.~\fr{3-2}(\emph{b}). Notice that the directions of curves I and II are opposite. For curve~I, an expansion, the volume increases, $dV$ is positive, and the integral $-\int_{V_i}^{V_f} P\,dV$ is negative. For curve~II, where the gas is being compressed, the volume decreases, so the integral $-\int_{V_i}^{V_f} P\,dV$ is positive. According to the sign convention for work,
+\begin{figure}[tp]
+  \centering\input{figures/fig3-02}
+  \figcaption{3-2}{\emph{PV} diagram of a gas with shaded area to show work done by the system or work done on the system. (\emph{a}) Curve~I, expansion; (\emph{b}) curve~II, compression; (\emph{c}) curves I and II together constitute a cycle.}
+\end{figure}
+% Source PDF 77
+\origpage{55}%
+work is done \emph{by} the system in the process represented by curve~I, and work is done \emph{on} the system in the process represented by curve~II. In Fig.~\fr{3-2}(\emph{c}), curves I and II are drawn together so that they constitute two processes that bring the gas back to its initial state. Such a series of two or more processes, represented by a closed figure, is called a \emph{cycle}. The area within the closed figure in Fig.~\fr{3-2}(\emph{c}) is obviously the difference between the areas under curves I and II and, therefore, represents the \emph{net} work done in the cycle. Notice that the cycle is traversed in a direction such that the net work is negative, and net work is done \emph{by} the system. If the direction of the cycle were reversed, then the net work would be positive as net work is done \emph{on} the system.
+
+\sect{Hydrostatic Work Depends on the Path}
+
+On the \emph{PV} diagram depicted in Fig.~\fr{3-3}, an initial equilibrium state (characterized by the coordinates $P_i$, $V_i$, and $T_i$) and a final equilibrium state (coordinates $P_f$, $V_f$, and $T_f$) of a hydrostatic system are represented by the two points $i$ and $f$, respectively. There are many ways in which the system may expand from $i$ to $f$. For example, the pressure may be kept constant from $i$ to $a$ (\emph{isobaric process}) and then the volume kept constant from $a$ to $f$ (\emph{isochoric process}), in which case the work done is equal to the area under the line $ia$, which is equal to $-2P_0V_0$ and negative, because work is done \emph{by} the system. Another possibility is the path \emph{ibf}, in which case the work is the area under the line \emph{bf}, or $-P_0V_0$. The straight line from $i$ to $f$ represents another path, where the work is $-\frac{3}{2}P_0V_0$. We can see, therefore, that the \emph{work
+\begin{figure}[tp]
+  \centering\input{figures/fig3-03}
+  \figcaption{3-3}{Work depends on the path of integration from the initial state equilibrium $i$ to the final equilibrium state $f$. The most work is done by the system traversing path \emph{iaf}, which does more work than traversing path \emph{if}, which does more work than traversing path \emph{ibf}.}
+\end{figure}
+% Source PDF 78
+\origpage{56}%
+done by a system depends not only on the initial and final states but also on the intermediate states, namely, on the path of integration.} This is merely another way of saying that, for a quasi-static process, the expression
+\[
+W = -\int_{V_i}^{V_f} P\,dV
+\]
+cannot be integrated until $P$ is specified as a function of $V$ using an appropriate equation of state.
+
+The expression $-P\,dV$ is an infinitesimal amount of work and has been represented by the symbol $\dbar W$). There is, however, an important distinction between an infinitesimal amount of work and the other infinitesimals, such as $dP$ or $dV$. An infinitesimal amount of hydrostatic work is an \emph{inexact differential}; that is, $\dbar W$ is \emph{not} the differential of an actual function of the thermodynamic coordinates. To indicate that an infinitesimal amount of work is \emph{not} a mathematical differential of a function $W$ and to emphasize at all times that it is an inexact differential, a line is drawn through the differential sign, thus: $\dbar W$. Another explanation of the symbolism is that $dV$ is a very small \emph{change} in the value of the volume, whereas $\dbar W$ is a very small value of work.
+
+There are various interpretations of the fact that thermodynamic work is an inexact differential. Already it has been shown that work is a path-dependent integral; in other words, work is \emph{not} a state function. There is no function of the thermodynamic coordinates representing the work \emph{in} a body. The physical interpretation of thermodynamic work is that the performance of work is an external \emph{activity} or \emph{process} that leads to a change in the state of the body, namely, to increase or decrease the energy. The phrase ``work in a body'' has no meaning. Notice that work is not a quantity that itself moves, but is a process that moves another quantity, namely, energy of some type.
+
+Inexact differentials do not occur when work is first discussed in a course on general physics. In a calculation of work in which the displacement occurs in one dimension, the integration is always path-independent and only the limits of integration are necessary. In a course on mechanics the displacement occurs in two or more dimensions, such as moving a mass under the influence of only gravity. The calculation of work is still path-independent, because the gravitational force is conservative and the curl of the force vanishes.\fn{V. Barger and M. Olsson: \emph{Classical Mechanics}, McGraw-Hill, Inc., New York, 1995, pp.~61--62.}
+
+The difference between the exact differential of work in mechanics and the inexact differential in thermodynamics is that, in mechanics, the forces usually depend only on the coordinates of position, whereas in thermodynamics, the pressure depends not only on the coordinate of volume, but the coordinate of temperature as well. Consequently, the calculation of work in thermodynamics is path-dependent and indeterminate unless other conditions are imposed, such as an \emph{isothermal} (constant temperature) process (discussed in the next section) or an adiabatic process (discussed in Sec.~\sr{5.5}). Of course, the
+% Source PDF 79
+\origpage{57}%
+calculation of thermodynamic work is trivial for an isobaric process or an isochoric process.
+
+\sect{Calculation of \tmath{\int P\,dV}{∫ P dV} for Quasi-Static Processes}
+
+The preceding ideas are clarified by the following examples in which the integration can be carried out, because the path of integration is provided by an equation of state or a state function:
+
+\emph{Quasi-static isothermal expansion or compression of an ideal gas.} The work is given by
+\[
+W = -\int_{V_i}^{V_f} P\,dV,
+\]
+but the equation of state for an ideal gas is
+\[
+PV = nRT,
+\]
+where $n$ and $R$ are constants. Substituting for $P$, we get
+\[
+W = -\int_{V_i}^{V_f} \frac{nRT}{V}\,dV,
+\]
+and, since $T$ is also constant,
+\[
+W = -nRT\int_{V_i}^{V_f} \frac{dV}{V},
+\]
+and the integration can be performed to yield
+\[
+W = -nRT\ln\frac{V_f}{V_i}.
+\]
+
+Let us calculate the work in compressing 2\,mol of an ideal gas kept at a constant temperature of 20\degC{} from a volume of 4 liters to 1 liter. Then, we have $n = 2\unit{mol}$, $R = 8.315\unit{J/mol\cdot K}$, $T = 293\unit{K}$, $V_i = 4 \times 10^{-6}\unit{m^3}$, and $V_f = 1 \times 10^{-6}\unit{m^3}$.%
+\ednote{Both exponents should be $-3$: 4 liters are $4 \times 10^{-3}\unit{m^3}$. The ratio of the volumes, and hence the result, is not affected.}
+Thus,
+\begin{align*}
+W &= -(2\unit{mol})(8.315\unit{J/mol\cdot K})(293\unit{K})(\ln\tfrac{1}{4})\\
+&= 6753\unit{J}.
+\end{align*}
+The positive value of $W$ indicates that work was done \emph{on} the gas.
+
+\emph{Quasi-static isothermal increase of pressure on a solid.} In this case, the path of integration is determined by the isothermal compressibility, which is a continuous function between the limits of integration. Suppose that the pressure on 10\,g of solid copper is increased quasi-statically and isothermally at 20\degC{} from 0 to 1000\,atm. The work is calculated as follows:
+% Source PDF 80
+\origpage{58}%
+\[
+W = -\int P\,dV,
+\]
+but $dV$ can be expressed as
+\[
+dV = \pdc{V}{P}{T} dP + \pdc{V}{T}{P} dT.
+\]
+Since the isothermal compressibility is
+\[
+\kappa = -\frac{1}{V}\pdc{V}{P}{T},
+\]
+the change of volume $dV$ at constant temperature is
+\[
+dV = -\kappa V\,dP.
+\]
+Substituting this result for $dV$ in the expression for work, we obtain
+\[
+W = \int_{P_i}^{P_f} \kappa VP\,dP.
+\]
+At constant temperature, $\kappa$ and $V$ are practically constant, so they may be taken out of the integrand. Hence,
+\[
+W \approx \frac{\kappa V}{2}(P_f^2 - P_i^2).
+\]
+Since the volume is equal to the mass $m$ divided by the density $\rho$,
+\[
+W \approx \frac{m\kappa}{2\rho}(P_f^2 - P_i^2).
+\]
+For copper at 20\degC, $\rho = 8.96 \times 10^3\unit{kg/m^3}$, $\kappa = 7.16 \times 10^{-12}\unit{Pa^{-1}}$, $m = 10^{-2}\unit{kg}$, $P_i = 0$, and $P_f = 1000\unit{atm} = 1.01 \times 10^8\unit{Pa}$. Hence,
+\begin{align*}
+W &= \frac{(10^{-2}\unit{kg})(7.16 \times 10^{-12}\unit{Pa^{-1}})(1.01 \times 10^8\unit{Pa})^2}{2(8.96 \times 10^3\unit{kg/m^3})}\\
+&= 0.408 \times 10^1\unit{Pa\cdot m^3}\\
+&= 4.08\unit{J}.
+\end{align*}
+The positive value of $W$ indicates that work was done \emph{on} the copper. Notice how little work was done%
+\ednote{The numerical result, 4.08\,J, is too large by a factor of 100: the numbers given yield $W = 0.0408\unit{J}$.}
+in raising the pressure on the copper compared with the work in compressing the gas in the first example. The reason is that the volume of the copper changed very little. So, when a gas is compressed, we can usually neglect the work done on the material of the container.
+
+% Source PDF 81
+\sect{Work in Changing the Length of a Wire}
+\origpage{59}%
+
+If the length of a wire, in which there is a tension $\tension$, is changed an infinitesimal length $dL$ by an external force equal and opposite to the tension, then the infinitesimal amount of work that is done on the wire is equal to
+\begin{equation}
+\boxed{\;\dbar W = \tension\,dL,\;}
+\eqn{3.3}
+\end{equation}
+where $\tension$ is a function of length $L$ and temperature $T$. A positive value of $dL$ means stretching the wire, for which positive work must be done \emph{on} the wire. When tension $\tension$ is measured in newtons and the length $L$ in meters, the work $W$ will be expressed in joules.
+
+For a finite change of length from $L_i$ to $L_f$,
+\[
+W = \int_{L_i}^{L_f} \tension\,dL,
+\]
+where $\tension$ indicates the value of the tension at any moment during the process. If the wire is undergoing a motion involving large unbalanced forces, then the integral cannot be evaluated in terms of thermodynamic coordinates referring to the wire as a whole. If, however, the external force is maintained at all times only slightly different from the tension, then the process is sufficiently quasi-static to warrant using an equation of state, in which case the integration can be carried out once $\tension$ is known as a function of $L$.
+
+\sect{Work in Changing the Area of a Surface Film}
+
+Consider a soap film, which consists of two surfaces enclosing water, stretched across a wire framework. The right side of the wire framework is movable, as shown in Fig.~\fr{3-4}. If the movable wire has a length $L$ and the surface tension in one surface is $\gamma$, then the external force $F$ exerted on both surfaces is equal in magnitude to $2\gamma L$. For an infinitesimal displacement $dx$, the work is
+\begin{figure}[tp]
+  \begin{minipage}[b]{.44\linewidth}\input{figures/fig3-04}\end{minipage}\hfill
+  \begin{minipage}[b]{.52\linewidth}
+    \figcaption{3-4}{A soap film stretched across a rigid wire framework, known as the Maxwell frame, which has a movable wire on the right. An external force $F$ displaces the movable wire an infinitesimal distance $dx$.}
+  \end{minipage}
+\end{figure}%
+\[
+\dbar W = 2\gamma L\,dx;
+\]
+but, for two films,
+\[
+2L\,dx = dA,
+\]
+where $A$ is the total surface area. Hence,
+\begin{equation}
+\boxed{\;\dbar W = \gamma\,dA.\;}
+\eqn{3.4}
+\end{equation}
+When surface tension $\gamma$ is expressed in newtons per meter and area $A$ in square meters, the work $W$ is expressed in joules. Although Eq.~\er{3.4} was derived for
+% Source PDF 82
+\origpage{60}%
+a film with two surfaces, it is also valid for a single surface, such as the boundary between the bulk of a liquid and the gaseous environment.
+
+For a finite change from an initial area $A_i$ to a final area $A_f$, the expression for work is
+\[
+W = \int_{A_i}^{A_f} \gamma\,dA.
+\]
+A quasi-static process may be approximated by maintaining the external force at all times only slightly different from the force exerted by the film.
+
+\sect{Work in Moving Charge with an Electrochemical Cell}
+
+The conventional description of an electric current is that it is the motion of positive charge from a region of higher electric potential to a region of lower electric potential. Although this is opposite to the direction of electron drift, the convention is used in electrical circuit analysis, so it is appropriate to use the same convention in thermodynamics. Imagine an electrochemical cell of emf~$\emf$ to be connected to a variable resistor so that a wide range of potential difference may be obtained. The circuit is shown in Fig.~\fr{3-5}. The external potential difference may be made equal to, slightly less, or slightly more than the emf~$\emf$ of the electrochemical cell by means of the variable resistor.
+
+If the external potential difference is made infinitesimally smaller than the emf~$\emf$ of the electrochemical cell, then some charge $dZ$ flows through the external circuit in a direction from the positive to the negative electrode of the cell. In this case, work is done by the cell on the resistor. If the external potential difference is made slightly larger than $\emf$, charge is driven in the opposite direction and work is done on the rechargeable cell. In either case, the amount of work is
+% Source PDF 83
+\origpage{61}%
+\begin{figure}[tp]
+  \begin{minipage}[b]{.47\linewidth}\input{figures/fig3-05}\end{minipage}\hfill
+  \begin{minipage}[b]{.48\linewidth}
+    \figcaption{3-5}{A circuit for the movement of charge through an electrochemical cell having an emf~$\emf$. The external battery controls the direction of the current.}
+  \end{minipage}
+\end{figure}%
+\begin{equation}
+\boxed{\;\dbar W = \emf\,dZ.\;}
+\eqn{3.5}
+\end{equation}
+The quantity $Z$ is connected with the \emph{state of charge} of the cell, while $dZ$ is the actual quantity of charge moved around the circuit. Charging the cell involves a positive $dZ$, as work is done on the cell to increase the concentration of reactants in the cell. Discharging the cell, indicated by a negative $dZ$, reverses the direction of the motion of the charge in the external circuit, as work is done on the surroundings by the reacting chemicals. With the emf~$\emf$ expressed in volts and the charge $Z$ in coulombs, the work will be expressed in joules.
+
+If $Z$ changes by a finite amount, then
+\[
+W = \int_{Z_i}^{Z_f} \emf\,dZ.
+\]
+As a practical matter, the charge is usually not measured. Instead, the current $I$ is measured, where during the time $dt$ the quantity $dZ = I\,dt$. So,
+\[
+W = \int_i^f \emf I\,dt.
+\]
+In this book, we will use Eq.~\er{3.5} for expressing the infinitesimal amount of work, in order to avoid using time $t$ as a variable.
+
+% Source PDF 84
+\sect{Work in Changing the Total Polarization of a Dielectric Solid}
+\origpage{62}%
+
+Consider a slab of isotropic dielectric material placed between the conducting plates of a parallel-plate capacitor, as shown in Fig.~\fr{3-6}. The surface area $A$ of the capacitor plates has linear dimensions large compared with the separation $l$. A constant potential difference equal to the emf~$\emf$ may be maintained on the plates by a battery, if no current is drawn.
+\begin{figure}[tp]
+  \begin{minipage}[b]{.47\linewidth}\input{figures/fig3-06}\end{minipage}\hfill
+  \begin{minipage}[b]{.48\linewidth}
+    \figcaption{3-6}{Changing the polarization $\Ptot$ of a dielectric solid that fills a parallel-plate capacitor, with plate separation $l$ and maintained at a potential difference $\emf$.}
+  \end{minipage}
+\end{figure}
+
+The effect of a potential difference on the plates is to set up an electric field $E$ between the plates. The electric field will be nearly uniform between the plates and given by
+\[
+E = \frac{\emf}{l}.
+\]
+Moreover, one plate is given a charge $+Z$ and the other a charge $-Z$. When the charge of the capacitor is changed an infinitesimal amount $dZ$, the work done is found using Eq.~\er{3.5},
+\begin{align*}
+\dbar W &= \emf\,dZ\\
+&= El\,dZ.
+\end{align*}
+The charge $Z$ on the plates is equal to
+\[
+Z = DA,
+\]
+where $D$ is the \emph{electric displacement}. Therefore,
+\begin{align}
+\dbar W &= AlE\,dD \notag\\
+&= VE\,dD,
+\eqn{3.6}
+\end{align}
+where $V$ is the volume of the dielectric material.
+
+If $\Ptot$ is the \emph{total polarization} of the material (assumed to be isotropic), then we have the relation
+\begin{equation}
+D = \epsilon_0E + \frac{\Ptot}{V},
+\eqn{3.7}
+\end{equation}
+where $\epsilon_0$ is the permittivity of vacuum. Therefore,
+% Source PDF 85
+\origpage{63}%
+\[
+\dbar W = V\epsilon_0E\,dE + E\,d\Ptot.
+\]
+
+The first term is the work required to increase the electric field by $dE$ and would be present even if a vacuum existed between the plates of the capacitor. The second term is the work required to increase the total polarization of the dielectric by $d\Ptot$; it is zero when no material is present between the capacitor plates. We shall be concerned with changes of the material only, brought about by work done on or by the dielectric material (which is the system) and not in work done in changing the electric field. Consequently, the net work done on the dielectric is
+\begin{equation}
+\boxed{\;\dbar W = E\,d\Ptot.\;}
+\eqn{3.8}
+\end{equation}
+Although the derivation has been specific for the case of a dielectric in a parallel-plate capacitor, the result is general for any dielectric in a uniform electric field. When the electric field $E$ is measured in volts per meter and total polarization $\Ptot$ in coulomb-meters, then the work is expressed in joules.
+
+If the total polarization is changed a finite amount from $\Ptot_i$ to $\Ptot_f$, then the work will be
+\[
+W = \int_{\Ptot_i}^{\Ptot_f} E\,d\Ptot.
+\]
+
+Experiments on dielectric materials are performed on samples of such shapes that the electric field $E$ is uniform. For solid dielectrics, the capacitor plates are plane and parallel, either circular or square. For liquid or gaseous dielectrics, the capacitor plates are coaxial right cylinders. Regardless of the electrode configuration, there must be guard electrodes extending beyond the measuring electrodes. The guard electrodes minimize the ``fringing'' of the electric field at the edge of the measuring electrode.
+
+\sect{Work in Changing the Total Magnetization of a Paramagnetic Solid}
+
+Consider a sample of paramagnetic material in the form of a ring of cross-sectional area $A$ and of mean circumference $L$. Suppose that an insulated wire is wound around the sample, forming a toroidal winding of $N$ closely spaced turns, as shown in Fig.~\fr{3-7}. A constant current may be maintained in the winding by a battery and changed by means of the variable resistor.
+
+The direct current in the winding sets up a magnetic induction $\Bfield$. If the dimensions are as shown in Fig.~\fr{3-7}, then $\Bfield$ will be nearly uniform over the cross-section of the toroid. Suppose that the current is changed and that in time $dt$ the magnetic induction changes by an amount $d\Bfield$. Then, by Faraday's principle of electromagnetic induction, there is induced in the winding a back emf~$\emf$, where
+% Source PDF 86
+\origpage{64}%
+\begin{figure}[tp]
+  \centering\input{figures/fig3-07}
+  \figcaption{3-7}{Changing the magnetization $\Mtot$ of a paramagnetic solid in the form of a toroid. The windings surrounding the paramagnet carry a current $I$.}
+\end{figure}%
+\[
+\emf = -NA\,\frac{d\Bfield}{dt}.
+\]
+During the time interval $dt$, a quantity of charge $dZ$ moves in the circuit, and the work done \emph{by} the battery to maintain the current is calculated from Eq.~\er{3.5},
+\begin{align*}
+\dbar W &= -\emf\,dZ\\
+&= NA\,\frac{d\Bfield}{dt}\,dZ\\
+&= NA\,\frac{dZ}{dt}\,d\Bfield\\
+&= NAI\,d\Bfield,
+\end{align*}
+where the current $I$ equals $dZ/dt$.
+
+The magnetic field $\Hfield$ due to a current $I$ inside a toroidal winding is given by
+\[
+\Hfield = \frac{NI}{L} = \frac{NAI}{AL} = \frac{NAI}{V},
+\]
+where $V$ is the volume of paramagnetic material. Therefore,
+\[
+NAI = V\Hfield,
+\]
+\wordeqn{and}{3.9}{\dbar W = V\Hfield\,d\Bfield.}
+
+% Source PDF 87
+\origpage{65}%
+If $\Mtot$ is the \emph{total magnetization} of the paramagnet (assumed to be isotropic), then we have the relation
+\begin{equation}
+\Bfield = \mu_0\Hfield + \mu_0\,\frac{\Mtot}{V}.
+\eqn{3.10}
+\end{equation}
+\wordeq{Therefore,}{\dbar W = V\Hfield\,d(\mu_0\Hfield) + \mu_0\Hfield\,d\Mtot.}
+
+If no material were present within the solenoidal winding, then $\Mtot$ would be zero, $\Bfield$ would equal $\mu_0\Hfield$, and
+\[
+\dbar W = V\Hfield\,d(\mu_0\Hfield) \qquad (\text{vacuum only}).
+\]
+This is the work necessary to increase the magnetic field in a volume $V$ \emph{of empty space} by an amount $d(\mu_0\Hfield)$. The second term, $\mu_0\Hfield\,d\Mtot$, is the work done in increasing the total magnetization of the material by an amount $d\Mtot$. We shall be concerned in this book with changes of temperature, energy, etc., of the paramagnet only, brought about by work done on or by the material. Consequently, for the purpose of this book,
+\begin{equation}
+\boxed{\;\dbar W = \mu_0\Hfield\,d\Mtot.\;}
+\eqn{3.11}
+\end{equation}
+If $\mu_0\Hfield$ is measured in newtons per ampere-meter and the total magnetization $\Mtot$ in ampere-square meters, then the work $W$ will be expressed in joules.
+
+If the total magnetization is caused to change a finite amount from $\Mtot_i$ to $\Mtot_f$, the work will be
+\[
+W = \mu_0\int_{\Mtot_i}^{\Mtot_f} \Hfield\,d\Mtot.
+\]
+
+Experiments on paramagnetic materials are usually performed on samples in the form of cylinders or ellipsoids, not toroids. In these cases, the value of the magnetic field inside the material is somewhat smaller than the value of magnetic field generated by the current in the surrounding winding because of the demagnetizing effect of induced currents that form on the surfaces of samples. In longitudinal magnetic fields, the demagnetizing effect may be rendered negligible by using cylinders whose length is much larger than the diameter, or it may be corrected for. In transverse magnetic fields, a correction factor must be applied. We shall limit ourselves to toroids or to long, thin cylinders of paramagnets in uniform fields where the values of the magnetic field are the same inside and outside the sample.
+
+In any actual case, a change of total magnetization is accomplished very nearly quasi-statically, and, therefore, an equation of state may be used in the integration of the expression denoting the work.
+
+% Source PDF 88
+\begin{table}[tp]
+  \small
+  \tabcaption{3.1}{Work of simple systems}
+  \begin{tabular*}{\linewidth}{@{}l@{\extracolsep{\fill}}ccc@{\hspace{1em}}}
+    \tablebar
+    & & \textbf{Extensive coordinate} & \\
+    & \textbf{Intensive coordinate} & \textbf{(generalized} & \\
+    \textbf{Simple system} & \textbf{(generalized force)} & \textbf{displacement)} & \textbf{Work, J}\\
+    \tablerule
+    Hydrostatic system & $P$, in Pa & $V$, in m$^3$ & $-P\,dV$\\
+    Wire & $\tension$, in N & $L$, in m & $\tension\,dL$\\
+    Surface film & $\gamma$, in N/m & $A$, in m$^2$ & $\gamma\,dA$\\
+    Electrochemical cell & $\emf$, in V & $Z$, in C & $\emf\,dZ$\\
+    Dielectric solid & $E$, in V/m & $\Ptot$, in C\,$\cdot$\,m & $E\,d\Ptot$\\
+    Paramagnetic solid & $\mu_0\Hfield$, in N/A\,$\cdot$\,m & $\Mtot$, in A\,$\cdot$\,m$^2$ & $\mu_0\Hfield\,d\Mtot$\\
+    \tableend
+  \end{tabular*}
+\end{table}
+\sect{Generalized Work}
+\origpage{66}%
+
+The expressions for work in the simple systems are summarized in Table~\tr{3.1}. It should be noted that each expression for work is the product of an intensive and an extensive coordinate; consequently, \emph{work is an extensive coordinate.}%
+\ednote{``Quantity'' is meant: work is proportional to the size of the system, but it is not a coordinate of the system (see Sec.~3.5).}
+
+We have seen that a work diagram is obtained if any one of the intensive coordinates is plotted against its corresponding extensive coordinate. There are, therefore, as many work diagrams as there are systems. It is desirable at times, for the sake of argument, to formulate a work diagram which does not refer to one system in particular but which represents the behavior of any system. If we designate the intensive quantities $P$, $\tension$, $\gamma$, $\emf$, $E$, and $\mu_0\Hfield$ as \emph{generalized forces} and their corresponding extensive quantities $V$, $L$, $A$, $Z$, $\Ptot$, and $\Mtot$ as \emph{generalized displacements}, we may represent the work done by any simple system on a \emph{generalized work diagram} by plotting the generalized force $Y$ against the generalized displacement $X$. Conclusions based on such a diagram will hold for any simple system. Because of the units used in the SI system, the magnetic field $\Hfield$ must be multiplied by $\mu_0$ in order to produce a ``force-like'' quantity.
+
+\sect{Composite Systems}
+
+Up to this point, we have dealt exclusively with simple systems, whose equilibrium states are described with the aid of three thermodynamic coordinates, one of which is always the temperature. A single equation of state was found to exist in each case, so that only two of the coordinates are independent. The laws of thermodynamics, however, which are to be developed in the next few chapters, must apply to any system, no matter how complicated, that is, to systems having more than three coordinates and more than one equation of state.
+
+Consider the composite system depicted schematically in Fig.~\fr{3-8}(\emph{a}) with two different simple hydrostatic systems separated by a diathermic wall, which
+% Source PDF 89
+\origpage{67}%
+\begin{figure}[tp]
+  \centering\input{figures/fig3-08}
+  \figcaption{3-8}{(\emph{a}) A composite system composed of two cylinders separated from each other by a rigid diathermic wall. The two gas-filled chambers may be connected to a series of different heat reservoirs that hold the composite system at the same temperature as the reservoir. The thermodynamic coordinates are $P$, $V$, $P'$, $V'$, and $T$. (\emph{b}) A graph of the independent coordinates $V$, $V'$, and $T$.}
+\end{figure}%
+ensures that both parts have the same temperature. There are five thermodynamic coordinates ($P$, $V$, $P'$, $V'$, and $T$) and two equations of state, one for each of the simple systems. Consequently, only three of the five coordinates are independent. In any small displacement of each piston, the work is
+\[
+\dbar W = -P\,dV - P'\,dV'.
+\]
+The most convenient diagram to use in demonstrating the features of this system is a three-dimensional diagram with $T$, $V$, and $V'$ plotted along rectangular axes, as shown in Fig.~\fr{3-8}(\emph{b}). A typical isothermal process would be a curve on a plane such as the one marked for constant temperature ($T = \text{const.}$). A curve on a plane for constant volume, such as that marked $V = \text{const.}$, would represent a process in which no work is done by the left-hand part. The points $a$ and $b$ lie on a vertical line, every point of which refers to a constant $V$ and $V'$. Therefore, the straight line $ab$ represents a process in which no work is done by the composite system.
+
+Two simple systems do not have to be separated spatially by a diathermic wall in order to have two equations of state and a common temperature. Consider an ideal paramagnetic gas, such as oxygen at low pressures, as depicted schematically in Fig.~\fr{3-9}(\emph{a}). The oxygen may have its pressure $P$ and volume $V$ varied with the aid of a piston--cylinder combination, and it is immersed in a magnetic field, which may be changed by varying the current in the surrounding solenoid. The gas is kept at a uniform temperature $T$. The coordinates are $P$, $V$, $\mu_0\Hfield$, $\Mtot$, and $T$, only three of which are independent because of the two equations of state: the ideal-gas equation $PV = nRT$ and
+% Source PDF 90
+\origpage{68}%
+\begin{figure}[tp]
+  \centering\input{figures/fig3-09}
+  \figcaption{3-9}{(\emph{a}) A composite system composed of gas that is also paramagnetic. The gas may be connected to different heat reservoirs that hold the composite system at the same temperature as the reservoir. The thermodynamic coordinates are $P$, $V$, $\mu_0\Hfield$, $\Mtot$, and $T$. (\emph{b}) A graph of the independent coordinates $V$, $\Mtot$, and $T$.}
+\end{figure}%
+Curie's law $\Mtot = C_{\text{C}}\Hfield/T$. Since the work done in any infinitesimal process is
+\[
+\dbar W = -P\,dV + \mu_0\Hfield\,d\Mtot,
+\]
+the most convenient independent coordinates are $T$, $V$, and $\Mtot$, which are plotted along rectangular axes in Fig.~\fr{3-9}(\emph{b}). \emph{Any} vertical line would represent a process in which no work is done.
+
+In general, a five-coordinate system using $Y$, $X$, $Y'$, $X'$, and $T$ as coordinates has work expressed as
+\[
+\dbar W = Y\,dX + Y'\,dX'.
+\]
+The most convenient coordinates of this system are $T$, $X$, and $X'$.
+
+\problems
+
+\begin{problem}{3.1}
+A thin-walled metal container of volume $V$ contains a gas at high pressure. Connected to the container is a capillary tube and stopcock. When the stopcock is opened slightly, the gas leaks slowly into a cylinder equipped with a nonleaking, frictionless piston, where the pressure remains constant at the atmospheric value $P_0$.
+\begin{parts}
+\item Show that, after as much gas as possible has leaked out, an amount of work
+\[
+W = -P_0(V_0 - V)
+\]
+% Source PDF 91
+\origpage{69}%
+has been done, where $V_0$ is the volume of the gas at atmospheric pressure and temperature.
+\item How much work would be done if the gas leaked directly into the atmosphere?
+\end{parts}
+\end{problem}
+
+\begin{problem}{3.2}
+\begin{parts}
+\item Show that the work done by an ideal gas during the quasi-static, isothermal expansion from an initial pressure $P_i$ to a final pressure $P_f$ is given by
+\[
+W = nRT\ln\frac{P_f}{P_i}.
+\]
+\item Calculate the work done when the pressure of 1\,mol of an ideal gas is decreased quasi-statically from 20 to 1\,atm, the temperature remaining constant at 20\degC{} ($R = 8.31\unit{J/}\allowbreak\mathrm{mol}\cdot\mathrm{deg}$).
+\end{parts}
+\end{problem}
+
+\begin{problem}{3.3}
+An adiabatic chamber with rigid walls consists of two compartments, one containing a gas and the other evacuated; the partition between the two compartments is suddenly removed. Is the work done during an infinitesimal portion of this process (called an adiabatic \emph{free expansion}) equal to $P\,dV$?
+\end{problem}
+
+\begin{problem}{3.4}
+\begin{parts}
+\item Calculate the work done upon expansion of 1\,mol of gas quasi-statically and isothermally from volume $v_i$ to a volume $v_f$, when the equation of state is
+\[
+\left(P + \frac{a}{v^2}\right)(v - b) = RT,
+\]
+where $a$ and $b$ are the van der Waals constants.
+\item If $a = 1.4 \times 10^9\unit{N\cdot m^4/mol}$%
+\ednote{The value and the unit of $a$ are misprinted. The unit is N\,$\cdot$\,m$^4$/mol$^2$, and actual gases have values of the order of 0.1; $b = 3.2 \times 10^{-5}\unit{m^3/mol}$ belongs to oxygen, for which $a = 0.14\unit{N\cdot m^4/mol^2}$.}
+and $b = 3.2 \times 10^{-5}\unit{m^3/mol}$, how much work is done when the gas expands from a volume of 10 liters to a volume of 22.4 liters at 20\degC?
+\end{parts}
+\end{problem}
+
+\begin{problem}{3.5}
+During a quasi-static expansion of a gas in an adiabatic container, the pressure at any moment is given by the equation
+\[
+PV^\gamma = K,
+\]
+where $\gamma$ and $K$ are constants. Show that the work done in expanding from a state $(P_i, V_i)$ to a state $(P_f, V_f)$ is
+\[
+W = -\frac{P_iV_i - P_fV_f}{\gamma - 1}.
+\]
+If the initial pressure and volume are $10^6\unit{Pa}$ and $10^{-3}\unit{m^3}$, respectively, and the final values are $2 \times 10^5\unit{Pa}$ and $3.16 \times 10^{-3}\unit{m^3}$, respectively, how much work is done on a gas having $\gamma = 1.4$?
+\end{problem}
+
+\begin{problem}{3.6}
+A stationary vertical cylinder, closed at the top, contains a gas whose volume may be changed with the aid of a heavy, frictionless piston of weight $w$.
+\begin{parts}
+\item How much work is done by the external force in compressing the gas by an amount $dV$ by raising the piston a distance $dy$?
+\item If this device is used as part of an engine, what expression is appropriate to calculate the net work delivered to or received from the surroundings?
+\item If this device is used only to produce temperature changes of the gas, what expression for work would be appropriate?
+\end{parts}
+\end{problem}
+
+% Source PDF 92
+\origpage{70}%
+\begin{problem}{3.7}
+The pressure on 100\,g of nickel is increased quasi-statically and isothermally from 0 to 500\,atm. Assuming the density and isothermal compressibility to remain constant at values of $8.90 \times 10^3\unit{kg/m^3}$ and $6.75 \times 10^{-12}\unit{Pa^{-1}}$, respectively, calculate the work.
+\end{problem}
+
+\begin{problem}{3.8}
+\begin{parts}
+\item The tension in a wire is increased quasi-statically and isothermally from $\tension_i$ to $\tension_f$. If the length, cross-sectional area, and isothermal Young's modulus of the wire remain practically constant, show that the work done is
+\[
+W = \frac{L}{2AY}\left(\tension_f^2 - \tension_i^2\right).
+\]
+\item The tension in a copper wire 1\,m long and 0.001\,cm$^2$ in area is increased quasi-statically and isothermally at 20\degC{} from 10 to 100\,N. How much work is done if the isothermal Young's modulus at 20\degC{} is $1.23 \times 10^{11}\unit{N/m^2}$?
+\end{parts}
+\end{problem}
+
+\begin{problem}{3.9}
+The equation of state of an ideal elastic substance is
+\[
+\tension = KT\left(\frac{L}{L_0} - \frac{L_0^2}{L^2}\right),
+\]
+where $K$ is a constant and $L_0$ (the value of $L$ at zero tension) is a function of temperature only. Calculate the work necessary to compress the substance from $L = L_0$ to $L = L_0/2$ quasi-statically and isothermally.
+\end{problem}
+
+\begin{problem}{3.10}
+Show that the work required to blow a spherical soap bubble of radius $r$ in an isothermal, quasi-static process in the atmosphere is equal to $8\pi\gamma r^2$.
+\end{problem}
+
+\begin{problem}{3.11}
+An electrochemical cell, in which the reaction
+\[
+\text{Cu} + \text{Hg}_2\text{SO}_4 \rightarrow 2\text{Hg} + \text{CuSo}_4
+\]
+takes place,%
+\ednote{Misprint in the reaction: CuSo$_4$ should read CuSO$_4$.}
+is connected to a motor having a back emf only slightly smaller than the emf of the cell. The emf of this cell is given by Eq.~\er{2.14}, with $\emf_{20} = 0.3497\unit{V}$, $\alpha = -6.35 \times 10^{-4}\unit{V/deg}$, $\beta = -2.4 \times 10^{-6}\unit{V/deg^2}$, and $\gamma = 0$. If the cell is kept at a constant temperature of 25\degC{} and 0.1\,mol of copper reacts, then how much work is done on the motor?
+\end{problem}
+
+\begin{problem}{3.12}
+A dielectric has an equation of state $\Ptot = \chi EV$, where $\chi$ is a function of temperature only. Show that the work done in an isothermal, quasi-static change of state is given by
+\[
+W = \frac{1}{2V\chi}\left(\Ptot_f^2 - \Ptot_i^2\right) = \frac{V\chi}{2}\left(E_f^2 - E_i^2\right).
+\]
+\end{problem}
+
+\begin{problem}{3.13}
+Prove that the work done during a quasi-static isothermal change of state of a paramagnetic substance obeying Curie's law is given by
+\[
+W = \frac{\mu_0T}{2C_{\text{C}}}\left(\Mtot_f^2 - \Mtot_i^2\right) = \frac{\mu_0C_{\text{C}}}{2T}\left(\Hfield_f^2 - \Hfield_i^2\right),
+\]
+where $C_{\text{C}}$ is the Curie constant.
+\end{problem}
+
+\begin{problem}{3.14}
+A volume of 200\,cm$^3$ of a paramagnetic substance is maintained at constant temperature. The magnetic field is increased quasi-statically and isothermally from 0 to
+% Source PDF 93
+\origpage{71}%
+$10^6\unit{A/m}$. Assume the Curie law to hold and the Curie constant per unit volume to be $1.885\unit{K/m^3}$.%
+\ednote{The unit should be K: by Curie's law, $C_{\text{C}}$ is measured in K\,$\cdot$\,m$^3$, and $C_{\text{C}}/V$ in K.}
+\begin{parts}
+\item How much work would have to be done if no material were present?
+\item How much work is done to change the total magnetization of the material when the temperature is 300\,K and when it is 1\,K?
+\item How much work is done to change the total magnetization by the generator supplying the current?
+\end{parts}
+\end{problem}

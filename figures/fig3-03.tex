@@ -1,0 +1,14 @@
+\begin{tikzpicture}[scan]
+\coordinate (i) at (167.1,428.7); \coordinate (a) at (240.4,428.7); \coordinate (b) at (167.1,476); \coordinate (f) at (240.4,476);
+\draw[axis] (94.7,527.3) -- (94.7,396.8);
+\draw[axis] (94.7,527.3) -- (303.3,527.3);
+\draw[dashes] (94.7,428.7) -- (i) (94.7,476) -- (b) (b) -- (167.1,527.3) (f) -- (240.4,527.3);
+\draw[line width=1.1pt] (i) -- (a) -- (f) -- (b) -- cycle;
+\draw[line width=.9pt] (i) -- (f);
+\foreach \p in {i,a,b,f} \node[dot,minimum size=1.7mm] at (\p) {};
+\node[lab] at (88,400) {$P$}; \node[lab] at (302,534.5) {$V$};
+\node[lab] at (83.6,428.2) {$2\,P_0$}; \node[lab] at (86.6,475.5) {$P_0$};
+\node[lab] at (167.5,536) {$V_0$}; \node[lab] at (240.4,536) {$2\,V_0$};
+\node[lab] at (163,422.5) {$i$}; \node[lab] at (244.7,422.7) {$a$}; \node[lab] at (162.5,482.6) {$b$}; \node[lab] at (244.8,482.6) {$f$};
+\node[lab] at (203.4,421.7) {(Isobar)}; \node[lab,anchor=west] at (243.8,451.5) {(Isochor)};
+\end{tikzpicture}

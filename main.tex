@@ -22,6 +22,7 @@
 \usepackage{enumitem}
 \usepackage{needspace}
 \usepackage{titlesec}
+\usepackage{textcase}               % capitals in section titles, leaving mathematics alone
 \usepackage{fancyhdr}
 \usepackage{perpage}
 \usepackage[hidelinks,hypertexnames=false]{hyperref} % unique anchors for \tag-ged equations
@@ -105,7 +106,7 @@
   {\normalfont\raggedright}{}{0pt}{\belowbar}
 \titlespacing*{\chapter}{0pt}{0pt}{16ex}
 % Section number on a line of its own, title in bold capitals below it.
-\titleformat{\section}[display]{\normalfont\normalsize\bfseries\raggedright}{\thesection}{0pt}{\MakeUppercase}
+\titleformat{\section}[display]{\normalfont\normalsize\bfseries\boldmath\raggedright}{\thesection}{0pt}{\MakeTextUppercase}
 \titlespacing*{\section}{0pt}{6ex plus 1.2ex minus .5ex}{2.4ex plus .3ex}
 \setcounter{secnumdepth}{1}
 \setcounter{tocdepth}{1}
@@ -114,6 +115,8 @@
 \makeatother
 % \sect{Title}: a section that carries its printed number as a label.
 \newcommand{\sect}[1]{\section{#1}\label{sec:\thesection}}
+% \tmath{PV}{PV}: mathematics in a title (kept out of the capitals), and its form in the bookmarks.
+\newcommand{\tmath}[2]{\NoCaseChange{\texorpdfstring{$#1$}{#2}}}
 % \bookpart{I}{Fundamental Concepts}: the part title page; sets the left running head.
 \newcommand{\bookpart}[2]{%
   \clearpage\thispagestyle{empty}%
@@ -152,7 +155,8 @@
   \addcontentsline{toc}{section}{\protect\numberline{}Problems}}
 % \begin{problem}{1.1} ... \end{problem}
 \newenvironment{problem}[1]
-  {\begin{list}{}{\setlength{\leftmargin}{2.8em}\setlength{\labelwidth}{2.4em}\setlength{\labelsep}{.4em}%
+  {\begin{list}{}{\ifnum\value{chapter}>9 \setlength{\leftmargin}{3.2em}\setlength{\labelwidth}{2.8em}\else
+     \setlength{\leftmargin}{2.8em}\setlength{\labelwidth}{2.4em}\fi\setlength{\labelsep}{.4em}%
      \setlength{\topsep}{1.4ex plus .4ex}\setlength{\partopsep}{0pt}\setlength{\parsep}{0pt}%
      \setlength{\listparindent}{0pt}\renewcommand{\makelabel}[1]{\hfil\textbf{##1}}}%
    \item[#1.]\phantomsection\label{prob:#1}\ignorespaces}
@@ -169,6 +173,18 @@
 \newcommand{\Hfield}{\mathscr{H}}                 % magnetic field (strength)
 \newcommand{\Bfield}{\mathscr{B}}                 % magnetic induction
 \newcommand{\exitance}{\mathscr{R}}               % radiant exitance
+% Inexact differential: an italic d with a bar through its stem, \dbar Q.
+\newcommand{\dbar}{\mathord{\mathpalette\dbarstyle{}}}
+\newcommand{\dbarstyle}[2]{\ooalign{$#1d$\cr\hidewidth\raise1.02\fontdimen5\ifx#1\scriptstyle\scriptfont\else\ifx#1\scriptscriptstyle\scriptscriptfont\else\textfont\fi\fi2\hbox{\vrule width.3em height.045em depth0pt}\kern-.01em\cr}}
+% \Rint{R}{i}{f}: an integral along the path R, with R at the lower left.
+\newcommand{\Rint}[3]{\mathop{{\vphantom{\int}}_{#1}\mkern-4mu\int_{#2}^{#3}}\nolimits}
+% Figures 6-3 and 6-4 are printed as two figures each, "FIGURE 6-3(a)" and "FIGURE 6-3(b)":
+% \figcaptionpart{6-3}{a}{text} for the caption, and \frp{6-3}{a} for a reference "6-3(a)".
+\newcommand{\figcaptionpart}[3]{\renewcommand{\thefigure}{#1(\textit{#2})}\caption{#3}\label{fig:#1#2}}
+\newcommand{\frp}[2]{\reflink{fig:#1#2}{#1}(\emph{#2})}
+% \Roint{R}: a closed integral with R at the lower left.
+\newcommand{\Roint}[1]{\mathop{{\vphantom{\int}}_{#1}\mkern-4mu\oint}\nolimits}
+\newcommand{\vectw}{\text{\usefont{T1}{qhv}{b}{it}w}} % velocity vector: bold sans serif, as in the book
 \newcommand{\degC}{\ensuremath{{}^\circ}C}
 \newcommand{\degF}{\ensuremath{{}^\circ}F}
 \newcommand{\unit}[1]{\,\mathrm{#1}}              % units in formulas

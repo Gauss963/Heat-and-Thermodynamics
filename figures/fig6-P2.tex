@@ -1,0 +1,24 @@
+% Fig. P6-2: Sargent ideal-gas cycle
+\begin{tikzpicture}[scan]
+\draw[axis] (68.8,181.6) -- (68.8,40.8);
+\draw[axis] (68.8,181.6) -- (219.7,181.6);
+\draw[curve] (83.4,67.5) .. controls (110.41,109.08) and (149.27,143.52) .. (203.4,164.5);
+\draw[curve] (83.4,117.3) .. controls (100.98,141.83) and (125.54,158.03) .. (150,164.5);
+\draw[curve] (83.4,117.3) -- (83.4,67.5);
+\draw[curve] (68.8,164.5) -- (203.4,164.5);
+\draw[-{Latex[length=2.5mm,width=2.2mm]}] (131.29,122.09) -- (133.59,124.02);
+\draw[-{Latex[length=2.5mm,width=2.2mm]}] (113.45,147.17) -- (111,145.43);
+\draw[-{Latex[length=2.5mm,width=2.2mm]}] (83.4,93.2) -- (83.4,90.2);
+\draw[-{Latex[length=2.5mm,width=2.2mm]}] (95.3,164.5) -- (98.3,164.5);
+\draw[-{Latex[length=2.5mm,width=2.2mm]}] (121.8,164.5) -- (118.8,164.5);
+\draw[-{Latex[length=2.5mm,width=2.2mm]}] (178,164.5) -- (175,164.5);
+\foreach \p in {(68.8,164.5),(150,164.5),(83.4,117.3),(83.4,67.5),(203.4,164.5)} \node[dot] at \p {};
+\node[lab] at (77,67.8) {3};
+\node[lab] at (76.8,117.8) {2};
+\node[lab] at (150,171.8) {1};
+\node[lab] at (209.9,164.3) {4};
+\node[lab] at (140.6,191.8) {Volume $V$};
+\node[lab,anchor=east] at (64.8,43.7) {Pressure $P$};
+\node[lab,rotate=-40] at (136.8,114) {Adiabatic};
+\node[lab,rotate=-36] at (118.6,140.3) {Adiabatic};
+\end{tikzpicture}

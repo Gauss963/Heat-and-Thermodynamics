@@ -1,0 +1,33 @@
+% The zilch cycle ABCDA: two isotherms, one adiabat, and one isochor (Problem 8.16).
+\begin{tikzpicture}[scan]
+\draw[axis] (95.8,535.7) -- (95.8,362.8);
+\draw[axis] (95.8,535.7) -- (299.8,535.7);
+\draw[curve] (130.20,375.00) .. controls (130.33,443.89) and (193.05,499.74) .. (262.50,500.30);
+\draw[curve] (102.80,375.50) .. controls (108.58,465.05) and (169.90,524.46) .. (260.00,525.50);
+\draw[curve] (126.80,375.50) .. controls (139.72,440.21) and (171.61,497.76) .. (235.80,529.30);
+\draw[thinline] (172.7,439.3) -- (172.7,521.5);
+\draw[curve,line width=1.7pt] (172.70,465.41) -- (172.70,501.51);
+\fill (160.29,452.91) -- (155.04,450.51) -- (158.88,447.32) -- cycle;
+\fill (199.93,514.88) -- (194.17,515.31) -- (196.00,510.66) -- cycle;
+\fill (188.55,496.52) -- (194.06,498.22) -- (190.66,501.89) -- cycle;
+\fill (172.70,493.90) -- (170.20,488.70) -- (175.20,488.70) -- cycle;
+\node[dot,minimum size=1.9mm] at (137.00,413.50) {};
+\node[dot,minimum size=1.9mm] at (172.70,465.41) {};
+\node[dot,minimum size=1.9mm] at (172.70,501.51) {};
+\node[dot,minimum size=1.9mm] at (220.56,520.97) {};
+\draw[pointer] (197.2,464.2) -- (173.6,472.8);
+\draw[pointer] (250.5,479.3) -- (251.80,499.28);
+\draw[pointer] (250.5,479.3) -- (235.40,523.19);
+\draw[pointer] (206,501.4) -- (198.40,504.52);
+\node[lab,anchor=base] at (88.8,368.0) {$P$};
+\node[lab,anchor=base] at (296.7,547.0) {$V$};
+\node[lab,anchor=base] at (144.3,415.4) {$A$};
+\node[lab,anchor=base] at (179.3,462.8) {$B$};
+\node[lab,anchor=base] at (165.6,509.6) {$C$};
+\node[lab,anchor=base] at (219.6,531.0) {$D$};
+\node[lab,anchor=base west] at (198.3,466.3) {Isochor};
+\node[lab,anchor=base] at (250.8,476.8) {Isotherms};
+\node[lab,anchor=base west] at (208.7,504.0) {Adiabat};
+\node[lab,anchor=base west] at (265.8,502.8) {$T_2 = 600\unit{K}$};
+\node[lab,anchor=base west] at (264.3,527.9) {$T_1 = 300\unit{K}$};
+\end{tikzpicture}

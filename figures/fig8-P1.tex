@@ -1,0 +1,27 @@
+% Two triangular cycles A and B on TS diagrams (Problem 8.1).
+\begin{tikzpicture}[scan]
+\draw[axis] (78.3,213.4) -- (78.3,121.8);
+\draw[axis] (78.3,213.4) -- (186.8,213.4);
+\node[lab,anchor=base] at (72.5,127.8) {$T$};
+\node[lab,anchor=base east] at (74.4,141.0) {$T_1$};
+\node[lab,anchor=base east] at (74.4,199.6) {$T_2$};
+\node[lab,anchor=base] at (184.0,223.9) {$S$};
+\draw[dashes] (78.3,139) -- (96.6,139) (78.3,197.3) -- (96.6,197.3);
+\draw[curve,line join=miter] (96.60,139.00) -- (154.50,139.00) -- (96.60,197.30) -- cycle;
+\fill (124.94,139.00) -- (119.74,141.50) -- (119.74,136.50) -- cycle;
+\fill (123.82,169.89) -- (125.71,164.44) -- (129.26,167.96) -- cycle;
+\fill (96.60,161.79) -- (99.10,166.99) -- (94.10,166.99) -- cycle;
+\node[lab,anchor=base] at (113.5,160.0) {$A$};
+\draw[axis] (213.2,213.4) -- (213.2,121.8);
+\draw[axis] (213.2,213.4) -- (321.7,213.4);
+\node[lab,anchor=base] at (207.4,127.8) {$T$};
+\node[lab,anchor=base east] at (209.3,141.0) {$T_1$};
+\node[lab,anchor=base east] at (209.3,199.6) {$T_2$};
+\node[lab,anchor=base] at (318.9,223.9) {$S$};
+\draw[dashes] (213.2,139) -- (231.6,139) (213.2,197.3) -- (231.6,197.3);
+\draw[curve,line join=miter] (231.60,139.00) -- (305.40,197.30) -- (231.60,197.30) -- cycle;
+\fill (269.64,169.05) -- (264.01,167.79) -- (267.11,163.86) -- cycle;
+\fill (260.84,197.30) -- (266.04,194.80) -- (266.04,199.80) -- cycle;
+\fill (231.60,165.87) -- (234.10,171.07) -- (229.10,171.07) -- cycle;
+\node[lab,anchor=base] at (251.6,179.5) {$B$};
+\end{tikzpicture}

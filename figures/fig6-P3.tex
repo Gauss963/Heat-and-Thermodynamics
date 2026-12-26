@@ -1,0 +1,26 @@
+% Fig. P6-3: imaginary ideal-gas cycle
+\begin{tikzpicture}[scan]
+\draw[axis] (65.8,398.4) -- (65.8,239.8);
+\draw[axis] (65.8,398.4) -- (216.7,398.4);
+\draw[dashes] (65.8,278.6) -- (95.5,278.6);
+\draw[dashes] (65.8,349.3) -- (95.5,349.3);
+\draw[dashes] (95.5,349.3) -- (95.5,398.4);
+\draw[dashes] (190.8,349.3) -- (190.8,398.4);
+\draw[curve] (95.5,278.6) .. controls (103.06,309.96) and (141.63,337.26) .. (190.8,349.3);
+\draw[curve] (95.5,349.3) -- (95.5,278.6);
+\draw[curve] (190.8,349.3) -- (95.5,349.3);
+\draw[-{Latex[length=2.5mm,width=2.2mm]}] (138.22,328.24) -- (140.8,329.78);
+\draw[-{Latex[length=2.5mm,width=2.2mm]}] (95.5,314.6) -- (95.5,311.6);
+\draw[-{Latex[length=2.5mm,width=2.2mm]}] (139.6,349.3) -- (136.6,349.3);
+\foreach \p in {(190.8,349.3),(95.5,349.3),(95.5,278.6)} \node[dot] at \p {};
+\node[lab] at (95.5,271.5) {3};
+\node[lab] at (90.6,355.2) {2};
+\node[lab] at (196.7,349.7) {1};
+\node[lab] at (58.6,278.6) {$P_3$};
+\node[lab] at (58.6,349.3) {$P_2$};
+\node[lab] at (96,406) {$V_2$};
+\node[lab] at (192,406) {$V_1$};
+\node[lab] at (143.2,417.5) {Volume $V$};
+\node[lab,anchor=east] at (61.5,242.7) {Pressure $P$};
+\node[lab,rotate=-31] at (142.2,320.6) {Adiabatic};
+\end{tikzpicture}

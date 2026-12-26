@@ -1,0 +1,16 @@
+\begin{tikzpicture}[scan]
+% the VAT-VUS square; the arrows run along the diagonals from S to T and from P to V
+\coordinate (V) at (35.2,60.2); \coordinate (T) at (132.5,60.2);
+\coordinate (S) at (35.2,158.7); \coordinate (P) at (132.5,158.7);
+\draw[line width=.9pt,line join=miter] (V) rectangle (P);
+\draw[line width=.6pt,-{Latex[length=2mm,width=1.9mm]}] (S) -- (T);
+\draw[line width=.6pt,-{Latex[length=2mm,width=1.9mm]}] (P) -- (V);
+\node[lab] at (27.8,53.4) {$V$};
+\node[lab] at (83.85,53.4) {$A$};
+\node[lab] at (139.8,53.4) {$T$};
+\node[lab] at (27.8,109.8) {$U$};
+\node[lab] at (139.5,109.8) {$G$};
+\node[lab] at (27.8,165.7) {$S$};
+\node[lab] at (83.85,165.7) {$H$};
+\node[lab] at (139.3,165.7) {$P$};
+\end{tikzpicture}

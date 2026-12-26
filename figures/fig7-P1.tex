@@ -1,0 +1,19 @@
+\begin{tikzpicture}[scan]
+% accurately drawn Carnot cycle of an ideal gas, V3/V1 = 3/2; state 3 lies on the smooth line from 2 to 4
+\draw[axis] (66.7,391.6) -- (66.7,233);
+\draw[axis] (66.7,391.6) -- (216.8,391.6);
+\path (92.80,364.40) coordinate (1) (74.70,245.80) coordinate (2) (104.89,357.20) coordinate (3) (174.40,384.20) coordinate (4);
+\draw[curve] (1) .. controls (74.52,331.15) and (76.00,282.29) .. (2);
+\draw[curve] (2) .. controls (74.89,264.02) and (77.47,288.99) .. (82.44,310.66) .. controls (87.41,332.33) and (94.77,350.71) .. (112.34,363.56) .. controls (129.91,376.41) and (157.69,383.75) .. (4);
+\draw[curve] (4) .. controls (150.97,383.57) and (110.61,382.54) .. (1);
+\node[dot,minimum size=1.7mm] at (1) {};
+\node[dot,minimum size=1.7mm] at (2) {};
+\node[dot,minimum size=1.7mm] at (3) {};
+\node[dot,minimum size=1.7mm] at (4) {};
+\node[lab] at (81.6,245.8) {2};
+\node[lab] at (110.2,352.8) {3};
+\node[lab] at (87.4,368.8) {1};
+\node[lab] at (180.8,384.2) {4};
+\node[lab,anchor=base east] at (60,237.8) {Pressure $P$};
+\node[lab] at (133.2,399.8) {Volume $V$};
+\end{tikzpicture}

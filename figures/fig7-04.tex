@@ -1,0 +1,31 @@
+\begin{tikzpicture}[scan]
+% Carnot cycle of a paramagnetic substance; the isotherms are rays from the origin
+\draw[axis] (134.4,241.2) -- (134.4,59);
+\draw[axis] (134.4,241.2) -- (298.6,241.2);
+\path (134.40,241.20) coordinate (O) (221.68,193.77) coordinate (1) (263.82,86.55) coordinate (2) (217.87,141.46) coordinate (3) (174.21,219.57) coordinate (4);
+\draw[dashes] (O) -- (3) (2) -- (280.52,66.60) (O) -- (4) (1) -- (269.50,167.78);
+\draw[curve] (2) -- (3) (4) -- (1);
+\draw[curve] (1) .. controls (243.68,164.18) and (261.55,123.55) .. (2);
+\draw[curve] (3) .. controls (209.09,169.23) and (194.79,198.66) .. (4);
+\draw[axis] (253.22,99.22) -- (250.01,103.05);
+\draw[axis] (188.51,211.79) -- (192.90,209.41);
+\draw[axis] (249.92,143.53) -- (251.75,138.88);
+\draw[axis] (203.44,177.37) -- (201.14,181.81);
+\draw[axis] (240,101) -- (240,130.6);
+\draw[axis] (203,189.4) -- (203,219.2);
+\node[dot,minimum size=1.7mm] at (1) {};
+\node[dot,minimum size=1.7mm] at (2) {};
+\node[dot,minimum size=1.7mm] at (3) {};
+\node[dot,minimum size=1.7mm] at (4) {};
+\node[lab] at (288.6,64.4) {$T_H$};
+\node[lab] at (263.6,78.2) {2};
+\node[lab] at (228.6,104.4) {$|Q_H|$};
+\node[lab] at (215.4,133.6) {3};
+\node[lab] at (277.3,166) {$T_L$};
+\node[lab] at (221.4,202.2) {1};
+\node[lab] at (174.6,228.4) {4};
+\node[lab] at (215.8,216.2) {$|Q_L|$};
+\node[lab] at (128.2,249.6) {0};
+\node[lab,anchor=base east] at (130.4,65) {Magnetic field $\Hfield$};
+\node[lab,anchor=base east] at (299,253) {Total magnetization $\Mtot$};
+\end{tikzpicture}

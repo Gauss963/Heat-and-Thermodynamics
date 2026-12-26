@@ -1,0 +1,32 @@
+\begin{tikzpicture}[scan]
+% (a) Carnot engine, (b) Carnot refrigerator between two reservoirs
+\shade[top color=black!3,bottom color=black!43] (66.6,40.2) -- (66.6,64.2) -- (82.6,80.7) -- (174.7,80.7) -- (190.7,64.2) -- (190.7,40.2) -- cycle;
+\draw (66.6,40.2) -- (66.6,64.2) -- (82.6,80.7) -- (174.7,80.7) -- (190.7,64.2) -- (190.7,40.2);
+\shade[top color=black!43,bottom color=black!3] (66.3,209.1) -- (66.3,184.9) -- (82.3,168.9) -- (174.4,168.9) -- (190.4,184.9) -- (190.4,209.1) -- cycle;
+\draw (66.3,209.1) -- (66.3,184.9) -- (82.3,168.9) -- (174.4,168.9) -- (190.4,184.9) -- (190.4,209.1);
+\shade[top color=black!3,bottom color=black!43] (211.1,40.2) -- (211.1,64.2) -- (227.1,80.7) -- (319.1,80.7) -- (334.8,64.2) -- (334.8,40.2) -- cycle;
+\draw (211.1,40.2) -- (211.1,64.2) -- (227.1,80.7) -- (319.1,80.7) -- (334.8,64.2) -- (334.8,40.2);
+\shade[top color=black!43,bottom color=black!3] (210.8,209.1) -- (210.8,184.9) -- (226.6,168.9) -- (318.4,168.9) -- (334.4,184.9) -- (334.4,209.1) -- cycle;
+\draw (210.8,209.1) -- (210.8,184.9) -- (226.6,168.9) -- (318.4,168.9) -- (334.4,184.9) -- (334.4,209.1);
+\draw (103.1,110.4) rectangle (154.4,146) (247.1,110.4) rectangle (298.2,146);
+\draw[axis] (128.4,68) -- (128.4,121);
+\draw[axis] (128.4,138.4) -- (128.4,183.2);
+\draw[axis] (144,128.2) -- (175.6,128.2);
+\draw[axis] (272.2,119.3) -- (272.2,68);
+\draw[axis] (272.2,183.1) -- (272.2,136.2);
+\draw[axis] (229.1,128.2) -- (260.4,128.2);
+\node[lab] at (128.4,54) {High-temperature reservoir};
+\node[lab] at (272.6,54) {High-temperature reservoir};
+\node[lab] at (128.4,195.8) {Low-temperature reservoir};
+\node[lab] at (272.6,195.8) {Low-temperature reservoir};
+\node[lab] at (140.8,91.4) {$|Q_H|$};
+\node[lab] at (284.8,91.4) {$|Q_H|$};
+\node[lab] at (140.8,159.3) {$|Q_L|$};
+\node[lab] at (284.8,159.3) {$|Q_L|$};
+\node[lab] at (128,128) {$R$};
+\node[lab] at (272.4,127.8) {$R$};
+\node[lab] at (183.1,128.4) {$|W|$};
+\node[lab] at (220.9,128.4) {$|W|$};
+\node[lab] at (128,219.8) {(\textit{a})};
+\node[lab] at (272.2,219.8) {(\textit{b})};
+\end{tikzpicture}

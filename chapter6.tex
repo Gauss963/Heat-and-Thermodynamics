@@ -1,0 +1,600 @@
+% Chapter 6 (book pages 140--167, source PDF 162--189)
+% Source PDF 162
+\chapter{The Second Law of Thermodynamics}\label{ch:6}
+\origpage{140}%
+
+\sect{Conversion of Work into Heat and Vice Versa}
+
+When two stones are rubbed together under water, the work done against the force of friction is transformed into internal energy tending to produce a rise of temperature of the stones. As soon as the temperature of the stones rises above that of the surrounding water, however, there is heating of the water. If the mass of water is large enough, then there will be no appreciable rise of temperature, and the water can be regarded as a heat reservoir, as discussed in Sec.~\sr{4.10}. Since the state of the stones is the same at the end of the process as at the beginning, the net result of the process is merely the conversion of mechanical work into heat. Similarly, when an electric current is maintained in a resistor immersed either in running water or in a very large mass of water, there is also a conversion of electrical work into heat, without any change in the thermodynamic coordinates of the wire. In general, work of any kind $W$ may be done on a system in contact with a reservoir, causing heat $Q$ to leave the system without altering the state of the system. The system acts merely as an intermediary. It is apparent from the first law that the work is equal to the heat, $W = Q$; in other words, the transformation of work into heat is accomplished with 100 percent efficiency. Moreover, this transformation can be continued indefinitely.
+
+To study the opposite process, namely, the conversion of heat into work, we must also have at hand a process, or series of processes, by means of which such a conversion may continue indefinitely without involving any resulting changes in the state of the system. At first thought, it might appear that the isothermal expansion of an ideal gas might be a suitable process to consider in discussing the conversion of heat into work. In this case, there is no change of internal energy, since the temperature remains constant, and, therefore,
+% Source PDF 163
+\origpage{141}%
+$Q = W$, or heat has been converted completely into work. This process, however, involves a change of state of the gas. The volume increases and the pressure decreases until atmospheric pressure is reached, at which point the process stops. Therefore, the process of isothermal expansion cannot be used indefinitely.
+
+What is needed is a \emph{series} of processes in which a system is brought back to its initial state, that is, a \emph{cycle}. Each of the processes that constitute a cycle involves either the performance of work or a flow of heat between the system and its surroundings, which consist of a heat reservoir at a higher temperature than the system (a ``high-temperature reservoir'') and a heat reservoir at a lower temperature than the system (a ``low-temperature reservoir''). For one complete cycle, let
+\begin{enumerate}[label={},leftmargin=3.2em,itemindent=-1.4em,labelwidth=0pt,labelsep=0pt]
+\item the symbol $|Q_H|$ represent the heat exchanged between the high-temperature reservoir and the system;
+\item the symbol $|Q_L|$ represent the heat exchanged between the low-temperature reservoir and the system; and
+\item the symbol $|W|$ represent the work exchanged between the system and the surroundings.
+\end{enumerate}
+All three quantities $|Q_H|$, $|Q_L|$, and $|W|$, are expressed as \emph{absolute values}, that is, \emph{positive numbers} only. In all chapters of this book, \emph{except this chapter and the next one}, the symbols $Q$ and $W$ are algebraic quantities that may take on positive or negative values. In these two chapters, we shall deal with engines and refrigerators, so we shall know at all times the direction of flow of $Q$ and $W$ and we are interested only in the absolute values of $Q$ and $W$.
+
+If $|Q_H|$ is larger than $|Q_L|$ and if $|W|$ is done by the system, then the machine that causes the system to undergo the cycle is called a \emph{heat engine}. The purpose of a heat engine is to deliver work continuously to the surroundings by performing the same cycle over and over again. The net work in the cycle is the output, and the heat absorbed from the high-temperature reservoir by the system is the input. The \emph{thermal efficiency} of the engine, symbolized by $\eta$ (Greek letter eta), is defined as
+\[
+\text{Thermal efficiency} = \frac{\text{work output}}{\text{heat input}},
+\]
+\wordeqn{or}{6.1}{\eta = \frac{|W|}{|Q_H|},}
+where $|W|$ and $|Q_H|$ are meaasured in joules. Applying the first law to one complete cycle, remembering that there is no change of internal energy, we get
+\[
+|Q_H| - |Q_L| = |W|,
+\]
+\wordeq{and, therefore,}{\eta = \frac{|Q_H| - |Q_L|}{|Q_H|},}
+% Source PDF 164
+\wordeqn{\origpage{142}or}{6.2}{\boxed{\;\eta = 1 - \frac{|Q_L|}{|Q_H|}.\;}}
+
+It is seen from this equation that $\eta$ will be unity (efficiency 100 percent) if $Q_L$ is zero. In other words, if an engine could be built to operate in a cycle in which there is no outflow of heat from the working substance to the low-temperature reservoir, then there would be 100 percent conversion of heat from the high-temperature reservoir into work. But, as we shall see in Sec.~\sr{6.6}, there must always be an outflow of heat from an engine, so the efficiency of a heat engine is always less than 100 percent.
+
+The transformation of heat into work is usually accomplished, in practice, by two general types of heat engine: the \emph{internal-combustion engine}, such as the gasoline engine and the diesel engine; and the \emph{external-combustion engine}, such as the steam engine and the Stirling engine. In both types of heat engine, a gas or a mixture of gases is contained in the space between a cylinder, closed at one end, and a piston. The gas in the confined space is the system, which undergoes a cycle, thereby causing a reciprocating piston to impart a motion of rotation to a shaft, which acts against an opposing force. It is necessary, in all engines, that the gas in the confined space, at some time in the cycle, be raised to a high temperature and a high pressure, the pressure providing the force that performs external work. In the gasoline and diesel engines, the rapid burning of the fuel and oxygen from the air takes place in the confined space called the \emph{combustion chamber}, thereby raising the temperature and pressure of the system. In the steam and Stirling engines, the increase in temperature and pressure of the gas is accomplished by high-temperature surroundings that transfer heat to the system inside the chamber.
+
+\sect{The Gasoline Engine}
+
+In the gasoline engine, the cycle involves the performance of six processes, four of which require vertical motion of the piston and are called \emph{strokes}:
+\begin{enumerate}
+\item \emph{Intake stroke.}\quad The system is a mixture of gasoline vapor and air, which moves into the cylinder due to suction as the receding piston enlarges the accessible volume. The outside pressure is greater than the pressure in the cylinder, so the mixture is pushed into the combustion chamber.
+\item \emph{Compression stroke.}\quad The mixture of gasoline vapor and air is compressed until its pressure and temperature rise considerably. This is accomplished by the advancing piston, which decreases the volume of the combustion chamber.
+\item \emph{Combustion.}\quad Burning of the hot mixture occurs very rapidly after ignition by an electric spark. The resulting combustion products attain a very high pressure and temperature, but the volume remains unchanged during this
+% Source PDF 165
+\origpage{143}%
+very short time interval. The piston remains essentially motionless during this very rapid process.
+\item \emph{Power stroke.}\quad The hot combustion products expand and push the piston away, thus increasing the volume and decreasing the pressure and temperature. The system, acting through the piston, performs work on the surroundings (crankshaft, transmission, etc.).
+\item \emph{Exhaust.}\quad The combustion products at the end of the power stroke are still at a higher pressure and temperature than the surroundings. An exhaust valve allows some gas to escape until the pressure drops almost to atmospheric pressure. The piston remains essentially motionless during this process.
+\item \emph{Exhaust stroke.}\quad The piston pushes almost all the remaining combustion products out of the cylinder by exerting a pressure significantly larger than atmospheric pressure.
+\end{enumerate}
+
+In the above processes, there are several phenomena that render an exact mathematical analysis quite difficult. Among these are friction, turbulence, loss of heat by conduction, and the chemical reaction between gasoline vapor and oxygen. A drastic but useful simplification is provided by neglecting these troublesome effects. When this is done, we have an idealized gasoline engine that performs a cycle known as an \emph{Otto cycle}. The cycle is named after the German engineer Nikolaus Otto for his invention in 1876, but the idea for a four-stroke engine came from the Frenchman Alphonse Beau de Rochas in 1862.
+
+The behavior of a gasoline engine can be approximated by assuming a set of ideal conditions as follows: (1) the working substance is at all times air, which behaves like an ideal gas with constant heat capacities; (2) all processes are quasi-static; (3) there is no friction or turbulence; (4) there is no loss of heat through the walls of the combustion chamber; and (5) the processes are reversible. These assumptions then lead to the idealized air-standard Otto cycle, which is composed of six simple processes of an ideal gas; these processes are plotted on a $PV$ diagram in Fig.~\fr{6-1} and described below.
+\begin{figure}[tp]
+  \begin{minipage}[b]{.6\linewidth}\input{figures/fig6-01}\end{minipage}\hfill
+  \begin{minipage}[b]{.37\linewidth}
+    \figcaption{6-1}{Idealized Otto cycle for gasoline engines shown on a $PV$ diagram.}
+  \end{minipage}
+\end{figure}
+
+Process $5 \to 1$ represents a quasi-static intake stroke, isobaric at atmospheric pressure. The volume of the combustion chamber varies from zero to $V_1$ as the number of moles varies from zero to $n$, according to the equation
+\[
+P_0V = nRT_1,
+\]
+where $P_0$ is atmospheric pressure and $T_1$ is the temperature of the outside air.
+
+Process $1 \to 2$ represents a quasi-static, adiabatic compression stroke. There is no friction, and no loss of heat through the cylinder wall. The temperature rises from the ambient $T_1$ to $T_2$, according to the equation
+\[
+T_1V_1^{\gamma-1} = T_2V_2^{\gamma-1},
+\]
+% Source PDF 166
+\origpage{144}%
+where $V_1$ is the larger volume when the piston is at the bottom of the compression stroke and $V_2$ the smaller volume when the piston is at the top. The ratio of heat capacities is assumed to be constant.
+
+Process $2 \to 3$ represents a quasi-static isochoric increase of temperature and pressure of $n$ moles of air, imagined to be brought about by an absorption of heat $|Q_H|$ from a \emph{series} of external high-temperature reservoirs whose temperatures range from $T_2$ to $T_3$. If there were only one reservoir at the temperature $T_3$, then the flow of heat would not be quasi-static, because there would be a substantial difference in temperature between the system and the single reservoir at $T_3$. This process is meant to approximate the effect of the combustion in a gasoline engine when the piston is essentially motionless at the top of the stroke.
+
+Process $3 \to 4$ represents a quasi-static adiabatic power stroke, involving a drop in temperature from $T_3$ to $T_4$, according to the equation
+\[
+T_3V_2^{\gamma-1} = T_4V_1^{\gamma-1},
+\]
+where $V_1$ is larger than $V_2$. This process represents the power stroke.
+
+Process $4 \to 1$ represents a quasi-static isochoric drop in temperature and pressure of $n$ moles of air, brought about by a rejection of heat $|Q_L|$ to a \emph{series} of low-temperature external reservoirs ranging in temperature from $T_4$ to $T_1$, where $T_1$ is the temperature of the outside air. This process is meant to approximate the drop to atmospheric pressure upon opening the exhaust valve, but, in reality, the temperature does not actually drop to the temperature of the outside air as it leaves the exhaust port.
+
+Process $1 \to 5$ represents a quasi-static exhaust stroke, isobaric at atmospheric pressure. The volume varies from $V_1$ to zero as the number of moles of exhaust gas varies from $n$ to zero, the temperature remaining constant at the value $T_1$.
+
+% Source PDF 167
+\origpage{145}%
+The two isobaric processes $5 \to 1$ and $1 \to 5$ obviously cancel each other and need not be considered further. Of the four remaining processes, only two involve a flow of heat. There is an absorption of $|Q_H|$ units of heat at high temperatures from $2 \to 3$, and a rejection of $|Q_L|$ units of heat at lower temperatures from $4 \to 1$, as indicated in Fig.~\fr{6-1}.
+
+Assuming $C_V$ to be constant along the line $2 \to 3$, we find for heat entering the system,
+\[
+|Q_H| = \int_{T_2}^{T_3} C_V\,dT = C_V(T_3 - T_2).
+\]
+Similarly, for process $4 \to 1$, we find for heat leaving the system,
+\[
+|Q_L| = -\int_{T_4}^{T_1} C_V\,dT = C_V(T_4 - T_1).
+\]
+The thermal efficiency is, therefore,
+\begin{equation}
+\eta = 1 - \frac{|Q_L|}{|Q_H|} = 1 - \frac{T_4 - T_1}{T_3 - T_2}.
+\eqn{6.3}
+\end{equation}
+The two adiabatic processes during the compression stroke and power stroke are given by
+\[
+T_1V_1^{\gamma-1} = T_2V_2^{\gamma-1},
+\]
+\wordeq{and}{T_4V_1^{\gamma-1} = T_3V_2^{\gamma-1},}
+which yield, after division,
+\begin{equation}
+\frac{T_1}{T_4} = \frac{T_2}{T_3}.
+\eqn{6.4}
+\end{equation}
+Change signs and add unity to obtain
+\[
+\frac{T_4 - T_1}{T_4} = \frac{T_3 - T_2}{T_3},
+\]
+\wordeq{or}{\frac{T_4 - T_1}{T_3 - T_2} = \frac{T_4}{T_3}.}
+Combine this result with Eq.~\er{6.4} and Eq.~\er{6.3} to obtain the thermal efficiency $\eta$ of an idealized gasoline engine,
+\begin{equation}
+\eta = 1 - \frac{T_1}{T_2},
+\eqn{6.5}
+\end{equation}
+where $T_1$ and $T_2$ are the temperatures at the beginning and end of the compression stroke. This is the most important expression in connection with the gasoline engine. It shows that the thermal efficiency of a gasoline engine working in the Otto cycle depends on the temperature before and after compression. In a gasoline engine with temperatures $T_1 = 300\unit{K}$ and $T_2 = 580\unit{K}$, the efficiency is 48 percent.
+
+% Source PDF 168
+\origpage{146}%
+This is the optimum efficiency for a gasoline engine operating in an idealized quasi-static Otto cycle for the temperatures cited. All the troublesome effects present in an actual gasoline engine, such as friction, turbulence, and heat conduction through the engine walls, are such that they make the efficiency much lower than that of the idealized Otto cycle. The actual operating thermal efficiency of a gasoline engine is in the range of 20--30 percent.
+
+\sect{The Diesel Engine}
+
+In the diesel engine, only air is admitted on the intake stroke. The air is compressed adiabatically until the temperature is high enough to ignite oil that is sprayed into the cylinder after the compression. The rate of supply of oil is adjusted so that combustion takes place approximately isobarically, the piston moving out during combustion. The rest of the cycle, namely, power stroke, exhaust, and exhaust stroke, is exactly the same as in the gasoline engine. The usual troublesome effects take place in the diesel engine as in the gasoline engine. Eliminating these effects by making the same assumptions as before, we are left with an idealized diesel engine that performs a cycle known as the air-standard \emph{Diesel cycle}, named after Rudolf Diesel who constructed the first successful diesel engine using liquid fuel in 1897. If the line $2 \to 3$ in Fig.~\fr{6-1} is imagined horizontal instead of vertical, the resulting cycle is shown in Fig.~\fr{6-2}.
+\begin{figure}[tp]
+  \begin{minipage}[b]{.6\linewidth}\input{figures/fig6-02}\end{minipage}\hfill
+  \begin{minipage}[b]{.37\linewidth}
+    \figcaption{6-2}{Idealized Diesel cycle for oil-fired engines shown on a $PV$ diagram.}
+  \end{minipage}
+\end{figure}
+
+The line $2 \to 3$ in Fig.~\fr{6-2} represents the quasi-static isobaric absorption of heat from a \emph{series} of external reservoirs ranging in temperature from $T_2$ to $T_3$. This process is meant to approximate the isobaric burning of the oil. All the other curves have the same meaning as in the case of the air-standard Otto cycle.
+
+Assuming $C_P$ to be constant along the line $2 \to 3$, we get
+\[
+|Q_H| = \int_{T_2}^{T_3} C_P\,dT = C_P(T_3 - T_2),
+\]
+and, as in the case of the Otto cycle,
+\[
+|Q_L| = C_V(T_4 - T_1).
+\]
+Therefore, the thermal efficiency of an idealized diesel engine is given by
+\[
+\eta = 1 - \frac{1}{\gamma}\,\frac{(T_4 - T_1)}{(T_3 - T_2)}.
+\]
+Notice that, unlike the thermal efficiency of the Otto cycle expressed in Eq.~\textup{(\reflink{eq:6.3}{6-3})}, the efficiency of the Diesel cycle depends upon $\gamma$, the ratio of heat capacities. This expression may be transformed into
+% Source PDF 169
+\origpage{147}%
+\begin{equation}
+\eta = 1 - \frac{1}{\gamma}\,\frac{(r_E^{\gamma} - 1)}{(r_E - 1)} \cdot \frac{T_1}{T_2},
+\eqn{6.6}
+\end{equation}
+where the \emph{expansion ratio} $r_E$ (also called the ``cutoff ratio'' in engineering) is given by\ednote{As printed. Equation (6.6) is correct only for the cutoff ratio $r_E = V_3/V_2$; with $r_E = V_1/V_3$ the efficiency is that of Prob.~\probr{6.2}, where the two definitions are interchanged. The numerical example below thus holds for $V_3/V_2 = 5$; for $V_1/V_3 = 5$ the efficiency would be 57 percent. Since $T_1/T_2 = (1/r_C)^{\gamma-1}$, the efficiency does depend on $r_C$, through the temperatures.}
+\[
+r_E = \frac{V_1}{V_3}
+\]
+and $T_1$ and $T_2$ are the temperatures at the beginning and end of the compression stroke, respectively. Interestingly, the efficiency of the Diesel cycle expressed in Eq.~\er{6.6} does not depend on the \emph{compression ratio} $r_C$ given by
+\[
+r_C = \frac{V_1}{V_2}.
+\]
+
+Taking, for example, $r_E = 5$, $\gamma = 1.4$, $T_1 = 300\unit{K}$, and $T_2 = 990\unit{K}$, we obtain
+\begin{align*}
+\eta &= 1 - \frac{(5^{1.4} - 1)}{(1.4)(5 - 1)} \cdot \frac{300\unit{K}}{990\unit{K}}\\
+&= 54\text{ percent}.
+\end{align*}
+The thermal efficiencies of actual diesel engines are, of course, lower, for the reasons mentioned in connection with the gasoline engine, typically being in the range of 30--35 percent.
+
+In the diesel engine just considered, four strokes of the piston are needed for the completion of a cycle, and only one of the four is a power stroke. Since only air is compressed in the diesel engine, it is possible to eliminate the exhaust and intake strokes and thus complete the cycle in two strokes. In the two-stroke-cycle diesel engine, every other stroke is a power stroke, and
+% Source PDF 170
+\origpage{148}%
+thus the power is doubled. The principle is very simple: At the conclusion of the power stroke, when the cylinder is full of combustion products, the valve opens, exhaust takes place until the combustion products are at atmospheric pressure, and, then, instead of using the piston itself to exhaust the remaining gases, fresh air is blown into the cylinder, replacing the combustion products. A blower, operated by the engine itself, is used for this purpose, and thus it accomplishes in one simple operation what formerly required two separate piston strokes.
+
+\sect{The Steam Engine}
+
+The steam engine is historically quite important, because it was the first engine driven by heat, rather than animals, water, or wind. The initial function of the steam engine was to pump water out of mines in England. The first practical and safe steam engine, a reciprocating piston--cylinder device, was invented by Thomas Newcomen in 1712 and had the greatest impact in bringing about the Industrial Revolution. James Watt greatly improved the steam engine in 1764, and William Rankine was the first to describe the thermodynamic cycle for adiabatic steam engines in 1859. Currently, steam engines are used in electric power plants, and in nuclear-powered aircraft carriers and submarines.
+
+A schematic diagram of an elementary steam engine is shown in Fig.~\frp{6-3}{a}. The operation of such an engine can be understood by following the pressure and volume changes of a small constant mass of water as it is conveyed from the condenser, through the boiler, into the expansion chamber, and back to the condenser. The water in the condenser is at a pressure less than atmospheric and at a temperature less than the normal boiling point. By means of a pump, it is introduced into the boiler, which is at a much higher pressure and temperature. In the boiler, the water is first heated to its boiling point and then vaporized, both processes taking place approximately at constant high pressure. The steam is then raised to a temperature greater than the normal boiling point at the same pressure. It is then allowed to flow into a cylinder, where it expands approximately adiabatically against a piston or a set of turbine blades, until its pressure and temperature drop to that of the condenser. In the condenser, finally, the steam condenses into the water at the same temperature and pressure as at the beginning, and the cycle is complete.
+
+In the actual operation of the steam engine, there are several processes that render an exact analysis difficult: turbulence caused by the pressure difference required to cause the flow of the steam from one part of the apparatus to another, friction, conduction of heat through the walls during expansion of the steam, and heat transfers due to a finite temperature difference between the furnace and the boiler.
+
+A first approximation to the discussion of the steam engine may be made by introducing some simplifying assumptions which, although in no way realizable in practice, provide at least an upper limit to the efficiency of such a
+% Source PDF 171
+\origpage{149}%
+\begin{figure}[tp]
+  \begin{minipage}[b]{.6\linewidth}\input{figures/fig6-03a}\end{minipage}\hfill
+  \begin{minipage}[b]{.37\linewidth}
+    \figcaptionpart{6-3}{a}{Schematic diagram of a simple steam engine.}\label{fig:6-3}
+  \end{minipage}
+\end{figure}%
+\begin{figure}[tp]
+  \begin{minipage}[b]{.6\linewidth}\input{figures/fig6-03b}\end{minipage}\hfill
+  \begin{minipage}[b]{.37\linewidth}
+    \figcaptionpart{6-3}{b}{$PV$ diagram of the Rankine cycle for a steam engine. Process $1 \to 2$ is not an isochoric compression of steam, but an adiabatic compression of water, which yields a nearly vertical line. Process $3 \to 4$ is an adiabatic expansion of steam. For more detail, see Fig.~\fr{7-2}.}
+  \end{minipage}
+\end{figure}%
+% Source PDF 172
+\origpage{150}%
+plant and which define an idealized cycle, called the \emph{Rankine cycle}, in terms of which the actual behavior of a steam plant may be discussed.
+
+In the Rankine cycle, all processes are assumed to be well behaved; complications that arise from turbulence, friction, and heat losses are thus eliminated. Starting at point 1 in Fig.~\frp{6-3}{b}, we have liquid water at the temperature and pressure of the condenser. The Rankine cycle consists of the following four processes:
+\begin{enumerate}[leftmargin=4.6em,labelwidth=2.6em,labelsep=.4em,align=left]
+\item[$1 \to 2$] Adiabatic compression of water to the pressure of the boiler (only very small changes of temperature and volume of the liquid take place during this process).
+\item[$2 \to 3$] Isobaric heating of water to the boiling point, vaporization of water into saturated steam, and superheating of steam to a temperature $T_H$ higher than the boiling point.
+\item[$3 \to 4$] Adiabatic expansion of superheated steam into wet steam.
+\item[$4 \to 1$] Isobaric, isothermal condensation of steam into saturated water at the temperature $T_L$.
+\end{enumerate}
+
+During the process $2 \to 3$, heat $|Q_H|$ enters the system from a hot reservoir; whereas during the condensation process $4 \to 1$, heat $|Q_L|$ is rejected by the system to the atmosphere, a reservoir at $T_L$. This condensation process \emph{must} exist in order to bring the system back to its initial state 1. Since heat is always rejected during the condensation of water, $|Q_L|$ cannot be made equal to zero, and, therefore, the input $|Q_H|$ cannot be converted completely into work. So the efficiency of the idealized steam engine is always less than 100 percent. The efficiency of historic steam locomotives was quite low, which led to the development of diesel--electric locomotives. However, the actual operating thermal efficiency of a steam power plant is in the range 30--40 percent.
+
+\sect{The Stirling Engine}
+
+In 1816, due to explosions of steam engines and loss of life, a minister of the Church of Scotland, named Robert Stirling, designed and patented a hot-air engine that could convert some of the energy liberated by a burning fuel into work. The Stirling engine remained useful and popular for many years in applications needing only a few horsepower, but, with the development of small internal-combustion engines, fell into disuse.
+
+The steps in the operation of an idealized Stirling engine are shown schematically in Fig.~\frp{6-4}{a}. Two pistons, an expansion piston on the left and a compression piston on the right, are connected to the same shaft. As the shaft rotates, these pistons move out of phase, with the aid of suitable connecting linkages. The space between the two pistons is filled with a fixed amount of gas, usually hydrogen or helium, which is recycled from one cylinder to the other. The left-hand portion of the space is kept in contact with a
+% Source PDF 173
+\origpage{151}%
+\begin{figure}[tp]
+  \centering\input{figures/fig6-04a}
+  \figcaptionpart{6-4}{a}{Schematic diagram of the steps in the operation of an idealized Stirling engine. The numbers under each diagram refer to the processes shown in Fig.~\frp{6-4}{b}.}\label{fig:6-4}
+\end{figure}%
+\begin{figure}[tp]
+  \begin{minipage}[b]{.53\linewidth}\input{figures/fig6-04b}\end{minipage}\hfill
+  \begin{minipage}[b]{.42\linewidth}
+    \figcaptionpart{6-4}{b}{$PV$ diagram for a Stirling engine showing the heats exchanged between the system and the surroundings during the isothermal processes. During the isochoric processes, there are heats exchanged between the internal regenerator and the system, but these are not shown.}
+  \end{minipage}
+\end{figure}%
+high-temperature reservoir (burning fuel), while the right-hand portion is in contact with a low-temperature reservoir (atmosphere). Between the two cylinders is a device $R$, called a \emph{regenerator}, consisting of a packing of fine wire screens to form a kind of metal sponge. The regenerator serves as an internal reservoir, which exchanges heat with the gas as it passes back and forth through the regenerator.
+
+The \emph{Stirling cycle} consists of four processes involving pressure and volume changes, plotted (as though ideal conditions existed) on the $PV$ diagram of Fig.~\frp{6-4}{b}. During process $1 \to 2$, the left piston remains at the top of the
+% Source PDF 174
+\origpage{152}%
+cylinder. Meanwhile, the right piston moves halfway up its cylinder, compressing low-temperature gas that is in contact with the low-temperature reservoir and, therefore, causing heat $|Q_L|$ to leave. This is an approximately isothermal compression and is depicted as a rigorously isothermal process at the temperature $T_L$.
+
+For process $2 \to 3$, the left piston moves down and the right piston up, so that there is no change in volume occupied by the gas. However, gas is forced through the regenerator from the low-temperature side to the high-temperature side and enters the left-hand side at the higher temperature $T_H$. To raise the temperature of the gas, the regenerator supplies heat $|Q_R|$ to the gas. Note that the process $2 \to 3$ in Fig.~\frp{6-4}{b} is at constant volume.
+
+In process $3 \to 4$, the right piston remains stationary. The left piston continues moving down while in contact with the high-temperature reservoir, which causes the gas to expand approximately isothermally. Additional heat $|Q_H|$ is absorbed from the outside at the temperature $T_H$.
+
+During process $4 \to 1$, both pistons move in opposite directions, thereby forcing gas through the regenerator from the high-temperature to the low-temperature side and giving up approximately the same amount of heat $|Q_R|$ to the regenerator that is absorbed in the process $2 \to 3$, so the regenerator heats cancel each other during one cycle. This process takes place at practically constant volume.
+
+The net result of the Stirling cycle is the absorption of heat $|Q_H|$ at the high temperature $T_H$, the rejection of heat $|Q_L|$ at the low temperature $T_L$, and the delivery of work $|W| = |Q_H| - |Q_L|$ to the surroundings, with no net heat transfer resulting from the two constant-volume processes. It must be emphasized that Fig.~\frp{6-4}{b} is based on the assumptions that the gas is ideal, no leakage of gas takes place, no heat is lost or gained through cylinder walls, no heat is conducted from the regenerator to the surroundings, and there is no friction. Even if these idealizations could be realized, in practice, there would still be some heat $|Q_L|$ rejected at the lower temperature, and, therefore, all the input $|Q_H|$ could not be converted into work, rendering the efficiency less than 100 percent. The actual operating thermal efficiency of Stirling engines is in the range of 35--45 percent.
+
+The Stirling engine has some unique advantages compared with other heat engines. The engine can use any heat source, from heating due to radioactivity to combustion of biomass waste products. Using open-air combustion, the engine does not produce toxic exhaust. Furthermore, it operates quietly. The Stirling engine can be used in automobiles, but internal-combustion engines are already quite good for this application. An interesting application is an implantable Stirling engine for artificial heart power, which is being developed at the Joint Center for Graduate Study, University of Washington.
+
+A modification to the Stirling engine, called a \emph{Ringbom} Stirling engine after its inventor Ossian Ringbom, uses only one reciprocating piston instead of two pistons. The regenerator or \emph{displacer} oscillates between the closed end of the cylinder and the piston. As a result, the Ringbom Stirling engine is strikingly simpler than all the Stirling engines that had preceded it.
+
+% Source PDF 175
+\sect{Heat Engine; Kelvin-Planck Statement of the Second Law}
+\origpage{153}%
+
+In the preceding sections, four different heat engines have been briefly described. There are, of course, more types of heat engines and a tremendous number of structural details, methods of increasing thermal efficiency, mathematical analyses, etc., which constitute the subject matter of engineering thermodynamics. Thermodynamics owes its origin to the project of converting heat into work and of developing the theory of operation of machines for this purpose. Therefore, it is fitting that one of the fundamental laws of thermodynamics is based upon the operation of heat engines. Reduced to its simplest terms, the important characteristics of heat-engine cycles may be summed up as follows:
+\begin{enumerate}
+\item There is some process or series of processes during which there is an absorption of heat from an external reservoir at a higher temperature.
+\item There is some process or series of processes during which heat is rejected to an external reservoir at a lower temperature.
+\end{enumerate}
+
+This is represented schematically in Fig.~\fr{6-5}. It is a fact of experience that no heat-engine has ever been developed that converts the heat extracted from a reservoir at a higher temperature into work \emph{without} rejecting some heat to a reservoir at a lower temperature. This negative statement, which is the result of everyday experience, constitutes the \emph{second law of thermodynamics} and has been formulated in several ways. The original statement of William Thomson (Kelvin) is, ``It is impossible by means of inanimate material agency to derive mechanical effect from any portion of matter by cooling it below the temperature of the coldest of the surrounding objects.'' In the words of Max Planck, originator of quantum mechanics, ``It is impossible to construct an engine which, working in a complete cycle, will produce no effect other than the raising of a weight and the cooling of a heat reservoir.'' We may combine these statements into one equivalent statement, to which we shall refer hereafter as the \emph{Kelvin-Planck statement of the second law}, thus:
+\begin{quote}
+\emph{It is impossible to construct an engine that, operating in a cycle, will produce no effect other than the extraction of heat from a reservoir and the performance of an equivalent amount of work.}
+\end{quote}
+
+If the second law were not true, it would be possible to propel a ship across the ocean by extracting heat from the ocean or to run a power plant by extracting heat from the surrounding air. Notice that neither of these ``impossibilities'' violates the first law of thermodynamics. After all, both the ocean and the surrounding air contain an enormous store of internal energy, part of which you might hope could be extracted in the form of a flow of heat. There is nothing in the first law to preclude the possibility of converting this heat
+% Source PDF 176
+\origpage{154}%
+\begin{figure}[tp]
+  \begin{minipage}[b]{.42\linewidth}\input{figures/fig6-05}\end{minipage}\hfill
+  \begin{minipage}[b]{.53\linewidth}
+    \figcaption{6-5}{Schematic representation of the generalized heat engine.}
+  \end{minipage}
+\end{figure}%
+completely into work. The second law, therefore, is not a deduction from the first law, but stands by itself as a separate law of nature, referring to an aspect of nature different from that described by the first law. The first law denies the possibility of creating or destroying energy; the second law denies the possibility of utilizing energy in a particular way. The continuous operation of a machine that creates its own energy and thus violates the first law is called a \emph{perpetual motion machine of the first kind.} The operation of a machine that utilizes the internal energy of only one heat reservoir, thus violating the second law, is called a \emph{perpetual motion machine of the second kind.}
+
+\sect{Refrigerator; Clausius' Statement of the Second Law}
+
+We have seen that a heat engine is a machine that takes a working substance through a cycle in such a sequence of processes that some heat is absorbed by the system from a high-temperature heat reservoir, a smaller amount of heat is rejected to a low-temperature heat reservoir, and a net amount of work is done by the system on the surroundings. If we imagine a cycle performed in a sequence of processes opposite to that of an engine, then some heat is absorbed by the system from a heat reservoir at a low temperature, a \emph{larger} amount of heat is rejected to a heat reservoir at a high temperature, and a net amount of work is done \emph{on} the system by the surroundings. A machine that performs a cycle in this direction is called a \emph{refrigerator}, and the working substance (system) is called a \emph{refrigerant.} Refrigerators used for climate control are the air-conditioner and the heat pump. Figure~\fr{6-6} represents a schematic diagram of a refrigerator.
+
+Let the following notation (all positive quantities) refer to one complete cycle:
+% Source PDF 177
+\begin{enumerate}[leftmargin=4.4em,labelwidth=2.4em,labelsep=.4em,align=left]
+\item[$|Q_H|$] \origpage{155}represents the amount of heat rejected by the refrigerant to the high-temperature reservoir;
+\item[$|Q_L|$] represents the amount of heat absorbed by the refrigerant from the low-temperature reservoir; and
+\item[$|W|$] represents the net work done on the refrigerant by the surroundings.
+\end{enumerate}
+Since the refrigerant undergoes a cycle, there is no change in internal energy, and the first law becomes\ednote{As printed. For the absolute values of a refrigerator, the first equation should read $|Q_L| - |Q_H| = -|W|$; the second one is correct.}
+\[
+|Q_L| - |Q_H| = |W|,
+\]
+\wordeq{or}{|Q_H| = |Q_L| + |W|.}
+That is, the heat rejected to the high-temperature reservoir is larger than the heat extracted from the low-temperature reservoir by the amount of work done on the refrigerant.
+
+The purpose of a refrigerator is to extract as much heat $|Q_L|$ as possible from the low-temperature reservoir with the expenditure of as little work $|W|$ as possible. Work is always necessary to transfer heat from a lower-temperature reservoir to a higher-temperature reservoir, because it is a fact of nature that heat does \emph{not} flow spontaneously from a lower-temperature reservoir to a higher-temperature reservoir. This negative statement leads us to the \emph{Clausius statement of the second law}:
+\begin{quote}
+\emph{It is impossible to construct a refrigerator that, operating in a cycle, will produce no effect other than the transfer of heat from a lower-temperature reservoir to a higher-temperature reservoir.}
+\end{quote}
+
+At first sight, the Kelvin-Planck and the Clausius statements appear to be quite unconnected, but we shall see immediately that they are in all respects equivalent.
+\begin{figure}[tp]
+  \begin{minipage}[b]{.42\linewidth}\input{figures/fig6-06}\end{minipage}\hfill
+  \begin{minipage}[b]{.53\linewidth}
+    \figcaption{6-6}{Schematic representation of the generalized refrigerator.}
+  \end{minipage}
+\end{figure}
+
+% Source PDF 178
+\sect{Equivalence of the Kelvin-Planck and Clausius Statements}
+\origpage{156}%
+
+Let us adopt the following notation:
+\begin{align*}
+K &= \text{truth of the Kelvin-Planck statement;}\\
+-K &= \text{falsity of the Kelvin-Planck statement;}\\
+C &= \text{truth of the Clausius statement;}\\
+-C &= \text{falsity of the Clausius statement.}
+\end{align*}
+Two propositions or statements are said to be equivalent when the truth of one implies the truth of the second, and the truth of the second implies the truth of the first. Using the symbol $\supset$ to mean ``implies'' and the symbol $\equiv$ to denote ``equivalence,'' we wish to prove that
+\[
+K \equiv C,
+\]
+when true statements imply each other, namely
+\[
+K \supset C \qquad\text{and}\qquad C \supset K.
+\]
+Alternatively, equivalence can be proven when false statements imply each other, namely,
+\[
+-K \supset -C \qquad\text{and}\qquad {-}C \supset -K.
+\]
+Thus, in order to demonstrate the equivalence of $K$ and $C$, we use the latter strategy that the falsity of one statement implies the falsity of the second, and vice versa.
+\begin{enumerate}
+\item To prove that $-C \supset -K$, consider a refrigerator, shown in the left side of Fig.~\fr{6-7}, that requires \emph{no work} to transfer $|Q_L|$ units of heat from a low-temperature reservoir to a high-temperature reservoir and that, therefore, violates the Clausius statement. Suppose that a heat engine (on the right) also operates between the same two reservoirs in such a way that the same heat $|Q_L|$ is delivered to the low-temperature reservoir. The engine, of course, does not violate any law, but the refrigerator and engine \emph{together} constitute a self-contained machine that takes heat $|Q_H| - |Q_L|$ from the high-temperature reservoir and converts \emph{all} this heat into work without producing any change in the low-temperature reservoir. Therefore, the refrigerator and engine together constitute a violation of the Kelvin-Planck statement.
+\item To prove that $-K \supset -C$, consider an engine, shown on the left side of Fig.~\fr{6-8}, that rejects \emph{no heat} to the low-temperature reservoir and that, therefore, violates the Kelvin-Planck statement. Suppose that a refrigerator (on the right) also operates between the same two reservoirs and uses up all the work performed by the engine. The refrigerator violates no law, but the engine and refrigerator \emph{together} constitute a self-contained machine that
+% Source PDF 179
+\origpage{157}%
+\begin{figure}[tp]
+  \centering\input{figures/fig6-07}
+  \figcaption{6-7}{Proof that $-C \supset -K$. The refrigerator on the left is a violation of $C$; the refrigerator and the heat engine acting together violate $K$.}
+\end{figure}%
+\begin{figure}[tp]
+  \centering\input{figures/fig6-08}
+  \figcaption{6-8}{Proof that $-K \supset -C$. The heat engine on the left is a violation of $K$; the heat engine and refrigerator acting together violate $C$.}
+\end{figure}%
+transfers heat $|Q_L|$ from the low-temperature reservoir to the high-temperature reservoir without producing any changes elsewhere. Therefore, the engine and refrigerator together constitute a violation of the Clausius statement.
+\end{enumerate}
+
+% Source PDF 180
+\origpage{158}%
+Therefore, we arrive at the conclusion that both statements of the second law are equivalent. It is a matter of choice which one is used in a particular argument.
+
+\sect{Reversibility and Irreversibility}
+
+In thermodynamics, work is a macroscopic concept. The performance of work may always be described in terms of the raising or lowering of an object or the winding or unwinding of a spring, that is, by the operation of a machine that serves to increase or decrease the potential energy of a mechanical system. Imagine, for the sake of simplicity, a suspended object coupled, by means of suitable pulleys, to a system so that any work done by or on the system can be described in terms of the raising or lowering of the object. Imagine, further, a series of reservoirs which may be put in contact with the system and in terms of which any flow of heat to or from the system may be described. We shall refer to the suspended object and the series of reservoirs as the \emph{local surroundings} of the system. The local surroundings are, therefore, those parts of the surroundings which interact \emph{directly} with the system. Other machines and reservoirs which are accessible and which \emph{might} interact with the system constitute the \emph{auxiliary surroundings} of the system or, for want of a better expression, the \emph{rest of the universe}. The word ``universe'' is used here in a very restricted technical sense, with no cosmic or celestial implications. The universe merely means a finite portion of the world consisting of the system and those surroundings which may interact with the system.
+
+Now, suppose that a process occurs in which: (1) the system proceeds from an initial state $i$ to a final state $f$; (2) the suspended object is lowered to an extent that $W$ units of work are performed on the system; and (3) a transfer of heat $|Q|$ takes place from the system to the series of reservoirs. If, at the conclusion of this process, the system may be restored to its initial state $i$, the object lifted to its former level, and the reservoirs caused to part with the same amount of heat $|Q|$, without producing any changes in any other mechanical device or reservoir in the universe, the original process is said to be \emph{reversible}. In other words, \emph{a reversible process is one that is performed in such a way that, at the conclusion of the process, both the system and the local surroundings may be restored to their initial states} \textbf{without producing any changes in the rest of the universe}. A process that does not fulfill these stringent requirements is said to be \emph{irreversible}. The importance of the phrase in bold print is that \emph{all} the initial states must be recoverable.
+
+The question immediately arises as to whether natural processes, namely, the familiar processes of nature, are reversible or not. Since dissipation is present in all real processes, it follows that all natural processes are irreversible. By considering representative types of natural processes and examining the features that are responsible for irreversibility, we shall then be able to state the conditions necessary for a process to occur reversibly.
+
+% Source PDF 181
+\sect{External Mechanical Irreversibility}
+\origpage{159}%
+
+There is a large class of processes involving the \emph{isothermal} transformation of work through a system (which remains unchanged) into internal energy of a reservoir. This type of process is depicted schematically in Fig.~\fr{6-9} and is illustrated by the following five examples:
+\begin{enumerate}
+\item Friction from rubbing two solids in contact with a reservoir.
+\item Irregular stirring of a viscous liquid in contact with a reservoir.
+\item Inelastic deformation of a solid in contact with a reservoir.
+\item Transfer of charge through a resistor in contact with a reservoir.
+\item Magnetic hysteresis of a material in contact with a reservoir.
+\end{enumerate}
+
+In order to restore the system and its local surroundings to their initial states without producing changes elsewhere, $|Q|$ units of heat would have to be extracted from the reservoir and converted completely into work. Since this would involve a violation of the second law (Kelvin statement), all processes of the above type are irreversible.
+
+Another set of processes involves the \emph{adiabatic} transformation of work into internal energy of a system. This is depicted schematically in Fig.~\fr{6-10} and is illustrated by the following examples, similar to the preceding list:
+\begin{enumerate}
+\item Friction from rubbing two thermally insulated solids.
+\item Irregular stirring of a viscous thermally insulated liquid.
+\item Inelastic deformation of a thermally insulated solid.
+\item Transfer of charge through a thermally insulated resistor.
+\item Magnetic hysteresis of a thermally insulated material.
+\end{enumerate}
+
+A process of this type is accompanied by a rise of temperature of the system from, say, $T_i$ to $T_f$. In order to restore the system and its local surroundings to their initial states without producing changes elsewhere, the internal energy of the system would have to be decreased by extracting $U_f - U_i$ units of heat, thus lowering the temperature from $T_f$ to $T_i$, and this heat would have to be completely converted into work. Since this violates the second law, all processes of the above type are irreversible.
+
+The transformation of work into internal energy either of a system or of a reservoir is seen to take place through the agency of such phenomena as friction, viscosity, inelasticity, electric resistance, and magnetic hysteresis. These effects are known as \emph{dissipative effects} and the work is said to be dissipated. Processes involving the dissipation of work into internal energy are said to exhibit \emph{external mechanical irreversibility}. It is a matter of everyday experience that dissipative effects, particularly friction, are always present in machines. Friction, of course, may be reduced considerably by suitable lubrication, but experience has shown that it can never be completely eliminated. If friction could be eliminated, then a machine could run indefinitely without
+% Source PDF 182
+\origpage{160}%
+\begin{figure}[tp]
+  \centering\input{figures/fig6-09}
+  \figcaption{6-9}{Isothermal transformation of work through a system (which remains unchanged) into internal energy of a reservoir.}
+\end{figure}%
+\begin{figure}[tp]
+  \centering\input{figures/fig6-10}
+  \figcaption{6-10}{Adiabatic transformation of work into internal energy of a system.}
+\end{figure}%
+violating either of the two laws of thermodynamics; that is, it would run but produce no work. The operation of a machine that has no dissipation of work and thus violates the fact that all natural processes are irreversible is called a \emph{perpetual motion machine of the third kind.} Friction renders a process irreversible, since heat is produced by friction in whichever direction the process is traversed. For this reason, all the cycles discussed in this chapter are idealized by assuming frictionless processes.
+
+This chapter is quite unusual in its use of negative statements to formulate the fundamental second law of thermodynamics. The Kelvin-Planck statement and Clausius statement each independently and equivalently establish the second law. Furthermore, the impossibility of creating three kinds of perpetual motion machines may be used to formulate the first and second laws of thermodynamics and the definition of reversibility. If we were to state the very broad laws of thermodynamics in a \emph{positive} sense, then, in principle, it would require a very large number of experiments to verify the laws. On the other hand, by stating at least the second law in a negative sense, it is asserted that if a single, well-substantiated violation of the statement can be found, then the law is not valid. As a matter of fact, within their range of applicability, no violation of the laws of thermodynamics has been found.
+
+% Source PDF 183
+\sect{Internal Mechanical Irreversibility}
+\origpage{161}%
+
+The following very important natural processes involve the transformation of internal energy of a system into mechanical energy and then back into internal energy again:
+\begin{enumerate}
+\item Ideal gas rushing into a vacuum (free expansion, i.e., Joule expansion).
+\item Gas flowing through a porous plug (throttling process, i.e., Joule-Thomson expansion).
+\item Snapping of a stretched wire after it is cut.
+\item Collapse of a soap film after it is punctured.
+\end{enumerate}
+We shall prove the irreversibility of only the first process.
+
+During a free expansion, no interactions take place, and hence there are no local surroundings. The only effect produced is a change of state of an ideal gas from a volume $V_i$ and temperature $T$ to a larger volume $V_f$ at the same temperature $T$. To restore the gas to its initial state, it would have to be compressed isothermally to the volume $V_i$. If the compression were performed quasi-statically and there were no friction between the piston and cylinder, an amount of work $W$ would have to be done by some outside mechanical device, and an equal amount of heat would have to flow out of the gas into a reservoir at the temperature $T$. If the mechanical device and the reservoir are to be left unchanged, the heat would have to be extracted from the reservoir and converted completely into work. Since this last step is impossible, the process is irreversible.
+
+In a free expansion, immediately after the valve is opened, there is a transformation of some of the internal energy into kinetic energy of ``mass motion'' or ``streaming,'' and then this kinetic energy is dissipated through viscosity into internal energy again. Similarly, when a stretched wire is cut, there is first a transformation of internal energy into kinetic energy of irregular motion and of vibration, and then the dissipation of this energy through inelasticity into internal energy again. In all the processes, the first energy transformation takes place as a result of mechanical instability, and the second by virtue of some dissipative effect. A process of this sort is said to exhibit \emph{internal mechanical irreversibility.}
+
+\sect{External and Internal Thermal Irreversibility}
+
+Consider the following processes involving a transfer of heat between a system and a reservoir by virtue of a \emph{finite} temperature difference:
+\begin{enumerate}
+\item Conduction or radiation of heat from a system to a cooler reservoir.
+% Source PDF 184
+\item \origpage{162}Conduction or radiation of heat through a system (which remains unchanged) from a hot reservoir to a cooler one.
+\end{enumerate}
+
+If, at the conclusion of such a process, one attempts to restore both the system and its local surroundings to their initial states without producing changes elsewhere, heat would have to be transferred by means of a self-acting device from a cooler to a hotter body. Since this violates the second law (Clausius statement), all processes of this type are irreversible. Such processes are said to exhibit \emph{external thermal irreversibility.}
+
+A process involving a transfer of heat between parts of the same system, because of nonuniform temperatures, is also obviously irreversible by virtue of the Clausius statement of the second law. Such a process is said to exhibit \emph{internal thermal irreversibility.}
+
+\sect{Chemical Irreversibility}
+
+Some of the most interesting processes that go on in nature involve a spontaneous change of internal structure, chemical composition, density, crystal form, etc. Some important examples follow.
+
+\medskip
+\noindent\emph{Formation of new chemical compounds}:
+\begin{enumerate}[topsep=.3ex]
+\item All chemical reactions.
+\end{enumerate}
+\medskip
+\noindent\emph{Mixing of two different substances}:
+\begin{enumerate}[topsep=.3ex,start=2]
+\item Diffusion of two dissimilar inert ideal gases.
+\item Mixing of alcohol and water.
+\end{enumerate}
+\medskip
+\noindent\emph{Sudden change of phase}:
+\begin{enumerate}[topsep=.3ex,start=4]
+\item Freezing of supercooled liquid.
+\item Condensation of supersaturated vapor.
+\end{enumerate}
+\medskip
+\noindent\emph{Transport of matter between phases in contact}:
+\begin{enumerate}[topsep=.3ex,start=6]
+\item Solution of solid in water.
+\item Osmosis.
+\end{enumerate}
+\medskip
+
+Such processes are by far the most difficult to handle and must, as a rule, be treated by special methods. Such methods constitute what is known as chemical thermodynamics and are discussed in Chaps.~\chr{15}, \chr{16}, and \chr{17}. It can be shown that the diffusion of two dissimilar inert ideal gases is equivalent to two independent free expansions. Since a free expansion is irreversible, it follows that diffusion is irreversible. At present, the statement that the other processes described above are irreversible is stated without proof. Processes that involve a spontaneous change of chemical structure, density, phase, etc., are said to exhibit \emph{chemical irreversibility.}
+
+% Source PDF 185
+\sect{Conditions for Reversibility}
+\origpage{163}%
+
+Most processes that occur in nature are included among the general types of process listed in the preceding sections. Living processes, such as cell division, tissue growth, etc., are no exception. If one takes into account all the interactions that accompany living processes, such processes are irreversible. It is a direct consequence of the second law of thermodynamics that \emph{all natural spontaneous processes are irreversible.}
+
+A careful inspection of the various types of natural process shows that all involve one or both of the following features:
+\begin{enumerate}
+\item The conditions for mechanical, thermal, or chemical equilibrium, namely, thermodynamic equilibrium, are not satisfied.
+\item Dissipative effects, such as friction, viscosity, inelasticity, electric resistance, and magnetic hysteresis, are present.
+\end{enumerate}
+For a process to be reversible, it must \emph{not} possess these features. If a process is performed quasi-statically, the system passes through states of thermodynamic equilibrium, which may be traversed just as well in one direction as in the opposite direction. If there are no dissipative effects, all the work done by the system during the performance of a process in one direction can be returned to the system during the reverse process. We are led, therefore, to the conclusion that a process will be reversible when: (1) it is performed quasi-statically; and (2) it is not accompanied by any dissipative effects.
+
+Since it is impossible to satisfy these two conditions perfectly, it is obvious that a reversible process is purely an ideal abstraction, extremely useful for theoretical calculations (as we shall see) but quite devoid of reality. In this sense, the assumption of a reversible process in thermodynamics resembles the assumptions made so often in mechanics, such as those which refer to weightless strings, frictionless pulleys, and point masses.
+
+A heat reservoir is defined as a body of very large mass capable of absorbing or rejecting an unlimited supply of heat without suffering appreciable changes in its thermodynamic coordinates. The changes that do take place are so very slow and so minute that dissipative actions never develop. \emph{Therefore, when heat enters or leaves a reservoir, the changes that take place} \textbf{in the reservoir} \emph{are the same as those which would take place if the same quantity of heat were transferred reversibly.}
+
+It is possible, in the laboratory, to approximate the conditions necessary for the performance of reversible processes. For example, if a gas is confined in a cylinder equipped with a well-lubricated piston and is allowed to expand very slowly against an opposing force, provided either by an object suspended from a frictionless pulley or by an elastic spring, the gas undergoes an approximately reversible process. Similar considerations apply to a wire and to a surface.
+
+% Source PDF 186
+\origpage{164}%
+A reversible transfer of charge from one electrode to the other electrode of an electrochemical cell (battery) may be imagined as follows. Suppose that a motor whose coils have a negligible resistance is caused to rotate until its back emf is only slightly different from the emf of the cell. Suppose further that the motor is coupled either to an object suspended from a frictionless pulley or to an elastic spring. If neither the cell itself nor the connecting wires to the motor have appreciable resistance, a reversible transfer of charge takes place.
+
+In order to arrive at conclusions concerning the equilibrium states of thermodynamic systems, it is often necessary to invoke some sort of process in which the system passes through these states. To assume the process is quasi-static only, often is not sufficient; if dissipative effects are present, there may be heat flows or internal energy changes of neighboring systems (envelopes, containers, and surroundings) that limit the validity of the argument. In order to ensure that equilibrium states of the system \emph{only} are considered, without having to take account of the effect of dissipated work in the system itself or in some other neighboring body, it is useful to invoke the concept of a \emph{reversible process}, even though this assumption may at times seem a bit drastic. Notice that a quasi-static process is reversible only when dissipative effects are \emph{not} present; otherwise, the quasi-static process with dissipative effects is irreversible. Thus, the processes in all four idealized cycles introduced in this chapter were assumed to be quasi-static without dissipation, that is, reversible.
+
+Thermodynamics is by no means unique in introducing concepts using idealized systems. Mechanics deals with point masses and elastic collisions; electricity deals with wires having no resistance and batteries having constant voltages; quantum mechanics solves the hydrogen atom with coulombic interactions. A subject with idealized conditions is introduced for three reasons. First, the problems can be solved in simple, analytical forms. Next, the results are the optimum that can be achieved and serve as limiting cases. And, finally, the solutions to the ideal situations serve as the basis for approximation or perturbation methods in dealing with real situations as complications are introduced.
+
+\problems
+
+\begin{problem}{6.1}
+Show that the thermal efficiency of an ideal Otto cycle is given by\ednote{As printed. The denominator should read $r^{\gamma-1}$, with the ratio $r$ defined in the next line.}
+\[
+\eta = 1 - \frac{1}{\eta^{\gamma-1}},
+\]
+where the ratio $r = V_1/V_2$ is called either the \emph{compression ratio} or the \emph{expansion ratio} for a gasoline engine. In practice, $r$ cannot be made greater than about 10, because if $r$ is larger, then the rise in temperature upon compression of the mixture of gasoline and air is great enough to cause combustion before the discharge of the spark. This is called \emph{preignition}. Take $r$ equal to 9 and $\gamma$ equal to approximately 1.3 (because it is a mixture) and calculate the thermal efficiency.
+\end{problem}
+
+% Source PDF 187
+\begin{problem}{6.2}
+\origpage{165}Show that the thermal efficiency of an ideal Diesel cycle is given by
+\[
+\eta = 1 - \frac{1}{\gamma}\,\frac{(1/r_E)^\gamma - (1/r_C)^\gamma}{(1/r_E) - (1/r_C)},
+\]
+where the ratio $r_C = V_1/V_2$ is called the \emph{compression ratio} and the ratio $r_E = V_3/V_2$\ednote{As printed. The formula of this problem holds for $r_E = V_1/V_3$, the definition given after Eq.~\er{6.6}.} is called the \emph{expansion ratio} for a diesel engine. The compression ratio of a diesel engine is much larger than that of a gasoline engine, because there is no preignition as only air is being compressed. Take $r_C = 20$, $r_E = 5$, and $\gamma = 1.4$ and calculate the thermal efficiency.
+\end{problem}
+
+\begin{problem}{6.3}
+Figure~\fr{P6-1} represents a simplified $PV$ diagram of the Joule ideal-gas cycle.\ednote{In Fig.~P6-1, the arrow on the adiabatic between states 1 and 2 is drawn from 2 to 1, as printed. In the cycle $1 \to 2 \to 3 \to 4 \to 1$, whose efficiency is asked for, it is a compression from 1 to 2.} All processes are quasi-static, and $C_P$ is constant. Prove that the thermal efficiency of an engine performing this cycle is
+\[
+\eta = 1 - \left(\frac{P_1}{P_2}\right)^{(\gamma-1)/\gamma}.
+\]
+\end{problem}
+\begin{figure}[tp]
+  \begin{minipage}[b]{.6\linewidth}\input{figures/fig6-P1}\end{minipage}\hfill
+  \begin{minipage}[b]{.37\linewidth}
+    \figcaption{P6-1}{Joule ideal-gas cycle.}
+  \end{minipage}
+\end{figure}
+
+\begin{problem}{6.4}
+Figure~\fr{P6-2} represents a simplified $PV$ diagram of the Sargent ideal-gas cycle. All processes are quasi-static, and the heat capacities are constant. Prove that the thermal efficiency of an engine performing this cycle is
+\[
+\eta = 1 - \gamma\frac{T_4 - T_1}{T_3 - T_2}.
+\]
+\end{problem}
+
+\begin{problem}{6.5}
+Figure~\fr{P6-3} represents an imaginary ideal-gas cycle. Assuming constant heat capacities, show that the thermal efficiency is
+\[
+\eta = 1 - \gamma\frac{(V_1/V_2) - 1}{(P_3/P_2) - 1}.
+\]
+\end{problem}
+\begin{figure}[tp]
+  \begin{minipage}[b]{.6\linewidth}\input{figures/fig6-P2}\end{minipage}\hfill
+  \begin{minipage}[b]{.37\linewidth}
+    \figcaption{P6-2}{Sargent ideal-gas cycle.}
+  \end{minipage}
+\end{figure}
+\begin{figure}[tp]
+  \begin{minipage}[b]{.6\linewidth}\input{figures/fig6-P3}\end{minipage}\hfill
+  \begin{minipage}[b]{.37\linewidth}
+    \figcaption{P6-3}{Imaginary ideal-gas cycle.}
+  \end{minipage}
+\end{figure}
+
+% Source PDF 188
+\begin{problem}{6.6}
+\origpage{166}An imaginary ideal-gas engine operates in a cycle, which forms a rectangle with sides parallel to the axes of a $PV$ diagram. Call $P_1$ and $P_2$ the lower and higher pressures, respectively; call $V_1$ and $V_2$ the lower and higher volumes, respectively.
+\begin{parts}
+\item Calculate the work done in one cycle.
+\item Indicate which parts of the cycle involve heat flow into the gas, and calculate the amount of heat flowing into the gas in one cycle. (Assume constant heat capacities.)
+\item Show that the efficiency of this engine is
+\[
+\eta = \frac{\gamma - 1}{\dfrac{\gamma P_2}{P_2 - P_1} + \dfrac{V_1}{V_2 - V_1}}.
+\]
+\end{parts}
+\end{problem}
+
+% Source PDF 189
+\begin{problem}{6.7}
+\origpage{167}A vessel contains $10^{-3}\unit{m^3}$ of helium gas at 3\,K and $10^3\unit{Pa}$. Take the zero of internal energy of helium to be at this state.
+\begin{parts}
+\item The temperature is raised at constant volume to 300\,K. Assuming helium to behave like an ideal monatomic gas, how much heat is absorbed, and what is the internal energy of the helium? Can this energy be regarded as the result of heating or working?
+\item The helium is now expanded adiabatically to 3\,K. How much work is done, and what is the new internal energy? Has heat been converted to work without compensation, thus violating the second law?
+\item The helium is now compressed isothermally to its original volume. What are the quantities of heat and work in this process? What is the thermal efficiency of the cycle? Plot the cycle on a $PV$ diagram.
+\end{parts}
+\end{problem}
+
+\begin{problem}{6.8}
+In the tropics, the water near the surface is warmer than the deep water. Would an engine operating between these two levels violate the second law? Why?
+\end{problem}
+
+\begin{problem}{6.9}
+Would a nuclear power plant violate either the first law or the second law of thermodynamics? Explain.
+\end{problem}
+
+\begin{problem}{6.10}
+A storage battery is connected to a motor, which is used to lift a weight. The battery remains at constant temperature by receiving heat from the outside air. Is this a violation of the second law? Why?
+\end{problem}
+
+\begin{problem}{6.11}
+A convenient measure of the performance of a refrigerator is expressed by the \emph{coefficient of performance} $\omega$, which is the ratio of the heat extracted from the low-temperature resevoir to the work done on the refrigerant. Unlike the thermal efficiency $\eta$, $\omega$ may be considerably larger than unity. Derive an expression for the heat rejected to the \emph{high-temperature} reservoir. Such a refrigerator is called a ``heat pump'' and can warm a house in winter by refrigerating the ground, outside air, or water supplied in the mains. Assume a value of 5 for the coefficient of performance and comment on the effectiveness of a heat pump.
+\end{problem}
+
+\begin{problem}{6.12}
+There are many paramagnetic solids that have internal energies which depend only on temperature, like an ideal gas. In an isothermal decrease of the magnetic field, heat is absorbed from one reservoir and converted completely into work. Is this a violation of the second law? Explain.
+\end{problem}
+
+\begin{problem}{6.13}
+Prove that it is impossible for two reversible adiabatics to intersect. (\emph{Hint}: Assume that they do intersect and complete the cycle with an isothermal. Show that the performance of this cycle violates the second law.)
+\end{problem}

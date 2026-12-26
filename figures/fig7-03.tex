@@ -1,0 +1,32 @@
+\begin{tikzpicture}[scan]
+% Carnot cycle of an electrochemical cell
+\draw[axis] (54,223.4) -- (54,41.2);
+\draw[axis] (54,223.4) -- (218,223.4);
+\path (140.50,189.40) coordinate (1) (183.50,116.90) coordinate (2) (119.40,116.90) coordinate (3) (76.10,189.40) coordinate (4);
+\draw[dashes] (3) -- (81.4,116.9) (2) -- (208.6,116.9) (4) -- (66.4,189.4) (1) -- (180.4,189.4);
+\draw[curve] (2) -- (3) (4) -- (1);
+\draw[curve] (1) .. controls (159.79,169.39) and (175.41,143.47) .. (2);
+\draw[curve] (3) .. controls (111.48,143.10) and (95.52,170.08) .. (4);
+\draw[axis] (169.4,116.9) -- (164.2,116.9);
+\draw[axis] (93.2,189.4) -- (98.2,189.4);
+\draw[axis] (165.81,156.28) -- (168.32,151.95);
+\draw[axis] (105.09,150.48) -- (102.60,154.81);
+\draw[axis] (150.2,102) -- (150.2,131.8);
+\draw[axis] (110.6,175) -- (110.6,205);
+\node[dot,minimum size=1.7mm] at (1) {};
+\node[dot,minimum size=1.7mm] at (2) {};
+\node[dot,minimum size=1.7mm] at (3) {};
+\node[dot,minimum size=1.7mm] at (4) {};
+\node[lab] at (119.8,109.2) {3};
+\node[lab] at (186.6,109.2) {2};
+\node[lab] at (73.8,117) {$T_H$};
+\node[lab] at (216.7,117) {$T_H$};
+\node[lab] at (59.7,189.4) {$T_L$};
+\node[lab] at (187.7,189.4) {$T_L$};
+\node[lab] at (75.8,197.2) {4};
+\node[lab] at (140.8,197.4) {1};
+\node[lab] at (160.8,105.4) {$|Q_H|$};
+\node[lab] at (123,201.2) {$|Q_L|$};
+\node[lab,anchor=base east] at (50.4,45.8) {Emf $\emf$};
+\node[lab] at (131.5,232) {Charge $Z$};
+\end{tikzpicture}

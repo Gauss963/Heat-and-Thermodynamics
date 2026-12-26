@@ -1,0 +1,44 @@
+\begin{tikzpicture}[scan]
+% continuous throttling: pump, high-pressure pipe (white), porous plug, low-pressure pipe (gray), insulating slabs (hatched)
+\tikzset{rule/.style={line width=.6pt,line cap=butt},flow/.style={line width=.8pt,-{Latex[length=2.2mm,width=2mm]}}}
+\colorlet{lowpressure}{black!12}
+% low-pressure pipe
+\fill[lowpressure] (237.9,444.1) -- (318.3,444.1) arc[start angle=-90,end angle=0,radius=13] -- (331.3,540) arc[start angle=0,end angle=90,radius=13]
+  -- (212.9,553) -- (212.9,544.6) -- (317.7,544.6) arc[start angle=90,end angle=0,radius=5.5] -- (323.2,458) arc[start angle=0,end angle=-90,radius=5.5] -- (237.9,452.5) -- cycle;
+% insulating slabs
+\begin{scope}
+  \clip (87.9,536.7) -- (87.9,538.6) arc[start angle=180,end angle=90,radius=6] -- (317.7,544.6) arc[start angle=90,end angle=0,radius=5.5] -- (323.2,536.7) -- cycle;
+  \foreach \k in {0,...,46} \draw[rule] ({86.4+5.317*\k},536.7) -- +(-8.06,7.9);
+\end{scope}
+\begin{scope}
+  \clip (87.5,559.5) -- (87.5,551.9) arc[start angle=114.6,end angle=90,radius=13] -- (92.9,553) -- (318.3,553) arc[start angle=90,end angle=68.3,radius=13] -- (323.1,559.5) -- cycle;
+  \foreach \k in {0,...,46} \draw[rule] ({88.15+5.317*\k},551) -- +(-8.67,8.5);
+\end{scope}
+\draw (87.9,536.7) -- (323.2,536.7);
+\draw (87.5,551.75) -- (87.5,559.5) -- (323.1,559.5) -- (323.1,552.08);
+% pipe walls and pump
+\draw[line width=.9pt] (161.3,444.1) -- (92.5,444.1) arc[start angle=-90,end angle=-180,radius=13] -- (79.5,540) arc[start angle=180,end angle=90,radius=13]
+  -- (318.3,553) arc[start angle=90,end angle=0,radius=13] -- (331.3,457.1) arc[start angle=0,end angle=-90,radius=13] -- (237.9,444.1);
+\draw[line width=.9pt] (161.3,452.5) -- (93.9,452.5) arc[start angle=-90,end angle=-180,radius=6] -- (87.9,538.6) arc[start angle=180,end angle=90,radius=6]
+  -- (317.7,544.6) arc[start angle=90,end angle=0,radius=5.5] -- (323.2,458) arc[start angle=0,end angle=-90,radius=5.5] -- (237.9,452.5);
+\draw[line width=.9pt] (161.3,444.1) -- (161.3,428.9) -- (237.9,428.9) -- (237.9,467.3) -- (161.3,467.3) -- (161.3,452.5);
+% porous plug
+\draw[line width=.8pt] (198.2,544.6) -- (198.2,553) (212.9,544.6) -- (212.9,553);
+\foreach \y in {546.1,548.4,550.6} \draw[rule] (198.2,\y) -- (212.9,\y);
+% flow and labels
+\draw[flow] (83.7,483.5) -- (83.7,505);
+\draw[flow] (327.3,504.2) -- (327.3,482.6);
+\node[lab] at (198,447.8) {Pump};
+\node[lab] at (116,422) {High};
+\node[lab] at (116.2,432) {pressure};
+\node[lab] at (277.2,421.8) {Low};
+\node[lab] at (277.4,432) {pressure};
+\node[lab] at (124.4,520) {Constant high};
+\node[lab] at (124.6,530) {pressure};
+\node[lab] at (277,519.8) {Constant low};
+\node[lab] at (277.2,530) {pressure};
+\draw[pointer] (133.2,432.4) .. controls (139.6,434.5) and (143.2,440.8) .. (135.3,450);
+\draw[pointer] (294.4,432.4) .. controls (300.8,434.5) and (304.4,440.8) .. (296.6,450);
+\draw[pointer] (141.8,532.2) .. controls (148.2,534.3) and (151.8,540.6) .. (143.9,549.8);
+\draw[pointer] (294.3,532.3) .. controls (300.7,534.4) and (304.3,540.7) .. (296.4,549.8);
+\end{tikzpicture}

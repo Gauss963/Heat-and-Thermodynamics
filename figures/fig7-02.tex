@@ -1,0 +1,34 @@
+\begin{tikzpicture}[scan]
+% Carnot cycle of a mixture of liquid and vapor, with the saturation lines
+\draw[axis] (65.5,222) -- (65.5,56.8);
+\draw[axis] (65.5,222) -- (229.4,222);
+\path (97.30,191.70) coordinate (1) (90.70,136.40) coordinate (2) (121.70,136.40) coordinate (3) (164.40,191.70) coordinate (4) (84.58,136.40) coordinate (LA) (80.14,191.70) coordinate (LB) (128.46,136.40) coordinate (VA) (193.28,191.70) coordinate (VB);
+\draw[dashes] (87.38,84.60) .. controls (85.47,124.78) and (83.23,164.96) .. (78.74,204.94);
+\draw[dashes] (97.98,80.20) .. controls (117.95,139.27) and (167.29,185.21) .. (225.32,206.41);
+\draw[dashes] (LA) -- (2) (3) -- (VA) (LB) -- (1) (4) -- (VB);
+\draw[curve] (2) -- (3) (4) -- (1);
+\draw[curve] (1) .. controls (91.97,173.80) and (91.02,154.97) .. (2);
+\draw[curve] (3) .. controls (129.22,158.71) and (143.77,180.00) .. (4);
+\draw[axis] (98.2,136.4) -- (103.2,136.4);
+\draw[axis] (92.27,165.80) -- (91.80,160.82);
+\draw[axis] (135.21,163.95) -- (138.12,168.01);
+\draw[axis] (114.2,191.7) -- (109,191.7);
+\draw[axis] (107.2,120) -- (107.2,152);
+\draw[axis] (127.2,176) -- (127.2,207.8);
+\node[dot,minimum size=1.7mm] at (1) {};
+\node[dot,minimum size=1.7mm] at (2) {};
+\node[dot,minimum size=1.7mm] at (3) {};
+\node[dot,minimum size=1.7mm] at (4) {};
+\node[lab] at (96.9,118.4) {$|Q_H|$};
+\node[lab] at (90.6,129.8) {2};
+\node[lab] at (117.8,129.8) {3};
+\node[lab] at (77.1,135.9) {$L_A$};
+\node[lab] at (136.8,136.2) {$V_A$};
+\node[lab] at (72.9,191.4) {$L_B$};
+\node[lab] at (202.6,189.9) {$V_B$};
+\node[lab] at (97.4,198.9) {1};
+\node[lab] at (164.6,198.9) {4};
+\node[lab] at (115,205.2) {$|Q_L|$};
+\node[lab,anchor=base east] at (60.4,61.6) {Pressure $P$};
+\node[lab,anchor=base east] at (228.6,233) {Volume $V$};
+\end{tikzpicture}

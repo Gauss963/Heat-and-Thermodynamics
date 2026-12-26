@@ -1,0 +1,28 @@
+\begin{tikzpicture}[scan]
+% Carnot cycle of an ideal gas, exaggerated as in the book
+\draw[axis] (63.8,528.8) -- (63.8,370);
+\draw[axis] (63.8,528.8) -- (214,528.8);
+\path (121.30,486.70) coordinate (1) (89.30,406.10) coordinate (2) (143.30,436.40) coordinate (3) (187.20,503.30) coordinate (4);
+\draw[curve] (1) .. controls (106.87,462.86) and (91.62,434.19) .. (2);
+\draw[curve] (2) .. controls (106.36,417.79) and (124.22,428.36) .. (3);
+\draw[curve] (3) .. controls (152.19,461.79) and (168.49,484.20) .. (4);
+\draw[curve] (4) .. controls (165.35,501.82) and (141.61,495.05) .. (1);
+\draw[axis] (102.66,452.28) -- (100.64,447.71);
+\draw[axis] (114.79,422.20) -- (119.15,424.64);
+\draw[axis] (157.71,466.26) -- (160.41,470.46);
+\draw[axis] (155.11,497.96) -- (150.28,496.66);
+\node[dot,minimum size=1.7mm] at (1) {};
+\node[dot,minimum size=1.7mm] at (2) {};
+\node[dot,minimum size=1.7mm] at (3) {};
+\node[dot,minimum size=1.7mm] at (4) {};
+\node[lab] at (83.6,402.4) {2};
+\node[lab] at (149.8,436) {3};
+\node[lab] at (117.2,494) {1};
+\node[lab] at (193.6,505.2) {4};
+\node[lab,rotate=-29] at (120.9,416.5) {$PV = nR\theta_1$};
+\node[lab,rotate=-67] at (112,450.6) {$PV^\gamma = K_1$};
+\node[lab,rotate=-61] at (167.4,466.6) {$PV^\gamma = K_2$};
+\node[lab,rotate=-19] at (151.4,489.2) {$PV = nR\theta_2$};
+\node[lab,anchor=base east] at (57.4,375) {Pressure $P$};
+\node[lab] at (130,544) {Volume $V$};
+\end{tikzpicture}

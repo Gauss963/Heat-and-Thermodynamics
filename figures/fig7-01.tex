@@ -1,0 +1,36 @@
+\begin{tikzpicture}[scan]
+% Carnot cycle of a real gas; each isotherm is one Bezier curve, cut at the state points
+\draw[axis] (66.4,573.7) -- (66.4,391);
+\draw[axis] (66.4,573.7) -- (230.4,573.7);
+\path (119.47,503.19) coordinate (1) (91.01,421.25) coordinate (2) (164.39,461.53) coordinate (3) (205.39,539.33) coordinate (4);
+\draw[dashes] (81.97,413.54) .. controls (84.91,416.19) and (87.92,418.76) .. (2);
+\draw[dashes] (3) .. controls (178.78,466.71) and (193.54,470.77) .. (208.29,473.80);
+\draw[dashes] (87.14,477.85) .. controls (96.64,487.57) and (107.60,495.91) .. (1);
+\draw[dashes] (4) .. controls (211.27,541.19) and (217.09,542.96) .. (222.80,544.70);
+\draw[curve] (1) .. controls (107.36,477.02) and (95.41,449.95) .. (2);
+\draw[curve] (2) .. controls (112.73,438.74) and (137.95,452.01) .. (3);
+\draw[curve] (3) .. controls (171.58,489.58) and (189.12,515.64) .. (4);
+\draw[curve] (4) .. controls (176.33,530.19) and (145.70,519.27) .. (1);
+\draw[axis] (146.69,454.51) -- (151.29,456.46);
+\draw[axis] (102.68,464.08) -- (100.97,459.38);
+\draw[axis] (179.56,498.61) -- (182.00,502.98);
+\draw[axis] (141.93,515.34) -- (137.44,513.13);
+\draw[axis] (128.4,430) -- (128.4,462);
+\draw[axis] (158.4,506.4) -- (158.4,538);
+\node[dot,minimum size=1.7mm] at (1) {};
+\node[dot,minimum size=1.7mm] at (2) {};
+\node[dot,minimum size=1.7mm] at (3) {};
+\node[dot,minimum size=1.7mm] at (4) {};
+\node[lab] at (74.8,409.8) {$T_H$};
+\node[lab] at (91,415) {2};
+\node[lab] at (138.3,434.4) {$|Q_H|$};
+\node[lab] at (164.2,455.2) {3};
+\node[lab] at (216,473.6) {$T_H$};
+\node[lab] at (80.8,474.2) {$T_L$};
+\node[lab] at (119.4,510.6) {1};
+\node[lab] at (148.1,527.4) {$|Q_L|$};
+\node[lab] at (205.6,545.8) {4};
+\node[lab] at (230.1,546) {$T_L$};
+\node[lab,anchor=base east] at (61.6,396.6) {Pressure $P$};
+\node[lab,anchor=base east] at (229.4,586) {Volume $V$};
+\end{tikzpicture}

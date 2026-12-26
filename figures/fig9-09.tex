@@ -1,0 +1,33 @@
+% Figure 9-9 (scan page 259): interferometer for measuring thermal expansion
+\begin{tikzpicture}[scan]
+% ring R between the plates (section)
+\draw[fill=Mercury] (131.1,172.4) -- (137.8,172.4) -- (137.8,168) -- (143.6,168) -- (143.6,172.4) -- (176,172.4) -- (176,168) -- (181.8,168)
+  -- (181.8,191.2) -- (176,191.2) -- (176,186.6) -- (143.6,186.6) -- (143.6,191.2) -- (137.8,191.2) -- (137.8,186.6) -- (131.1,186.6) -- cycle;
+% plates and the base line
+\draw (126.9,162.3) rectangle (189.8,168) (126.9,191.2) rectangle (189.8,197);
+\draw (104.3,197) -- (211.7,197);
+% mirrors
+\coordinate (a) at (140.3,49.8); \coordinate (b) at (174.7,85.2); % reflecting face of M1
+\coordinate (c) at (179.7,94.7); \coordinate (d) at (145.3,130.1); % reflecting face of M2
+\draw (a) -- (145.3,44.8) -- (179.7,80.2) -- (b) -- cycle;
+\draw (c) -- (174.7,89.7) -- (140.3,125.1) -- (d) -- cycle;
+% rays: turned exactly at the mirror faces
+\coordinate (m) at (intersection of a--b and 158.4,60--158.4,75);
+\coordinate (n) at (intersection of c--d and 158.4,60--158.4,75);
+\coordinate (o) at (intersection of c--d and 160.4,60--160.4,75);
+\draw[thinline] (113,0 |- m) -- (m) -- (158.4,191.2);
+\draw[thinline] (n) -- (n -| 276.7,0);
+\draw[thinline] (160.4,191.2) -- (o) -- (o -| 276.7,0);
+% source, lens, camera
+\draw (106.9,0 |- m) circle[x radius=6,y radius=6];
+\draw (235.3,93) .. controls (231.3,108) and (231.3,123.5) .. (235.3,138.5) .. controls (239.3,123.5) and (239.3,108) .. cycle;
+\draw (289.7,102.3) -- (276.7,102.3) -- (276.7,128.9) -- (289.7,128.9);
+\node[lab] at (105.8,81.2) {$S$};
+\node[lab] at (170.5,58.7) {$M_1$};
+\node[lab] at (136.6,132.6) {$M_2$};
+\node[lab] at (119.4,165) {$P_1$};
+\node[lab] at (119.4,191.4) {$P_2$};
+\node[lab] at (144.7,179.7) {$R$};
+\node[lab] at (235,144.7) {$L$};
+\node[lab] at (283.2,134.8) {$C$};
+\end{tikzpicture}

@@ -1,0 +1,36 @@
+% Fig. 6-1: idealized Otto cycle on a PV diagram
+\begin{tikzpicture}[scan]
+% states 1 to 5; the marked points are the ends of the curves
+\draw[axis] (71.4,202.7) -- (71.4,43.8);
+\draw[axis] (71.4,202.7) -- (222,202.7);
+\draw[dashes] (93.8,122.2) -- (93.8,202.7);
+\draw[dashes] (197.6,184.7) -- (197.6,202.7);
+\draw[curve] (93.8,80.2) .. controls (118.8,114.4) and (159.92,150.03) .. (197.6,160.8);
+\draw[curve] (93.8,122.2) .. controls (111.43,151.91) and (150.33,174.29) .. (197.6,184.7);
+\draw[curve] (93.8,122.2) -- (93.8,80.2);
+\draw[curve] (197.6,160.8) -- (197.6,184.7);
+\draw[curve] (71.4,184.7) -- (197.6,184.7);
+\draw[-{Latex[length=2.5mm,width=2.2mm]}] (147.59,134.41) -- (150,136.2);
+\draw[-{Latex[length=2.5mm,width=2.2mm]}] (145.68,166.72) -- (143,165.37);
+\draw[-{Latex[length=2.5mm,width=2.2mm]}] (93.8,113) -- (93.8,110);
+\draw[-{Latex[length=2.5mm,width=2.2mm]}] (197.6,175.6) -- (197.6,178.6);
+\draw[-{Latex[length=2.5mm,width=2.2mm]}] (109.6,184.7) -- (112.6,184.7);
+\draw[-{Latex[length=2.5mm,width=2.2mm]}] (147,184.7) -- (144,184.7);
+\foreach \p in {(197.6,184.7),(93.8,122.2),(93.8,80.2),(197.6,160.8),(71.4,184.7)} \node[dot] at \p {};
+\draw[pointer] plot[smooth] coordinates {(74,103.32) (75.5,102.75) (77,102.31) (78.5,102.74) (80,103.51) (81.5,103.87) (83,103.6) (84.5,102.79) (86,102.26) (87.5,102.74) (89,103.63) (90.5,103.93) (92,103.07) (96,102.91) (97.5,103.39)} -- (104,103.4);
+\draw[pointer] plot[smooth] coordinates {(190.7,170.78) (192.2,170.18) (193.7,169.43) (195.2,169.22) (195.7,169.46) (199.7,170.52) (201.2,169.53) (202.7,169.07) (204.2,169.61) (205.7,170.22)} -- (212.4,170.6);
+\node[lab] at (81.8,96.3) {$|Q_H|$};
+\node[lab] at (223.5,170.8) {$|Q_L|$};
+\node[lab] at (87.8,80) {3};
+\node[lab] at (87.3,122.5) {2};
+\node[lab] at (203.6,160.5) {4};
+\node[lab] at (203,186.3) {1};
+\node[lab] at (75.7,190.8) {5};
+\node[lab] at (62.4,184) {$P_0$};
+\node[lab] at (94,209.8) {$V_2$};
+\node[lab] at (198.6,209.8) {$V_1$};
+\node[lab] at (141,217.8) {Volume $V$};
+\node[lab,anchor=east] at (66.2,46) {Pressure $P$};
+\node[lab,rotate=-35] at (153,129) {Adiabatic};
+\node[lab,rotate=-30] at (146.8,159.8) {Adiabatic};
+\end{tikzpicture}

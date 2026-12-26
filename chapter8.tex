@@ -1,0 +1,958 @@
+% Chapter 8 (book pages 186--221, source PDF 208--243)
+% Source PDF 208
+\chapter{Entropy}\label{ch:8}
+\origpage{186}%
+
+\sect{Reversible Part of the Second Law}
+
+Work diagrams in which a generalized force such as $P$, $\tension$, $\gamma$, $\emf$, or $\mu_0\Hfield$ is plotted against the corresponding generalized displacement $V$, $L$, $A$, $Z$, or $\Mtot$ have been used to indicate processes of various systems. An isothermal process or an adiabatic process is represented by a different curve on each diagram. In this chapter, it is desired to formulate general principles that apply to all systems. If we let the symbol $Y$ denote any generalized force and the symbol $X$ its corresponding generalized displacement, a generalized work diagram in which $Y$ is plotted against $X$ may be used to depict processes common to all systems and will thus be suitable for general discussions.
+
+Consider a reversible process represented by the smooth curve $i \rightarrow f$ on the generalized work diagram shown in Fig.~\fr{8-1}. The nature of the system is not essential. The dashed curves through $i$ and $f$, respectively, represent portions of adiabatic processes. Let us draw a curve $a \rightarrow b$, representing an isothermal process, in such a way that the area under the smooth curve \emph{if} is equal to the area under the zigzag sequence of processes, path \emph{iabf}. Then, the work done in traversing both paths is the same, or
+\[
+W_{if} = W_{iabf}.
+\]
+From the first law,
+\[
+Q_{if} = U_f - U_i - W_{if},
+\]
+\wordeq{and}{Q_{iabf} = U_f - U_i - W_{iabf}.}
+\wordeq{Therefore,}{Q_{if} = Q_{iabf}.}
+% Source PDF 209
+\origpage{187}%
+\begin{figure}[tp]
+  \centering\input{figures/fig8-01}
+  \figcaption{8-1}{Generalized work diagram, where $i \rightarrow f$ is any reversible process; $i \rightarrow a$ is a reversible adiabatic process; $a \rightarrow b$ is a reversible isothermal process; and $b \rightarrow f$ is a reversible adiabatic process.}
+\end{figure}%
+But, since no heat is transferred in the two adiabatic processes \emph{ia} and \emph{bf}, we have
+\begin{equation}
+Q_{if} = Q_{ab}.
+\eqn{8.1}
+\end{equation}
+If we are given, therefore, a reversible process in which the temperature may change in any manner, it is always possible to find a reversible zigzag path between the same two states, consisting of an adiabatic process followed by an isothermal process followed by an adiabatic process, such that the heat transferred during the isothermal segment is the same as that transferred during the original process.
+
+Now, consider the smooth closed curve on the generalized work diagram shown in Fig.~\fr{8-2}. Since no two adiabatic lines can intersect (see Prob.~\probr{6.13}), a number of adiabatic lines may be drawn, dividing the cycle into a number of adjacent strips. A zigzag closed path may now be drawn, consisting of alternate adia-batic and isothermal portions, such that the heat transferred during all the isothermal portions is equal to the heat transferred in the original cycle. Consider the two isothermal processes \emph{ab} at the temperature $T_1$, during which heat $Q_1$ is absorbed, and \emph{cd} at the temperature $T_2$, during which heat $Q_2$ is rejected. Since \emph{ab} and \emph{cd} are bounded by the same adiabatic curves, \emph{abcd} is a Carnot cycle, and we may write Eq.~\er{7.6} as
+\[
+\frac{|Q_1|}{T_1} = \frac{|Q_2|}{T_2}.
+\]
+
+For the sake of clearness and simplicity, we have been considering only the absolute values of heat entering or leaving a system, thus ignoring the sign
+% Source PDF 210
+\origpage{188}%
+\begin{figure}[tp]
+  \centering\input{figures/fig8-02}
+  \figcaption{8-2}{Generalized work diagram, where the smooth closed curve is a reversible cycle and the zigzag closed path is made up of alternating reversible isothermal and reversible adiabatic processes.}
+\end{figure}%
+convention introduced in Chap.~\chr{4}. Let us now return to the sign convention and regard any $Q$ as an algebraic symbol, positive for heat absorbed by a system and negative for heat rejected from a system. We may then write the equation cited above as
+\[
+\frac{Q_1}{T_1} + \frac{Q_2}{T_2} = 0,
+\]
+where $Q_1$ is a positive number and $Q_2$ is a negative number. Since the isothermal curves \emph{ef} and \emph{gh} are bounded by the same two adiabatic curves, \emph{efgh} is also a Carnot cycle, and
+\[
+\frac{Q_3}{T_3} + \frac{Q_4}{T_4} = 0.
+\]
+If a similar equation is written for each pair of isothermal curves bounded by the same two adiabatic curves and if all the equations are added, then the result obtained is that
+\[
+\frac{Q_1}{T_1} + \frac{Q_2}{T_2} + \frac{Q_3}{T_3} + \frac{Q_4}{T_4} + \cdots = 0.
+\]
+Since no heat is transferred during the adiabatic portions of the zigzag cycle, we may write
+\begin{equation}
+\sum_j \frac{Q_j}{T_j} = 0,
+\eqn{8.2}
+\end{equation}
+% Source PDF 211
+\origpage{189}%
+where the summation is taken over the entire zigzag cycle consisting of Carnot cycles, $j$ in number.
+
+Now, imagine the cycle divided into a very large number of strips by drawing a large number of adiabatic curves close together. If we connect these adiabatic curves with small isothermal curves, in the manner already described, then a zigzag path may be traced that can be made to approximate the original cycle as closely as we please. When these isothermal processes become infinitesimal, the ratio $\dbar Q/T$ for an infinitesimal isothermal between two adjacent adiabatic curves is equal to the ratio $\dbar Q/T$ for the infinitesimal piece of the original cycle bounded by the same two adiabatic curves. In the limit, therefore, we may write for Eq.~\er{8.2} any reversible cycle,
+\begin{equation}
+\boxed{\;\Roint{R} \frac{\dbar Q}{T} = 0.\;}
+\eqn{8.3}
+\end{equation}
+The circle through the integral sign signifies that the integration takes place over the complete cycle, and the letter $R$ emphasizes the fact that the equation is true only for a reversible cycle. This result, known as \emph{Clausius' theorem}, is one part of Clausius' mathematical statement of the second law. The other part applicable to irreversible cycles will be presented in Sec.~\sr{8.8}.
+
+\sect{Entropy}
+
+Let an initial equilibrium state of any thermodynamic system be represented by the point $i$ on any convenient diagram, such as the generalized work diagram of Fig.~\fr{8-3}. Denote a final equilibrium state by the point $f$. It is possible to take the system from $i$ to $f$ along any number of different reversible paths, since $i$ and $f$ are equilibrium states. Suppose the system is taken from $i$ to $f$ along the reversible path $R_1$ and then back to $i$ again along another reversible path $R_2$. The two paths form a reversible cycle, and from Clausius' theorem we may write
+\[
+\Roint{R_1R_2} \frac{\dbar Q}{T} = 0.
+\]
+The above integral may be expressed as the sum of two integrals, one for the path $R_1$ and the other for the path $R_2$. Then, we have
+\[
+\Rint{R_1}{i}{f} \frac{\dbar Q}{T} + \Rint{R_2}{f}{i} \frac{\dbar Q}{T} = 0,
+\]
+\wordeq{or}{\Rint{R_1}{i}{f} \frac{\dbar Q}{T} = -\Rint{R_2}{f}{i} \frac{\dbar Q}{T}.}
+Since $R_2$ is a reversible path,
+% Source PDF 212
+\origpage{190}%
+\begin{figure}[tp]
+  \centering\input{figures/fig8-03}
+  \figcaption{8-3}{Two reversible paths joining two equilibrium states of a system.}
+\end{figure}%
+\[
+-\Rint{R_2}{f}{i} \frac{\dbar Q}{T} = \Rint{R_2}{i}{f} \frac{\dbar Q}{T},
+\]
+\wordeqn{and, finally,}{8.4}{\Rint{R_1}{i}{f} \frac{\dbar Q}{T} = \Rint{R_2}{i}{f} \frac{\dbar Q}{T}.}
+Since $R_1$ and $R_2$ were chosen at random and represent \emph{any} two reversible paths, the above equation expresses the important fact that $\Rint{R}{i}{f} \dbar Q/T$ \emph{is independent of the reversible path connecting $i$ and $f$.} Therefore, it follows from Eq.~\er{8.4} that \emph{there exists a function of the thermodynamic coordinates of a system whose value at the final state minus its value at the initial state equals the integral} $\Rint{R}{i}{f} \dbar Q/T$. This state function was named the \emph{entropy} by Rudolf Clausius in 1865 and is denoted by $S$. If $S_i$ is the entropy at the initial state and $S_f$ the entropy at the final state, then we have a finite \emph{change of entropy} $S_f - S_i$ from state $i$ to state $f$, given by
+\begin{equation}
+\boxed{\;S_f - S_i = \Rint{R}{i}{f} \frac{\dbar Q}{T},\;}
+\eqn{8.5}
+\end{equation}
+where the path from state $i$ to state $f$ is \emph{any} reversible path $R$. Thus, the entropy change of the system between states $i$ and $f$ is independent of the path. This is a very remarkable result. Although the heat entering the system depends on the path between the states $i$ and $f$, the entropy change does \emph{not} depend on the path.
+
+The existence of an entropy function $S$ is deduced in the same way as that of the internal-energy function $U$, that is, by showing that a certain quantity is independent of choice of reversible processes connecting the initial equilibrium
+% Source PDF 213
+\origpage{191}%
+state with the final equilibrium state. Both $U$ and $S$ are state functions, which means that the difference of either function evaluated at the final and initial equilibrium states is independent of the path connecting the two states. In neither function, however, does the defining equation enable us to calculate a single value of the function, only the difference of two values.
+
+If the two equilibrium states $i$ and $f$ are infinitesimally near, then the integral sign may be eliminated and $S_f - S_i$ becomes $dS$, an \emph{infinitesimal} change of entropy of the system. Equation~\er{8.5} then becomes
+\begin{equation}
+\boxed{\;dS = \frac{\dbar Q_R}{T},\;}
+\eqn{8.6}
+\end{equation}
+where $dS$ is an exact differential, since it is the differential of an actual function and not a small inexact quantity, such as $\dbar Q$ or $\dbar W$. The subscript $R$ to $\dbar Q$ indicates that the preceding equation is true \emph{only} if a small amount of heat $\dbar Q$ is transferred reversibly.
+
+When Eq.~\er{8.6} is written in the form $\dbar Q_R = T\,dS$, it is seen that the difficulty of dealing with the inexact differential of heat is eliminated by substituting the product of the temperature and exact differential of the entropy. This is a major advancement in the formalism of thermodynamics, comparable to replacing $\dbar W$ with $-P\,dV$ in a hydrostatic system. Entropy $S$ joins $P$, $V$, and $T$ as a thermodynamic variable to be used in the development of the formalism and mathematical methods of thermodynamics.
+
+It is instructive to calculate a unit of entropy, a joule per kelvin, in order to gain a feeling for this new variable. Consider the Joule paddle wheel apparatus shown in Fig.~\fr{8-4}. The system is a kilogram of water at room temperature $T$. The surroundings are the adiabatic cylindrical wall and top, the
+\begin{figure}[tp]
+  \begin{minipage}[b]{.53\linewidth}\input{figures/fig8-04}\end{minipage}\hfill
+  \begin{minipage}[b]{.43\linewidth}
+    \figcaption{8-4}{Joule paddle wheel apparatus, an ``entropy generator.''}
+  \end{minipage}
+\end{figure}%
+% Source PDF 214
+\origpage{192}%
+diathermic bottom in contact with a heat reservoir, also at temperature $T$, and the paddle wheels. A slowly falling mass $m$ causes the paddle wheels to turn, so the portion of the boundary formed by the paddle wheels moves. The falling mass does work on the system, which tends to experience an increase in the temperature of the water. However, the diathermic bottom prevents the temperature from rising by removing energy from the system in the form of heat.
+
+The change of entropy of the reservoir $\Delta S$ is given by
+\[
+\Delta S = \int \frac{\dbar Q_R}{T} = \frac{Q}{T},
+\]
+which is also the total change of entropy for the composite system of liquid plus reservoir, since the state of the water in the apparatus is unchanged at the end of the process. Furthermore, since the temperature of the water and the volume of the water are both unchanged, the internal energy is unchanged. Thus, the work done by the falling mass equals the heat that enters the reservoir. If the paddle wheel is driven by a mass of 29.9\,kg (approximately 66\,lb) that falls 1\,m, then the change of entropy is given by
+\begin{align*}
+\Delta S &= \frac{W}{T} = \frac{(29.9\unit{kg})(9.8\unit{N/kg})(1\unit{m})}{293\unit{K}}\\
+&= 1.00\unit{J/K}.
+\end{align*}
+The entropy of the mass turning the paddle wheels is not changed during the process, because no heat enters or leaves the mass. Rather, the entropy is generated by the conversion of work (done by the mass) into heat (entering the reservoir). Thus, the paddle wheel apparatus serves as an entropy generator.
+
+\sect{Principle of Carath\'eodory}
+
+We have arrived at the mathematical formulation of the second law by the historical method initiated by the engineer Carnot and elaborated by the physicists Kelvin and Clausius. They thought in terms of practical engines, ideal engines, and physical models. Starting with a statement expressing the impossibility of converting heat completely into work, or the impossibility of spontaneous heat flow from a low-temperature body to a high-temperature body, they conceived of the ideal Carnot engine having maximum thermal efficiency. With the aid of this ideal engine, an absolute thermodynamic temperature scale was defined, and the Clausius theorem was proved. On the basis of Clausius' theorem, the existence of an entropy function was deduced. From a mathematical point of view, this procedure is somewhat unsatisfactory. Mathematicians often prefer an ``axiomatic treatment,'' that is, a statement of the minimum number of fundamental axioms and then a purely formal mathematical deduction from these axioms.
+
+% Source PDF 215
+\origpage{193}%
+In 1909, the mathematician Carath\'eodory sought to find a statement of the second law which, without the aid of Carnot engines and refrigerators but only by mathematical deduction, would lead to the existence of an entropy function satisfying the equation $\dbar Q_R = T\,dS$. He was led to his formulation of the second law by a mathematical theorem that he proved and which may be stated in simple form\fn{For a complete discussion, see H. A. Buchdahl: \emph{Twenty Lectures on Thermodynamics}, Pergamon, Elmsford, NY, 1975.} as follows.
+
+Imagine a space of three dimensions with rectangular coordinates $x$, $y$, $z$. Carath\'eodory's theorem states that, \emph{in the neighborhood of any arbitrary point $P_0$, there are points that are not accessible from $P_0$ along solution curves of the equation}
+\[
+A(x, y, z)\,dx + B(x, y, z)\,dy + C(x, y, z)\,dz = 0,
+\]
+\emph{if, and only if, the equation is integrable.} The equation is said to be integrable if there exist functions $\lambda(x, y, z)$ and $F(x, y, z)$ such that
+\[
+A\,dx + B\,dy + C\,dz = \lambda\,dF.
+\]
+The proof of this purely mathematical theorem is somewhat involved and it will not be given here. It holds for any number of variables.
+
+Let us now consider how this theorem has a bearing on thermodynamics. Consider a system whose states are determined, for the sake of argument, by three thermodynamic coordinates $x$, $y$, and $z$. Then, the first law in differential form may be written
+\[
+\dbar Q = A\,dx + B\,dy + C\,dz,
+\]
+where $A$, $B$, and $C$ are functions of $x$, $y$, and $z$. The adiabatic, reversible transitions of this system are subject to the condition
+\[
+\dbar Q = A\,dx + B\,dy + C\,dz = 0.
+\]
+Let us now take as Carath\'eodory's statement of the second law the following:
+\begin{quote}
+\emph{In the neighborhood of any arbitrary initial state $P_0$ of a physical system, there exist neighboring states that are not accessible from $P_0$ along quasi-static adiabatic paths.}
+\end{quote}
+It follows from Carath\'eodory's theorem that his statement of the second law is possible if, and only if, there exist functions $T$ and $S$ such that
+\[
+\dbar Q = A\,dx + B\,dy + C\,dz = T\,dS.
+\]
+Thus, by stating the second law in terms of the inaccessibility of certain states by adiabatic paths, and by using a mathematical theorem, Carath\'eodory deduced the existence of an entropy function and an integrating factor connected with Kelvin temperature, which reassures us of the validity of Clausius'
+% Source PDF 216
+\origpage{194}%
+theorem. The difficulty with Carath\'eodory's statement of the second law is that no physical intuition is developed, as is in the study of the characteristics of heat engines.
+
+\sect{Entropy of the Ideal Gas}
+
+If a system absorbs an infinitesimal amount of heat $\dbar Q_R$ during a reversible process, the entropy change of the system is given by Eq.~\er{8.6},
+\[
+dS = \frac{\dbar Q_R}{T}.
+\]
+It is interesting to notice that, although $\dbar Q_R$ is an inexact differential, the ratio $\dbar Q_R/T$ is exact. The reciprocal of the absolute thermodynamic temperature is, therefore, the integrating factor of $\dbar Q_R$. If $\dbar Q_R$ is expressed as a sum of differentials involving thermodynamic coordinates, then, upon dividing by $T$, the expression may be integrated and the entropy of the system obtained. As an example of this procedure, consider one of the expressions for $\dbar Q_R$ of the ideal gas, namely, Eq.~\er{5.10},
+\[
+\dbar Q_R = C_P\,dT - V\,dP.
+\]
+Dividing by $T$, we get
+\[
+\frac{\dbar Q_R}{T} = C_P\,\frac{dT}{T} - \frac{V}{T}\,dP,
+\]
+\wordeqn{or}{8.7}{dS = C_P\,\frac{dT}{T} - nR\,\frac{dP}{P}.}
+
+Let us now calculate the entropy change $\Delta S$ of the ideal gas between an arbitrarily chosen \emph{reference state $r$} with coordinates $T_r$, $P_r$, and any other state with coordinates $T$, $P$. Integrating between these two states, we get
+\[
+\Delta S = \int_{T_r}^{T} C_P\,\frac{dT}{T} - nR \ln \frac{P}{P_r}.
+\]
+Suppose we assign to the reference state an entropy $S_r$ and choose \emph{any arbitrary numerical value} for this quantity. Then, an entropy $S$ may be associated with the other state where $S - S_r = \Delta S$. To make the discussion simpler, let $C_P$ be constant. Then,
+\[
+S - S_r = C_P \ln \frac{T}{T_r} - nR \ln \frac{P}{P_r},
+\]
+and this may be rewritten
+\[
+S = C_P \ln T - nR \ln P + (S_r - C_P \ln T_r + nR \ln P_r).
+\]
+Denoting the quantity in parentheses by the \emph{constant} $S_0$, we get, finally,
+% Source PDF 217
+\origpage{195}%
+\begin{equation}
+S = C_P \ln T - nR \ln P + S_0.
+\eqn{8.8}
+\end{equation}
+Substituting for $T$ and $P$ thousands of different values, we may calculate thousands of corresponding values of $S$, which form an \emph{entropy table}. Any one value from this table, taken alone, will have no meaning. The difference between two values, however, will be an actual change of entropy.
+
+Let us investigate the meaning of the standard state entropy $S_0$ by returning to Eq.~\er{8.7},
+\[
+dS = C_P\,\frac{dT}{T} - nR\,\frac{dP}{P}.
+\]
+Again, for simplicity, assuming $C_P$ to be constant, we may take the indefinite integral and obtain
+\[
+S = C_P \ln T - nR \ln P + S_0,
+\]
+where $S_0$ is the constant of integration. This result is precisely Eq.~\er{8.8} obtained previously by taking into account the reference state. We see that, in taking the indefinite integral of $dS$, we do not obtain an ``absolute entropy,'' but merely an entropy referred to an unspecified reference state whose coordinates are contained within the constant of integration. The reference state is arbitrarily chosen, usually for convenience and practicality. Thus, chemists use 0.1\,MPa and 25\degC{} (298\,K) as the reference state for chemical reactions; engineers use the triple point of water for steam processes; and physicists use 0.1\,MPa and absolute zero for low-temperature calculations. Once the reference state is chosen, the constant of integration $S_0$ can be evaluated and entropy tables constructed.
+
+Let us calculate the \emph{change of} entropy of the ideal gas as a function of $T$ and $V$ by using the expression for $\dbar Q_R$ of the ideal gas, namely, Eq.~\er{5.8}. Thus,
+\[
+\frac{\dbar Q_R}{T} = C_V\,\frac{dT}{T} + \frac{P}{T}\,dV,
+\]
+\wordeq{and}{dS = C_V\,\frac{dT}{T} + nR\,\frac{dV}{V},}
+where $C_V$ is the heat capacity at constant volume. Integrating $dS$, we obtain
+\begin{equation}
+S = \int C_V\,\frac{dT}{T} + nR \ln V + S_0.
+\eqn{8.9}
+\end{equation}
+
+In terms of the molar specific heat at constant volume $c_V$, the change of entropy of the ideal gas between an initial state and final state is given by
+\begin{equation}
+\boxed{\;\Delta S = n \int_i^f c_V\,\frac{dT}{T} + nR \ln \frac{V_f}{V_i}.\;}
+\eqn{8.10}
+\end{equation}
+Similarly, for the change of entropy of an ideal gas as a function of $T$ and $P$, we use Eq.~\er{8.7} to obtain
+% Source PDF 218
+\origpage{196}%
+\begin{equation}
+\boxed{\;\Delta S = n \int_i^f c_P\,\frac{dT}{T} + nR \ln \frac{P_f}{P_i},\;}
+\eqn{8.11}
+\end{equation}
+where $c_P$ is the molar specific heat at constant pressure.%
+\ednote{Eq.~(8.11) as printed. By Eq.~(8.7) the second term should have a minus sign: $-nR \ln (P_f/P_i)$.}
+
+\sect{\tmath{TS}{TS} Diagram}
+
+For every infinitesimal amount of heat that enters a system during an infinitesimal portion of a reversible process, there is an equation
+\[
+\dbar Q_R = T\,dS.
+\]
+It follows, therefore, that the total amount of heat transferred in a reversible process is given by
+\[
+Q_R = \int_i^f T\,dS.
+\]
+This integral can be interpreted graphically as the area under a curve on a diagram in which $T$ is plotted along the $y$-axis and $S$ along the $x$-axis, a so-called ``\emph{TS} diagram.'' The shape of the curve on the \emph{TS} diagram is determined by the kind of reversible process that the system undergoes. Obviously, an isothermal process is a horizontal line, but in the case of a reversible adiabatic process, we have
+\[
+dS = \frac{\dbar Q_R}{T}.
+\]
+Also, for an adiabatic process,
+\[
+\dbar Q = 0.
+\]
+So, if $T$ is not zero, then
+\[
+dS = 0,
+\]
+and $S$ is constant. Therefore, during a reversible adiabatic process, the entropy of a system remains constant, or, in other words, the system undergoes an \emph{isentropic process}. An isentropic process on a \emph{TS} diagram is obviously a vertical line, called an ``isentrope.'' Also obvious is that an isothermal process on a \emph{TS} diagram is a horizontal line, called an ``isotherm.''
+
+It is clear that the two isothermal and the two adiabatic processes that make up \emph{any} Carnot cycle form a rectangle on a \emph{TS} diagram, regardless of the nature of the working substance, unlike the many shapes found in work diagrams for the heat engines in Chaps.~\chr{6} and~\chr{7}. It was with this knowledge that we represented a Carnot engine symbolically as a rectangle in Figs.~\fr{7-5} and~\fr{7-7}. Only reversible processes may be plotted on a \emph{TS} diagram, because of the definition of entropy in Eq.~\er{8.6}. The \emph{TS} diagram is particularly convenient
+% Source PDF 219
+\origpage{197}%
+for representing all the idealized reversible cycles for various heat engines. The closed curve shown in Fig.~\fr{8-5} consisting of an upper portion $R_1$ and a lower portion $R_2$ represents any reversible engine cycle that is not a Carnot cycle. The area under $R_1$ (positive area) is equal to the positive heat $Q_1$ absorbed by the system, and the area under $R_2$ (negative area) is equal to the negative heat $Q_2$ rejected by the system. The area inside the closed curve is, therefore, $Q_1 - Q_2$, or $W$. The thermal efficiency of the engine is $W/Q_1$, which may be measured directly from the diagram.
+\begin{figure}[tp]
+  \centering\input{figures/fig8-05}
+  \figcaption{8-5}{An arbitrary reversible cycle on a \emph{TS} diagram. The area under upper portion $R_1$ equals the positive heat $Q_1$ absorbed by the system; the area under lower portion $R_2$ equals the negative heat $Q_2$ rejected by the system. The Carnot cycle for the same system would be represented by a rectangle enclosing the closed curve.}
+\end{figure}
+
+Other processes are also plotted on a \emph{TS} diagram. For a reversible \emph{isobaric} process, the curve has a slope that follows from Eq.~\er{8.7} by imposing constant pressure; thus,
+\begin{equation}
+\pdc{T}{S}{P} = \frac{T}{C_P}.
+\eqn{8.12}
+\end{equation}
+Similarly, by imposing the condition of constant volume on the equation preceding Eq.~\er{8.9}, the slope of a reversible \emph{isochoric} process is given by
+\begin{equation}
+\pdc{T}{S}{V} = \frac{T}{C_V}.
+\eqn{8.13}
+\end{equation}
+The slopes given by Eqs.~\er{8.12} and~\er{8.13} are independent of the nature of the hydrostatic system, because the requirement of constant pressure and constant volume eliminated the equation of state of the ideal gas used in Eqs.~\er{8.7} and
+% Source PDF 220
+\origpage{198}%
+\er{8.10}. Curves representing various types of processes of a hydrostatic system are shown on a \emph{TS} diagram in Fig.~\fr{8-6}.
+\begin{figure}[tp]
+  \begin{minipage}[b]{.6\linewidth}\input{figures/fig8-06}\end{minipage}\hfill
+  \begin{minipage}[b]{.36\linewidth}
+    \figcaption{8-6}{Curves representing reversible processes of a hydrostatic system on a \emph{TS} diagram.}
+  \end{minipage}
+\end{figure}
+
+\sect{Entropy and Reversibility}
+
+In order to understand the physical meaning of entropy and its significance, it is necessary to study \emph{all} the entropy changes that take place when a system undergoes a reversible process. If we calculate the entropy change of the system and add the calculated entropy change of the surroundings, then we obtain the sum of the entropy changes brought about by this particular process. We may call this sum the \emph{entropy change of the universe} due to the process in question.
+
+When a finite amount of heat is absorbed or rejected by a reservoir, extremely small changes in the coordinates occur in every unit of mass of the reservoir. The entropy change of a unit of mass is, therefore, very small. However, since the total mass of a reservoir is large, the total entropy change of the reservoir is finite. Suppose that a reservoir is in contact with a system and that heat $Q$ is absorbed irreversibly by the reservoir at the temperature $T$. The reservoir undergoes nondissipative changes determined entirely by the quantity of heat absorbed. Exactly the same changes \emph{in the reservoir} would occur if the same amount of heat $Q$ were transferred reversibly. Hence, the entropy change of the reservoir is $Q/T$. Therefore, \emph{whenever a reservoir absorbs heat $Q$ at the temperature $T$ from any system during any kind of process, the entropy change of the} \textbf{reservoir} \emph{is $Q/T$.}
+
+Consider now the entropy change of the universe that is brought about by the performance of any reversible process. The process will, in general, be accompanied by a flow of heat between a system and a set of reservoirs
+% Source PDF 221
+\origpage{199}%
+ranging in temperature from $T_i$ to $T_f$. During \emph{any} infinitesimal portion of the process, an amount of heat $\dbar Q_R$ is transferred between the system and one of the reservoirs at the temperature $T$. If $\dbar Q_R$ is absorbed by the system, then
+\begin{gather*}
+dS \text{ of the system} = +\frac{\dbar Q_R}{T},\\
+dS \text{ of the reservoir} = -\frac{\dbar Q_R}{T},
+\end{gather*}
+and the entropy change of the universe, which is the sum of these two changes, is zero. If $\dbar Q_R$ is rejected by the system, then, obviously,
+\begin{gather*}
+dS \text{ of the system} = -\frac{\dbar Q_R}{T},\\
+dS \text{ of the reservoir} = +\frac{\dbar Q_R}{T},
+\end{gather*}
+and the entropy change of the universe is again zero. If no heat is transferred, then $\dbar Q_R$ is zero. Neither the system nor the reservoir will have an entropy change, and the entropy change of the universe is still zero. Since there is no infinitesimal entropy change of the universe for any infinitesimal portion of the reversible process, then there is no entropy change for all such portions. In general, \emph{the change of entropy of the universe is zero for a reversible process.} In other words, when a reversible process is performed, the entropy of the universe remains unchanged. However, all natural processes are irreversible and only ideal processes are reversible.
+
+\sect{Entropy and Irreversibility}
+
+During an \emph{irreversible} process, there is a different situation for the entropy change of the universe. When a system undergoes an irreversible process between an initial equilibrium state and a final equilibrium state, the irreversible process is replaced by a reversible one. This replacement is permitted when the initial and the final state of the system are equilibrium states. No integration is performed over the original irreversible path, because the path is not known. The entropy change of the system is equal to
+\[
+S_f - S_i = \Rint{R}{i}{f} \frac{\dbar Q}{T},
+\]
+where $R$ indicates \emph{any arbitrarily chosen} reversible process by which the system is brought from the given initial state to the given final state of the irreversible process. When either the initial or the final state is a nonequilibrium state, special methods must be used, which will discussed in Sec.~\sr{8.10}. For the
+% Source PDF 222
+\origpage{200}%
+present, we shall limit ourselves to irreversible processes, all of which involve initial and final states of equilibrium.
+
+\medskip
+\textbf{\textit{Processes exhibiting external mechanical irreversibility}}
+
+(\emph{a}) Examples are those processes involving the isothermal dissipation of work through a system (which remains unchanged) into internal energy of a reservoir, such as:
+\begin{enumerate}
+\item Friction from two solids in contact with a reservoir.
+\item Irregular stirring of a viscous liquid in contact with a reservoir (e.g., Joule paddle wheel apparatus).
+\item Inelastic deformation of a solid in contact with a reservoir.
+\item Transfer of charge through a resistor in contact with a reservoir.
+\item Magnetic hysteresis of a material in contact with a reservoir.
+\end{enumerate}
+
+In the case of any process involving the \emph{isothermal} transformation of work $W$ done by a system into internal energy of a reservoir, there is no entropy change of the system because the thermodynamic coordinates of the system do not change, as stated in Sec.~\sr{6.10}. Heat $Q$ is absorbed by the reservoir, where $Q = W$ from the work done on the reservoir. Since the reservoir absorbs $+Q$ units of heat at the temperature $T$, the entropy change of the reservoir is $+Q/T$ or $+W/T$. The entropy change of the universe is, therefore, also $+W/T$, which is a positive quantity.
+
+(\emph{b}) Further examples are those processes involving the adiabatic dissipation of work into internal energy of a system open to the atmosphere, such as:
+\begin{enumerate}
+\item Friction from rubbing thermally insulated liquids.
+\item Irregular stirring of a viscous thermally insulated liquid.
+\item Inelastic deformation of a thermally insulated solid.
+\item Transfer of charge through a thermally insulated resistor.
+\item Magnetic hysteresis of a thermally insulated material.
+\end{enumerate}
+
+In the case of any process involving the \emph{adiabatic} transformation of work $W$ into internal energy of a system whose temperature \emph{rises} from $T_i$ to $T_f$ at constant atmospheric pressure, there is no flow of heat to or from the surroundings, and, therefore, the entropy change of the local surroundings is zero. To calculate the entropy change of the system, the original irreversible process must be replaced by a reversible one that will take the system from the given initial state (temperature $T_i$, pressure $P$) to the final state (temperature $T_f$, pressure $P$). Let us replace the irreversible performance of work by a reversible isobaric flow of heat from a series of reservoirs ranging in temperature from $T_i$ to $T_f$. The entropy change of the system will then be
+\[
+S_f - S_i\,(\text{system}) = \Rint{R}{T_i}{T_f} \frac{\dbar Q}{T}.
+\]
+% Source PDF 223
+\origpage{201}%
+For an isobaric process,
+\[
+\dbar Q = C_P\,dT,
+\]
+\wordeq{and, so,}{S_f - S_i\,(\text{system}) = \int_{T_i}^{T_f} C_P\,\frac{dT}{T}.}
+Finally, if $C_P$ is assumed not to be a function of temperature, then the entropy change of the system is
+\begin{equation}
+S_f - S_i\,(\text{system}) = C_P \ln \frac{T_f}{T_i}.
+\eqn{8.14}
+\end{equation}
+Thus, the entropy change of the universe is also $C_P \ln\,(T_f/T_i)$, which is a positive quantity.
+
+\medskip
+\textbf{\textit{Processes exhibiting internal mechanical irreversibility.}} Examples are those processes involving the transformation of internal energy of a system enclosed by adiabatic walls into mechanical energy and then back into internal energy again, such as:
+\begin{enumerate}
+\item Ideal gas rushing into a vacuum (free expansion, i.e., Joule expansion).
+\item Gas flowing through a porous plug (throttling process, i.e., Joule-Thomson expansion).
+\item Snapping of a stretched wire after it is cut.
+\item Collapse of a soap film after it is punctured.
+\end{enumerate}
+
+In the case of a free expansion of the ideal gas, the entropy change of the local surroundings is zero, because there is no heat transfer through the adiabatic walls. In order to calculate the entropy change of the system, the free expansion must be replaced by a reversible process that will take the gas from its original state (volume $V_i$, temperature $T$) to the final state (volume $V_f$, temperature $T$), where temperature does not change for the ideal gas during expansion. Evidently, the most convenient reversible process to replace the irreversible process, for the purpose of calculation, is a reversible isothermal expansion at the temperature $T$ from a volume $V_i$ to the volume $V_f$. The entropy change of the system is then
+\[
+S_f - S_i\,(\text{system}) = \Rint{R}{V_i}{V_f} \frac{\dbar Q}{T}.
+\]
+For an isothermal process of the ideal gas,
+\[
+\dbar Q_R = P\,dV,
+\]
+\wordeq{and}{\frac{\dbar Q_R}{T} = nR\,\frac{dV}{V},}
+which yields, for the entropy change of the system,
+% Source PDF 224
+\origpage{202}%
+\begin{equation}
+S_f - S_i\,(\text{system}) = nR \ln \frac{V_f}{V_i}.
+\eqn{8.15}
+\end{equation}
+The entropy change of the universe is, therefore, $nR \ln\,(V_f/V_i)$, which is a positive number.
+
+Once again, we see that the entropy of the universe, which is the system, has increased, even though no heat entered or left the system. This result may seem puzzling, because entropy is defined in terms of the heat entering or leaving a system. The puzzle is resolved by recognizing that the free expansion of the ideal gas within an adiabatic container is not a \emph{reversible} process. During an irreversible process, the entropy change of the universe, even if the process is adiabatic, is always positive.
+
+\medskip
+\textbf{\textit{Processes exhibiting external thermal irreversibility.}} Examples are those processes involving a transfer of heat by virtue of a \emph{finite} temperature difference, such as:
+\begin{enumerate}
+\item Conduction or radiation of heat from a system to its cooler surroundings.
+\item Conduction or radiation of heat through a system (which remains unchanged) from a hot reservoir to a cooler one.
+\end{enumerate}
+
+In the case of the conduction of $Q$ units of heat from one end to the other end of a system (which remains unchanged) from a hotter reservoir at $T_1$ to a cooler reservoir at $T_2$, the following steps are obvious:
+\begin{align}
+S_f - S_i\,(\text{system}) &= 0. \notag\\
+S_f - S_i\,(\text{hotter reservoir}) &= -\frac{Q}{T_1}. \notag\\
+S_f - S_i\,(\text{cooler reservoir}) &= +\frac{Q}{T_2}. \notag\\
+S_f - S_i\,(\text{universe}) &= \frac{Q}{T_2} - \frac{Q}{T_1}. \eqn{8.16}
+\end{align}
+The entropy change of the universe is positive, because $T_2$ is less than $T_1$.
+
+\medskip
+\textbf{\textit{Processes exhibiting chemical irreversibility.}} Examples are those processes involving a spontaneous change of internal structure, density, chemical composition, etc., such as:
+\begin{enumerate}
+\item Diffusion of two dissimilar inert ideal gases.
+\item Mixing of alcohol and water.
+\item Osmosis.
+\item Freezing of supercooled liquid.
+\item Condensation of a supersaturated vapor.
+\item Dissolution of a solid in water.
+\item A chemical reaction.
+\end{enumerate}
+
+% Source PDF 225
+\origpage{203}%
+Assume that the diffusion of two dissimilar inert ideal gases is equivalent to two separate free expansions in an adiabatic enclosure with chambers of equal volume. For one of the gases, the change of entropy is given by Eq.~\er{8.15},
+\[
+S_f - S_i\,(\text{system}) = nR \ln \frac{V_f}{V_i},
+\]
+\wordeq{namely,}{S_f - S_i\,(\text{one gas}) = nR \ln \frac{V_f}{V_i},}
+which is a positive number, because $V_f/V_i > 1$. The other half of the system experiences the same entropy change. Since there is no entropy change of the reservoir, the entropy change of the universe is
+\begin{equation}
+S_f - S_i\,(\text{universe}) = 2nR \ln \frac{V_f}{V_i},
+\eqn{8.17}
+\end{equation}
+which is a positive number. In general, \emph{the change of entropy is positive for any irreversible process.} All the results of this section are summarized in Table~\tr{8.1}.
+\begin{table}[tp]
+  \small
+  \tabcaption{8.1}{Entropy change of the universe due to natural processes}
+  \setlength{\tabcolsep}{4pt}
+  % every entry is centred on its row and on its column
+  \newcommand{\entry}[1]{\begin{tabular}[c]{@{}c@{}}#1\end{tabular}}
+  \begin{tabular*}{\linewidth}{@{}c@{\extracolsep{\fill}}cccc@{}}
+    \tablebar
+    & & & \textbf{Entropy change} & \\
+    \textbf{Type of} & & \textbf{Entropy change} & \textbf{of the local} & \textbf{Entropy change}\\
+    \textbf{irreversibility} & \textbf{Irreversible process} & \textbf{of the system} & \textbf{surroundings} & \textbf{of the universe}\\
+    \tablerule
+    & \entry{Isothermal dissipation of work\\ through a system into internal\\ energy of a reservoir} & 0 & $\dfrac{W}{T}$ & $\dfrac{W}{T}$\\[3.4ex]
+    \smash{\raisebox{4.6ex}{\entry{External\\ mechanical\\ irreversibility}}}
+    & \entry{Adiabatic dissipation of work\\ into internal energy of a system} & $C_P \ln \dfrac{T_f}{T_i}$ & 0 & $C_P \ln \dfrac{T_f}{T_i}$\\[3.2ex]
+    \entry{Internal\\ mechanical\\ irreversibility} & Free expansion of an ideal gas & $nR \ln \dfrac{V_f}{V_i}$ & 0 & $nR \ln \dfrac{V_f}{V_i}$\\[4.4ex]
+    \entry{External thermal\\ irreversibility} & \entry{Transfer of heat through a\\ medium from a hotter to a\\ cooler reservoir} & 0 & $\dfrac{Q}{T_2} - \dfrac{Q}{T_1}$ & $\dfrac{Q}{T_2} - \dfrac{Q}{T_1}$\\[4.4ex]
+    \entry{Chemical\\ irreversibility} & \entry{Diffusion of two dissimilar inert\\ ideal gases} & $2nR \ln \dfrac{V_f}{V_i}$ & 0 & $2nR \ln \dfrac{V_f}{V_i}$\\
+    \tableend
+  \end{tabular*}
+\end{table}
+
+% Source PDF 226
+\sect{Irreversible Part of the Second Law}
+\origpage{204}%
+
+The first part of the second law considered only reversible processes. The second part deals with irreversible processes. Recall that for a reversible cycle, Eq.~\er{8.3} states that
+\begin{equation}
+\Roint{R} \frac{\dbar Q}{T} = 0 \qquad (\text{reversible}).
+\tag{8.3}
+\end{equation}
+Let us consider an \emph{irreversible} cycle and calculate its closed integral. Figure~\fr{8-7} shows a high-temperature reservoir at $T_1$ supplying a small quantity of heat $\dbar Q_1$ to an auxiliary reversible engine $R$. The purpose of $R$ is to provide reversible heat for the irreversible engine $I$. Engine $R$ rejects a small amount of heat $\dbar Q$ at temperature $T$ that is supplied to the irreversible engine $I$. Engine $I$ does a small amount of work $\dbar W$ during an irreversible cycle, so the combined system of engine $R$ and engine $I$ also performs an irreversible cycle. The net work of the combined system, according to the first law, equals $\oint \dbar Q_1$. But the net work cannot be positive, according to the Kelvin-Planck statement of the second law, since the combined system exchanges heat with a single reservoir. So, $\oint \dbar Q_1$ cannot be positive. Moreover, if $\oint \dbar Q_1$ equals zero, then, at the end of the cycle, engine $I$ and its surroundings have returned to their original state. This result, however, is contrary to the irreversibility of engine $I$. So, we conclude,
+\begin{equation}
+\Roint{R} \dbar Q_1 < 0;
+\eqn{8.18}
+\end{equation}
+that is, engine $I$ generates heat that flows out of the system. From the definition of the thermodynamic temperature scale, Eq.~\er{7.6}, we have, in differential form for reversible engine $R$,
+\begin{figure}[tp]
+  \begin{minipage}[b]{.47\linewidth}\input{figures/fig8-07}\end{minipage}\hfill
+  \begin{minipage}[b]{.5\linewidth}
+    \figcaption{8-7}{A high-temperature reservoir at temperature $T_1$ supplies heat $\protect\dbar Q_1$ to an auxiliary reversible engine $R$. Irreversible engine $I$ receives heat $\protect\dbar Q$ at temperature $T$, even though the system was initially at temperature $T'$.}
+  \end{minipage}
+\end{figure}%
+% Source PDF 227
+\origpage{205}%
+\[
+\frac{\dbar Q_1}{T_1} = -\frac{\dbar Q}{T}.
+\]
+Integrating around a cycle,
+\[
+\Roint{R} \frac{-\dbar Q}{T} = \Roint{R} \frac{\dbar Q_1}{T_1}.
+\]
+However, $T_1$ is the constant temperature of the reservoir, so
+\begin{equation}
+-\Roint{R} \frac{\dbar Q}{T} = \frac{1}{T_1} \Roint{R} .\dbar Q_1.
+\eqn{8.19}
+\end{equation}
+The heat $\dbar Q$ rejected from $R$ is absorbed by $I$, so, $-\dbar Q_R = \dbar Q_I$. Substituting this expression in Eq.~\er{8.19} and recognizing that the closed integral on the left now applies to the irreversible system, we obtain
+\[
+\Roint{I} \frac{\dbar Q}{T} = \frac{1}{T_1} \Roint{R} \dbar Q_1,
+\]
+\wordeq{or}{T_1 \Roint{I} \frac{\dbar Q}{T} = \Roint{R} \dbar Q_1 < 0}
+from Eq.~\er{8.18}. Since $T_1 > 0$, the result is
+\begin{equation}
+\boxed{\;\Roint{I} \frac{\dbar Q}{T} < 0\;} \qquad (\text{irreversible}).
+\eqn{8.20}
+\end{equation}
+Equation~\er{8.20} provides the second part of the second law and is known as the \emph{inequality of Clausius}. It states that \emph{for an internally irreversible cycle, the closed integral} $\Roint{I} \dbar Q/T$ \emph{of the ratio of the heat absorbed by a system to the temperature} \textbf{at which the heat is received} \emph{is always less than zero.} Compare Eq.~\er{8.20} with Eq.~\er{8.3} and notice that the closed integral is less than zero for an irreversible cycle and equal to zero for a reversible cycle. Combining the two equations yields Clausius' mathematical statement of the second law:
+\begin{equation}
+\boxed{\;\oint \frac{\dbar Q}{T} \leq 0.\;}
+\eqn{8.21}
+\end{equation}
+
+In order to avoid misunderstandings as to the meaning of Eq.~\er{8.3}, the equality for reversible cycles, and Eq.~\er{8.20}, the inequality for irreversible cycles, we must point out that $T$ represents the temperature of the reservoir or auxiliary reversible engine that provides the small quantity of heat $\dbar Q$, and is \emph{not} necessarily equal to the temperature $T'$ of the system (or part of the system) that receives the heat $\dbar Q$. Indeed, if the cycle is irreversible, then $T' \leq T$ when $\dbar Q$ is positive, because heat cannot flow spontaneously from a cooler to a hotter body. Similarly, $T' \geq T$ when $\dbar Q$ is negative. On the other hand, if the cycle is reversible, then we must always have $T' = T$, because an exchange of heat between two bodies at different temperatures is not reversible. In Eq.~\er{8.3}, we may take $T$ to be the temperature of the reservoir or
+% Source PDF 228
+\origpage{206}%
+auxiliary surroundings and also the temperature of the part of the system that absorbs the heat $\dbar Q$. In Eq.~\er{8.3}, all quantities refer to the system itself, and the integral is evaluated for a closed path taken by the reversible system. In Eq.~\er{8.20}, everything refers to the auxiliary reservoirs, and the integral is evaluated for a closed range of reservoir temperatures through which, incidentally, the irreversible system is brought back to its initial state.
+
+\sect{Heat and Entropy in Irreversible Processes}
+
+In order to relate change of entropy to heat in irreversible processes, consider a cycle in which a system begins in an initial equilibrium state $i$, passes during an irreversible process $I$ to a final equilibrium state $f$, and then returns by a reversible process $R$ to the initial state $i$, as shown in Fig.~\fr{8-8}. Since entropy is a state function, its closed integral is always zero:
+\begin{equation}
+\oint dS = \Rint{I}{i}{f} dS + \Rint{R}{f}{i} dS = 0.
+\eqn{8.22}
+\end{equation}
+From Eq.~\er{8.20} we obtain
+\begin{equation}
+\Roint{I} \frac{\dbar Q}{T} = \Rint{I}{i}{f} \frac{\dbar Q}{T} + \Rint{R}{f}{i} \frac{\dbar Q}{T} < 0.
+\eqn{8.23}
+\end{equation}
+\begin{figure}[tp]
+  \centering\input{figures/fig8-08}
+  \figcaption{8-8}{An irreversible process followed by a reversible process to complete an irreversible cycle.}
+\end{figure}%
+From Eq.~\er{8.6}, the definition of entropy, we can write
+% Source PDF 229
+\origpage{207}%
+\[
+\Rint{R}{i}{f} \frac{\dbar Q}{T} = \Rint{R}{i}{f} dS.
+\]
+Subtract Eq.~\er{8.23} from Eq.~\er{8.22} and substitute the equation cited above; then,
+\[
+\Rint{I}{i}{f} dS - \Rint{I}{i}{f} \frac{\dbar Q}{T} > 0,
+\]
+\wordeqn{or}{8.24}{\Rint{I}{i}{f} dS > \Rint{I}{i}{f} \frac{\dbar Q}{T},}
+which means that the change of entropy during an irreversible process is greater than the integral of the heat divided by the temperature of the auxiliary reservoirs.
+
+For small changes in state, Eq.~\er{8.24} can be written
+\begin{equation}
+dS_I > \left(\frac{\dbar Q}{T}\right)_{\!I}.
+\eqn{8.25}
+\end{equation}
+In general, we have
+\begin{equation}
+dS \geq \frac{\dbar Q}{T},
+\eqn{8.26}
+\end{equation}
+where the equality applies to reversible processes and the inequality applies to irreversible processes.
+
+Various expressions for conditions involving entropy require careful consideration. According to the definition of entropy in Eq.~\er{8.6},
+\[
+dS = \frac{\dbar Q_R}{T},
+\]
+the change in entropy in a reversible and adiabatic process ($\dbar Q_R = 0$) is zero. Thus, the term \emph{reversible adiabatic} implies the term \emph{isentropic}. \emph{Isentropic}, however, does not necessarily imply \emph{reversible adiabatic}. For an isentropic process, in general, we have
+\[
+dS = 0.
+\]
+Substituting Eq.~\er{8.26} into this expression, we have
+\[
+\frac{\dbar Q}{T} \leq 0.
+\]
+It follows that for an isentropic process, \emph{either}
+\[
+\dbar Q = 0 \qquad (\text{reversible}),
+\]
+\wordeq{or}{\dbar Q < 0 \qquad (\text{irreversible}).}
+Thus, \emph{reversible isentropic} implies \emph{adiabatic}, and \emph{isentropic adiabatic} implies \emph{reversible}. But, \emph{irreversible isentropic} is \emph{not} adiabatic ($\dbar Q < 0$) and implies that heat flows out of the system. Of course, if the process is \emph{irreversible adiabatic},
+% Source PDF 230
+\origpage{208}%
+then it is \emph{not} isentropic ($T$ not constant)%
+\ednote{Presumably ``$S$ not constant'' is meant.}
+and implies that the temperature increases. Finally, if the process is \emph{isentropic adiabatic}, then it is \emph{not} irreversible ($\dbar Q_R = 0$) and implies that the process is reversible.
+
+\sect{Entropy and Nonequilibrium States}
+
+The calculation of the entropy changes associated with the irreversible processes discussed in Sec.~\sr{8.7} presented no special difficulties because, in all cases, the system either did not change at all (in which case, only the entropy changes of reservoirs had to be calculated) or \emph{both} the initial and final states of a system were equilibrium states that could be connected by a suitable reversible process. Consider, however, the following process involving internal thermal irreversibility with equilibrium only in the final state. A thermally conducting bar has a nonuniform temperature distribution by connecting one end to a high-temperature reservoir and the other end to a low-temperature reservoir. The bar is removed from the reservoirs and is then thermally insulated with adiabatic walls at constant pressure. An internal flow of heat will finally bring the bar to a uniform temperature, so the irreversible process will be from an initial nonequilibrium state to a final equilibrium state. It is obviously impossible to replace the irreversible process with a reversible process, because the initial state is a nonequilibrium state. What meaning, therefore, may be attached to the entropy change associated with this irreversible process?
+
+Let us consider a bar to be composed of an infinite number of infinitesimally thin slices (volume elements), each of which has a different initial temperature but all of which have the same final temperature. Suppose we imagine that all the slices are insulated from one another and all are kept at the same pressure, and then each slice is put in contact successively with a series of reservoirs ranging in temperature from the initial temperature of the particular section to the common final temperature. This model defines an infinite number of reversible isobaric processes for each slice, which may be used to take each slice of the system from its initial nonequilibrium state to its final equilibrium state. We shall now define the entropy change as the result of integrating $\dbar Q/T$ over all of these reversible processes. In other words, in the absence of one reversible process to take the system from $i$ to $f$, we conceive of an infinite number of reversible processes for each volume element.
+
+Consider a uniform bar of length $L$ as depicted in Fig.~\fr{8-9}. A typical volume element at $x$ has a mass
+\[
+dm = \rho A\,dx,
+\]
+where $\rho$ is the density and $A$ is the cross-sectional area of the bar. The heat capacity of the \emph{volume element} is
+% Source PDF 231
+\origpage{209}%
+\begin{figure}[tp]
+  \centering\input{figures/fig8-09}
+  \figcaption{8-9}{Process exhibiting internal thermal irreversibility.}
+\end{figure}%
+\[
+c_P\,dm = c_P \rho A\,dx.
+\]
+Let us suppose that the initial temperature distribution is linear along the length of the bar, so that the volume element at $x$ has an initial temperature
+\[
+T_i = T_0 - \frac{T_0 - T_L}{L}x,
+\]
+where the temperature is $T_0$ at $x = 0$, and $T_L$ at $x = L$. If no heat is lost and if we assume for the sake of simplicity that the thermal conductivity, density, and heat capacity of all volume elements remain constant, then the final temperature of the entire length of the bar will be
+\[
+T_f = \frac{T_0 + T_L}{2}.
+\]
+
+Integrating $\dbar Q/T$ over a reversible isobaric transfer of heat between a particular volume element and a series of reservoirs ranging in temperature from $T_i$ to $T_f$, we get, for the entropy change of \emph{this one volume element},
+% Source PDF 232
+\origpage{210}%
+\begin{align*}
+S_f - S_i\,(\text{volume element}) &= c_P \rho A\,dx \int_{T_i}^{T_f} \frac{dT}{T}\\
+&= c_P \rho A\,dx \ln \frac{T_f}{T_i}\\
+&= c_P \rho A\,dx \ln \frac{T_f}{T_0 - \dfrac{T_0 - T_L}{L}x}\\
+&= -c_P \rho A\,dx \ln \left(\frac{T_0}{T_f} - \frac{T_0 - T_L}{L T_f}x\right).
+\end{align*}
+
+Upon integrating over the whole bar, the total entropy change of the system is
+\[
+S_f - S_i\,(\text{system}) = -c_P \rho A \int_0^L \ln \left(\frac{T_0}{T_f} - \frac{T_0 - T_L}{L T_f}x\right) dx,
+\]
+which, after integration\fn{$\int \ln\,(a + bx)\,dx = \frac{1}{b}(a + bx)[\ln\,(a + bx) - 1]$.} and simplification, becomes
+\begin{equation}
+S_f - S_i\,(\text{system}) = C_P\left[1 - \ln \left(\frac{T_L}{T_f}\right) + \frac{T_0}{T_0 - T_L} \ln \left(\frac{T_L}{T_0}\right)\right].
+\eqn{8.27}
+\end{equation}
+Since the bar is enclosed by an adiabatic enclosure, there is no entropy change of the surroundings. Hence, the entropy change of the universe is also given by Eq.~\er{8.27}. In order to show that the entropy change is positive, let us take a convenient numerical case, such as $T_0 = 400\unit{K}$, $T_L = 200\unit{K}$; hence, $T_f = 300\unit{K}$. Then,
+\begin{align*}
+S_f - S_i\,(\text{universe}) &= C_P(1 - \ln \tfrac{2}{3} + 2 \ln \tfrac{1}{2}) = C_P(1 + \ln 3 - 3 \ln 2)\\
+&= 0.018\,C_P,
+\end{align*}
+where it is seen that entropy and heat capacity have the same units: joule per kelvin.%
+\ednote{The value is printed as $0.018\,C_P$; $1 + \ln 3 - 3 \ln 2 = 0.0192$, which rounds to 0.019.}
+
+The same method may be used to compute the entropy change of a system during a process from an initial nonequilibrium state, characterized by a nonuniform pressure distribution, to a final equilibrium state where the pressure is uniform. Examples of such processes are given in the problems at the end of the chapter.
+
+\sect{Principle of Increase of Entropy}
+
+The entropy change of the universe was found to be positive for each of the irreversible processes treated so far. We are led to believe, therefore, that
+% Source PDF 233
+\origpage{211}%
+whenever an irreversible process occurs, the entropy of the universe increases. To establish this proposition, known as the \emph{entropy principle}, in a general manner, it is sufficient to confine our attention to adiabatic processes only, since we have already seen that the entropy principle is true for all processes involving the irreversible transfer of heat. We start by considering the special case of an adiabatic irreversible process between two equilibrium states of a system.
+
+1. Let the initial state of the system be represented by the point $i$ on the generalized work diagram of Fig.~\fr{8-10}, and suppose that the system undergoes an \emph{irreversible adiabatic process} to the state $f$. Then the entropy change is
+\begin{equation}
+\Delta S = S_f - S_i.
+\eqn{8.28}
+\end{equation}
+A temperature change may or may not have occurred in the system. Whether or not, let us cause the system to undergo a \emph{reversible adiabatic process} $f \rightarrow k$ in a sequence of steps that brings the temperature of the system to the temperature of any arbitrarily chosen reservoir, say, at $T'$. Then, since $S_f = S_k$, Eq.~\er{8.28} becomes
+\begin{equation}
+\Delta S = S_k - S_i.
+\eqn{8.29}
+\end{equation}
+Now, suppose that the system is brought into contact with the reservoir at $T'$ and the system undergoes a \emph{reversible isothermal process} $k \rightarrow j$ until its entropy is the same in state $j$ as in the initial state $i$. A final \emph{reversible adiabatic process} $j \rightarrow i$ will now bring the system back to its initial state with no change of entropy; and, since $S_j = S_i$, Eq.~\er{8.29} becomes
+\begin{equation}
+\Delta S = S_k - S_j.
+\eqn{8.30}
+\end{equation}
+\begin{figure}[tp]
+  \begin{minipage}[b]{.6\linewidth}\input{figures/fig8-10}\end{minipage}\hfill
+  \begin{minipage}[b]{.36\linewidth}
+    \figcaption{8-10}{A cycle that contradicts the second law unless $S_f > S_i$.}
+  \end{minipage}
+\end{figure}
+
+% Source PDF 234
+\origpage{212}%
+The only heat transfer $Q_R$ occurred in the cycle during the reversible isothermal process $k \rightarrow j$, where
+\[
+Q_R = T'(S_j - S_k).
+\]
+A net amount of work $W$ has been done in the cycle, where
+\[
+W = Q_R.
+\]
+It is clear from the second law of thermodynamics that the heat $Q_R$ cannot have entered the system, that is, $Q_R$ cannot be positive, for then we would have a cyclic process where the only effect would be the absorption of heat from a single reservoir and the performance of an equivalent amount of work. Therefore, $Q_R \leq 0$, and
+\[
+T'(S_j - S_k) \leq 0,
+\]
+and, finally, since the process went from state $k$ to state $j$,
+\[
+T'(S_k - S_j) \geq 0.
+\]
+However, $T' \geq 0$, so
+\begin{equation}
+S_k - S_j = \Delta S \geq 0.
+\eqn{8.31}
+\end{equation}
+
+2. If we assume that the original irreversible adiabatic process occurred without any change in entropy, then it would be possible to bring the system back to $i$ by means of one reversible adiabatic process. Moreover, since the net heat transferred in this cycle is zero, the net work would also be zero. Therefore, under these circumstances, the system and its surroundings would have been restored to their initial states without producing changes elsewhere, which implies that the original process was reversible. Since this is contrary to our original assertion that the process was irreversible, the entropy of the system cannot remain unchanged. Therefore,
+\begin{equation}
+\Delta S > 0,
+\eqn{8.32}
+\end{equation}
+because the entropy change could not have decreased.
+
+3. Let us now suppose that the system is not homogeneous and not at uniform temperature and pressure and that it undergoes an irreversible adiabatic process in which mixing and chemical reaction may take place. First, we assume that the system may be subdivided into parts (each one infinitesimal, if necessary) and that it is possible to assign a definite temperature, pressure, composition, etc., to each part, so that each part shall have a definite entropy depending on its coordinates, so we may define the entropy changes of the whole system as the sum of the entropy changes of its parts. Second, if we assume that it is possible to take \emph{each part} back to its initial state by means of the reversible processes described in 1 above, using the same reservoir for each part, then it follows that $\Delta S$ of the whole system is positive.
+
+% Source PDF 235
+\origpage{213}%
+It should be emphasized that we have had to make two assumptions, namely: (1) that the entropy change of a system may be defined by subdividing the system into parts and summing the entropy changes of these parts; and (2) that reversible processes may be found or imagined by which mixtures may be unmixed and reactions may be caused to proceed in the opposite direction. The justification for these assumptions rests, to a small extent, on experimental grounds. Thus, in a later chapter, there will be described a device involving semipermeable membranes whereby a mixture of two different inert ideal gases may be separated reversibly. A similar device through which a chemical reaction may be caused to proceed reversibly through any set of equilibrium states may also be conceived. Nevertheless, the main justification for these assumptions is that experiment completely agrees with the \emph{entropy principle}, which states that the change of entropy of the universe increases in an irreversible process.
+
+The behavior of the entropy of the universe as a result of \emph{any} kind of process may now be represented simply:
+\begin{equation}
+\boxed{\;\Delta S\,(\text{universe}) \geq 0,\;}
+\eqn{8.33}
+\end{equation}
+where the equality sign refers to reversible processes and the inequality sign to irreversible processes. Equation~\er{8.33} is a succinct statement of the second law of thermodynamics.
+
+\sect{Application of the Entropy Principle}
+
+We have seen that whenever irreversible processes occur, the entropy of the universe increases. In the actual operation of a machine, such as an engine or a refrigerator, it is often possible to calculate the sum of all the entropy changes. The fact that this sum is positive enables us to draw useful conclusions concerning the behavior of the machine. An important example from the field of low-temperature physics will illustrate the power and simplicity of the entropy principle. Suppose one wants to cool an object with a refrigerator to a desired low temperature, that is, to lower the temperature of a body of finite mass from the temperature $T_1$ of its surroundings to any desired low temperature $T_2$. A refrigerator operating in a cycle between a reservoir at $T_1$ and the body itself is utilized, and, after several complete cycles have been completed, a quantity of heat $Q$ has been removed from the body, a quantity of work $W$ has been supplied to the refrigerator, and a quantity of heat $Q + W$ has been rejected to the reservoir, as shown in Fig.~\fr{8-11}. Listing the entropy changes, we have
+% Source PDF 236
+\origpage{214}%
+\begin{figure}[tp]
+  \begin{minipage}[b]{.47\linewidth}\input{figures/fig8-11}\end{minipage}\hfill
+  \begin{minipage}[b]{.48\linewidth}
+    \figcaption{8-11}{Operation of a refrigerator in lowering the temperature of a body from that of its surroundings $T_1$ to any desired temperature $T_2$.}
+  \end{minipage}
+\end{figure}%
+\begin{gather*}
+\Delta S \text{ of the body} = S_2 - S_1,\\
+\Delta S \text{ of the refrigerant} = 0,
+\end{gather*}
+\wordeq{and}{\Delta S \text{ of the reservoir} = \frac{Q + W}{T_1}.}
+Applying the entropy principle, we obtain
+\[
+S_2 - S_1 + \frac{Q + W}{T_1} \geq 0.
+\]
+Multiplying by $T_1$ and transposing, we get
+\[
+W \geq T_1(S_1 - S_2) - Q.
+\]
+It follows that the smallest possible value for $W$ is
+\[
+W(\text{min}) = T_1(S_1 - S_2) - Q.
+\]
+If tables of the thermodynamic properties of the material are available, then a knowledge of the initial and final states is all that is needed to read from the tables the values of $S_1 - S_2$ and, if the body undergoes an isobaric process, the values of $Q$. The calculated value of $W$ (min) is used to provide an estimate of the minimum cost of operation of the refrigerator.
+
+\sect{Entropy and Disorder}
+
+When applied to an irreversible process, Eq.~\er{8.33} is very unusual in being an inequality. Unlike most quantities in physics and chemistry, the change of entropy of the system and its surroundings is not conserved, rather, it increases. In order to appreciate the concept of entropy, let us consider
+% Source PDF 237
+\origpage{215}%
+various natural processes and look for insights that are consistent with calculations.
+
+First-order phase changes are irreversible,\fn{Ordinarily, there is a finite difference in temperature between the reservoir and a system experiencing a phase transition; hence, Eq.~\er{8.16} applies and the process is irreversible. If the difference in temperature is made increasingly smaller, then the process becomes more nearly reversible, but at the expense of slowing the rate of heat-flow between the reservoir and the system, which slows the rate of the transition from one phase to the other phase.} isothermal processes that lend themselves to a descriptive discussion of entropy. For example, consider the phase change of sublimation, the transition of a solid to a vapor that occurs in dry ice. The change of entropy, which is the amount of heat absorbed during the sublimation divided by the sublimation temperature, increases as expected. But what can be said about the microscopic changes that occur when carbon dioxide molecules of dry ice escape from the solid into the vapor?
+
+A solid is capable of supporting itself, whether in a crystalline state or amorphous state. Moreover, the material in the solid phase retains its size and shape, which means that the microscopic components (particles) of the system form a rigid structure. Simply stated, each particle retains its location in an organized strucure; that is, the solid is in a state of \emph{order}.
+
+As latent heat is supplied to a solid, the process of sublimation changes the solid into a vapor with no change of temperature. A vapor has no fixed size and shape; in fact, a vapor must be placed in a closed container or it is lost. The particles in the vapor are not individually restrained into any organized structure; rather, the vapor particles are free to move independently throughout the volume of the container. In other words, the vapor is in a state of \emph{disorder}, relative to its solid phase. \emph{An increase in entropy of a system can be described as an increase in the disorder of the system.} Notice that the concept of disorder is relative to a reference state, just as entropy is.
+
+The use of disorder as a synonym for entropy can be extended beyond phase transitions as the following examples show.
+\begin{enumerate}
+\item The temperature of an ideal gas does not change and heat is not added to the system during a free expansion, yet the entropy increases, as seen in Eq.~\er{8.15}. The only difference between the initial state and the final state of the ideal gas is an increase of volume, which provides the gas particles with more space for their motion. Disorder, in this case, is not linked to a structural change that provides freedom of movement, as in the case of sublimation, but, rather, \emph{more} freedom of movement is provided in a larger volume.
+\item When the temperature of a ferromagnetic material is raised above its Curie point, the material suddenly loses its ferromagnetism and becomes paramagnetic. In the microscopic picture, the magnetic moments of the ferromagnetic material are mostly aligned in one direction (ordered). At temperatures above the Curie point, the magnetic moments are randomly
+% Source PDF 238
+\origpage{216}%
+oriented (disordered) to produce paramagnetic behavior. From a thermodynamic point of view, the entropy increases in the transition from ferromagnetism to paramagnetism.
+\item In the case of conduction of heat through a metal bar from a high-temperature reservoir to a low-temperature reservoir, there is no change of phase, volume, or temperature of the conductor, but the entropy of the universe increases, as seen in Eq.~\er{8.16}. The internal energy becomes disordered in its passage between reservoirs, because the internal energy has been dissipated in the low-temperature reservoir and cannot be used to run a heat engine.
+\item The entropy increases in an isothermal conversion of work into internal energy, which then flows into a heat reservoir, such as occurs with the Joule paddle wheel shown in Fig.~\reflink{fig:8-4}{8.4}. It has been emphasized that work is a macroscopic concept. Changes must be describable by macroscopic coordinates external to the system, although the internal situation may be discussed, at least in the equilibrium state. Haphazard motions of individual particles do not constitute work. Thus, during the isothermal dissipation of work into heat, the disorderly motion of the particles in the reservoir is increased. The process increases the entropy of the reservoir, since the system is unchanged.
+\end{enumerate}
+
+\bigskip
+\noindent
+All these examples, involving irreversible processes, show that the entropy of the universe increases. It is possible to regard all natural processes from the point of view of orderliness, and, in all cases, the result obtained is that \emph{isolated systems or systems plus surroundings experiencing irreversible processes proceed toward a state of greater disorder.} The increase of entropy of the universe during natural processes is an expression of this tendency. Living processes, such as growth or decay, are natural processes that increase disorder, when both the system and surroundings are considered, but the calculation of the increase of entropy is not simple, even in idealized cases.
+
+The concept of entropy has importance in the discussion of time, a topic usually avoided in thermodynamics. The increase of entropy (disorder) of a system and its surroundings occurs in all aging processes, whether in a living organism or in an inanimate system. There is no doubt which condition is prior in time: youth or maturity, green apple or overripe apple, structure or erosion. One condition always precedes the other; order precedes disorder. Entropy always increases during an aging process. So, in a metaphorical sense, \emph{entropy is the arrow of time.} Furthermore, the arrow has only one direction: it points forward into the future. True, special relativity provides that the forward progress of time slows down when masses approach the speed of light. But, so far, there is no consensus that time can be reversed to move backward into the past.
+
+% Source PDF 239
+\sect{Exact Differentials}
+\origpage{217}%
+
+Experiment shows that internal energy is related to heat and work in the following equation,
+\[
+dU = \dbar W + \dbar Q,
+\]
+which is, of course, the first law of thermodynamics. Apart from the obvious observation that energy is conserved in all its forms, there are two other insights important for thermodynamics. First, the small quantities of heat and work are \emph{not} differentials of a mathematical function; that is, they are inexact differentials. But, more importantly, the sum of two inexact differentials yields an exact differential! The mathematical problem is to convert the inexact differentials into exact differentials.
+
+The situation for $\dbar W$ is solved in mechanics, where the generalized work is the product of the generalized force and the generalized displacement, as shown in Table~\tr{3.1} (p.~66). The situation for $\dbar Q$ is more complicated.
+
+In order to clarify the notion of heat, the concept of temperature had first to be refined. That required a detailed discussion of thermometers, experimental temperature, and the second law of thermodynamics applied to the Carnot cycle. As a result, the concept of temperature was detached from experiment to become the theoretical absolute thermodynamic temperature. Furthermore, Clausius introduced a totally new concept based on his analysis of a reversible cycle composed of many infinitesimal Carnot cycles, namely, the concept of entropy. The union of the concepts of temperature and entropy produced a way to express the inexact differential of heat in terms of exact differentials,
+\[
+\dbar Q = T\,dS.
+\]
+Now, the first law can be rewritten in usable mathematical form, as, for example, in a hydrostatic system,
+\[
+dU = -P\,dV + T\,dS.
+\]
+In some ways, the thermodynamics is complete now that the inexact differentials for work and heat have been replaced with exact differentials. The only other fundamental law in thermodynamics is the third law, which sets entropy to zero at absolute zero, rather than setting it to zero at an arbitrary state. The remainder of this book is devoted to developing more mathematical functions and methods to aid in the calculation of the thermodynamic quantities, and bringing in quantum mechanics in the calculation of statistical mechanical quantities.
+
+% Source PDF 240
+\problems
+\origpage{218}%
+
+\begin{problem}{8.1}
+\begin{parts}
+\item Derive the expression for the efficiency of a Carnot engine directly from a \emph{TS} diagram.
+\item Compare the efficiencies of cycles $A$ and $B$ of Fig.~\fr{P8-1}.
+\end{parts}
+\end{problem}
+\begin{figure}[tp]
+  \centering\input{figures/fig8-P1}
+  \figcaption{P8-1}{}
+\end{figure}
+
+\begin{problem}{8.2}
+Prove that the slope on a \emph{TS} diagram of:
+\begin{parts}
+\item An isochoric curve is $T/C_V$.
+\item An isobaric curve is $T/C_P$.
+\end{parts}
+\end{problem}
+
+\begin{problem}{8.3}
+Show that the partial derivatives given in Eqs.~\er{8.12} and~\er{8.13} are independent of the equation of state for the hydrostatic system.
+\end{problem}
+
+\begin{problem}{8.4}
+Why does an isochoric curve plotted on a \emph{TS} diagram have a greater slope than an isobaric curve at the same temperature?
+\end{problem}
+
+\begin{problem}{8.5}
+Sketch \emph{TS} diagrams for the following four ideal gas cycles: Otto; Diesel; a rectangle on a \emph{PV} diagram; and a ``right triangle'' on a \emph{PV} diagram in which the base is an isobaric, the altitude is an isochoric, and the ``hypotenuse'' is an adiabatic.
+\end{problem}
+
+\begin{problem}{8.6}
+A current of 10\,A is maintained for 1\,s in a resistor of 25\,$\Omega$ while the temperature of the resistor is kept constant at 27\degC.
+\begin{parts}
+\item What is the entropy change of the resistor?
+\item What is the entropy change of the universe?
+\end{parts}
+The same current is maintained for the same time in the same resistor, but now thermally insulated, with the same initial temperature. If the resistor has a mass of 10\,g and a specific heat of 836\,J/kg\,$\cdot$\,K:
+\begin{parts}[resume]
+\item What is the entropy change of the resistor?
+\item What is the entropy change of the universe?
+\end{parts}
+\end{problem}
+
+\begin{problem}{8.7}
+\begin{parts}
+\item One kilogram of water at 273\,K is brought into contact with a heat reservoir at 373\,K. When the water has reached 373\,K, what is the entropy change of the water, of the heat reservoir, and of the universe?
+\item If the water had been heated from 273 to 373\,K by first bringing it into contact with a reservoir at 323\,K and then with a reservoir at 373\,K, what would have been the entropy change of the universe?
+% Source PDF 241
+\origpage{219}%
+\item Explain how the water might be heated from 273 to 373\,K with almost no change of entropy of the universe.
+\end{parts}
+\end{problem}
+
+\begin{problem}{8.8}
+A body of constant heat capacity $C_P$ and at a temperature $T_i$ is put in contact with a reservoir at a higher temperature $T_f$. The pressure remains constant while the body comes to equilibrium with the reservoir. Show that the entropy change of the universe is equal to
+\[
+\Delta S = C_P[x - \ln(1 + x)],
+\]
+where $x = -(T_f - T_i)/T_f$. Prove that the entropy change is positive.
+\end{problem}
+
+\begin{problem}{8.9}
+The molar heat capacity at constant magnetic field of a paramagnetic solid at low temperatures varies with the temperature and field according to the relation
+\[
+c_{\Hfield} = \frac{B + C\Hfield^2}{T^2} + DT^2,
+\]
+where $B$, $C$, and $D$ are constants. What is the entropy change of $n$ moles of material when the temperature changes from $T_i$ to $T_f$ while $\Hfield$ remains constant at the value $\Hfield_0$?
+\end{problem}
+
+\begin{problem}{8.10}
+According to Debye's law, the molar heat capacity at constant volume of a diamond varies with the temperature as follows:
+\[
+c_V = 3R\,\frac{4\pi^4}{5}\left(\frac{T}{\Theta}\right)^3.
+\]
+What is the entropy change in units of $R$ of a diamond of 1.2\,g mass when it is heated at constant volume from 10 to 350\,K? The molar mass of diamond is 12\,g, and $\Theta$ is 2230\,K.
+\end{problem}
+
+\begin{problem}{8.11}
+A thermally insulated cylinder, closed at both ends, is fitted with a frictionless heat-conducting piston that divides the cylinder into two parts. Initially, the piston is clamped in the center with 1 liter of air at 300\,K and 2\,atm pressure on one side and 1 liter of air at 300\,K at 1\,atm pressure on the other side. The piston is released and reaches equilibrium in pressure and temperature at a new position. Compute the final pressure and temperature and increase of entropy if air is assumed to be the ideal gas. What irreversible process has taken place?
+\end{problem}
+
+\begin{figure}[tp]
+  \centering\input{figures/fig8-P2}
+  \figcaption{P8-2}{The zilch cycle for 1\,mol of an ideal monatomic gas. (A. S. Arrott: \emph{American Journal of Physics}, vol.~45, pp.~672--673, 1977. See also R. H. Dickerson and J. Mottmann: \emph{American Journal of Physics}, vol.~62, pp.~558--562, 1994.)}
+\end{figure}
+
+\begin{problem}{8.12}
+An adiabatic cylinder, closed at both ends, is fitted with a frictionless \emph{adiabatic} piston that divides the cylinder into two parts. Initially the pressure, volume, and temperature are the same on both sides of the piston ($P_0$, $V_0$, and $T_0$). The gas is ideal with $C_V$ independent of temperature and $\gamma = 1.5$. By means of a heating coil in the gas on the left side, heat is slowly supplied to the gas on the left until the pressure reaches $27P_0/8$. In terms of $nR$, $V_0$, and $T_0$:
+\begin{parts}
+\item What is the final volume on the right side?
+\item What is the final temperature on the right side?
+\item What is the final temperature on the left side?
+\item How much heat must be supplied to the \emph{gas} on the left side? (\emph{Note}: Ignore the coil!)
+\item How much work is done on the gas on the right side?
+% Source PDF 242
+\origpage{220}%
+\item What is the entropy change of the gas on the right side?
+\item What is the entropy change of the gas on the left side?
+\item What is the entropy change of the universe?
+\end{parts}
+\end{problem}
+
+\begin{problem}{8.13}
+Solve the problem of the uniform bar shown in Fig.~\fr{8-9} if only the hot reservoir is removed by showing that the entropy change of the universe is
+\[
+\Delta S = C_P\left(1 + \frac{T_0 - T_L}{2T_L} - \frac{T_0}{T_0 - T_L} \ln \frac{T_o}{T_L}\right).
+\]
+\end{problem}
+
+\begin{problem}{8.14}
+Calculate the entropy change of the universe as a result of the following processes:
+\begin{parts}
+\item A copper block of 0.4\,kg mass and with heat capacity at constant pressure of 150\,J/K at 100\degC{} is placed in a lake at 10\degC.
+\item The same block at 10\degC{} is dropped from a height of 100\,m into the lake.
+\item Two such blocks at 100\degC{} and 0\degC{} are joined together.
+\end{parts}
+\end{problem}
+
+\begin{problem}{8.15}
+What is the entropy change of the universe as a result of each of the following processes?
+\begin{parts}
+\item A 1-$\mu$F capacitor is connected to a 100-V electrochemical cell at 0\degC?
+\item The same capacitor, after being charged to 100\,V, is discharged through a resistor kept at 0\degC.
+\end{parts}
+\end{problem}
+
+\begin{problem}{8.16}
+An ideal-gas cycle suggested by A. S. Arrott of British Columbia, Canada, is shown in Fig.~\fr{P8-2}, where there are shown on a \emph{PV} two isothermal curves intersected by an adiabatic curve, referring to 1\,mol of an ideal monatomic gas. A process takes the gas from the upper intersection point $A$ and expands it isothermally at 600\,K to a very special state $B$. The gas is then put in contact with a low-temperature reservoir at
+% Source PDF 243
+\origpage{221}%
+300\,K so that it cools isochorically to state $C$. Then, there is a further isothermal expansion from $C$ to the lower intersection point $D$. The remainder of the zilch cycle is accomplished by an adiabatic compression from $D$ back to $A$. The isochoric process $BC$ is chosen to satisfy the condition that the net work in the cycle is zero.
+\begin{parts}
+\item Calculate the work $W_{DA}$.
+\item Calculate the heat $Q_{BC}$.
+\item Calculate the net entropy change of the gas (\emph{not the reservoirs}) and obtain the relationship
+\[
+\frac{Q_{AB}}{600\unit{K}} + \frac{Q_{CD}}{300\unit{K}} = 8.64\,\frac{\mathrm{J}}{\mathrm{K}}.
+\]
+\item Calculate the work $W_{AB}$.
+\item Calculate the work $W_{CD}$.
+\item Calculate the net entropy change of the reservoirs.
+\item Draw the \emph{TS} diagram.
+\end{parts}
+\end{problem}
+
+\begin{problem}{8.17}
+\begin{parts}
+\item Prove that two isentropic curves do not intersect for systems of two independent variables.
+\item Show that isentropic curves \emph{do} generally intersect for systems with more than two independent variables.
+\end{parts}
+\end{problem}

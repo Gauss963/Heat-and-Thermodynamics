@@ -1,0 +1,16 @@
+% Refrigerator that lowers the temperature of a body and rejects heat to the surroundings.
+\begin{tikzpicture}[scan]
+\shade[top color=black!4,bottom color=black!40] (23.2,39.5) -- (23.2,65.2) -- (39.5,81.8) -- (132.5,81.8) -- (148.5,65.2) -- (148.5,39.5) -- cycle;
+\draw (23.2,41) -- (23.2,65.2) -- (39.5,81.8) -- (132.5,81.8) -- (148.5,65.2) -- (148.5,41);
+\draw (85.9,122.2) circle[radius=26.4];
+\draw (54.7,168) rectangle (116.3,204.3);
+\draw[axis] (85.7,113) -- (85.7,69.8);
+\draw[axis] (26,122.3) -- (67.3,122.3);
+\draw[axis] (85.7,171) -- (85.7,134);
+\node[lab,anchor=base] at (85.8,58.7) {Reservoir at $T_1$};
+\node[lab,anchor=base] at (102.3,92.0) {$Q + W$};
+\node[lab,anchor=base] at (29.8,118.6) {$W$};
+\node[lab,anchor=base] at (89.4,125.0) {Refrigerator};
+\node[lab,anchor=base] at (93.7,161.2) {$Q$};
+\node[lab] at (85.5,187.2) {Body to be\\ lowered in temp.\\ from $T_1$ to $T_2$};
+\end{tikzpicture}

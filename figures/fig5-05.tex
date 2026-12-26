@@ -1,0 +1,28 @@
+\pgfdeclareverticalshading{chVpvtfront}{100bp}{color(0.00bp)=(black!21); color(41.33bp)=(black!21); color(42.67bp)=(black!20); color(46.00bp)=(black!12.5); color(48.17bp)=(black!5.5); color(49.67bp)=(black!0); color(50.67bp)=(black!0); color(52.67bp)=(black!9); color(54.33bp)=(black!17.5); color(56.00bp)=(black!27); color(57.17bp)=(black!31); color(60.00bp)=(black!31.5); color(100.00bp)=(black!31.5)}%
+\pgfdeclareverticalshading{chVpvttop}{100bp}{color(0.00bp)=(black!24); color(41.25bp)=(black!24); color(44.50bp)=(black!18); color(48.75bp)=(black!16.5); color(58.75bp)=(black!15); color(100.00bp)=(black!15)}%
+\pgfdeclareverticalshading{chVpvtside}{100bp}{color(0.00bp)=(black!24); color(41.25bp)=(black!24); color(47.50bp)=(black!19); color(53.00bp)=(black!15.5); color(57.50bp)=(black!15.5); color(100.00bp)=(black!15.5)}%
+\begin{tikzpicture}[scan]
+% PVT surface; isotherms and adiabatics end on its edges
+\begin{scope}\clip (67.5,145.2) -- (146.1,118.4)  .. controls (146.86,133.62) and (152.44,148.75) .. (160.3,162.09) .. controls (168.16,175.42) and (178.3,186.94) .. (190.5,196.8) -- (129,251.2) -- (67.5,216.2) -- cycle; \shade[shading=chVpvtfront,shading angle=28] (-35,38) rectangle (265,338);\end{scope}
+\begin{scope}\clip (67.5,145.2) -- (129.5,108.8) -- (146.1,118.4) -- cycle; \shade[shading=chVpvttop,shading angle=60] (8,30) rectangle (208,230);\end{scope}
+\begin{scope}\clip (129,251.2) -- (190.5,196.8) -- (190.5,215.8) -- cycle; \shade[shading=chVpvtside,shading angle=50] (60,126) rectangle (260,326);\end{scope}
+\draw (67.5,145.2) -- (129.5,108.8) -- (146.1,118.4) -- cycle;
+\draw (146.1,118.4) .. controls (146.86,133.62) and (152.44,148.75) .. (160.3,162.09) .. controls (168.16,175.42) and (178.3,186.94) .. (190.5,196.8);
+\draw (67.5,145.2) -- (67.5,216.2) -- (129,251.2) -- (190.5,215.8) -- (190.5,196.8) -- (129,251.2);
+\draw[line width=1.1pt,line cap=butt,dash pattern=on 4.4pt off 2.6pt] (85.4,136.7) -- (88.4,138.07)  .. controls (88.61,149.63) and (89.14,165.93) .. (92.26,179.38) .. controls (95.37,192.84) and (101.07,203.45) .. (111.34,212.56) .. controls (121.6,221.66) and (136.43,229.26) .. (145,237.05) -- (145,241.99);
+\draw[line width=1.1pt,line cap=butt,dash pattern=on 4.4pt off 2.6pt] (99.6,127.8) -- (107.3,131.63)  .. controls (108.01,141.63) and (110.72,157.1) .. (114.24,169.23) .. controls (117.75,181.36) and (122.06,190.16) .. (130.8,199.48) .. controls (139.55,208.8) and (152.73,218.64) .. (160,223.78) -- (160,233.36);
+\draw[line width=1.1pt,line cap=butt,dash pattern=on 4.4pt off 2.6pt] (115,117.4) -- (126.7,125.01)  .. controls (128.07,134.4) and (131.42,147.67) .. (135.27,158.41) .. controls (139.12,169.14) and (143.46,177.33) .. (150.61,186.18) .. controls (157.76,195.03) and (167.72,204.53) .. (175.2,210.33) -- (175.2,224.61);
+\draw[line width=1.2pt] (126.7,125.01) .. controls (125.07,135.68) and (122.29,151.45) .. (121.54,164.73) .. controls (120.8,178.01) and (122.09,188.79) .. (126.71,201.46) .. controls (131.33,214.13) and (139.29,228.69) .. (145,237.05) (148.74,134.95) .. controls (146.78,149.93) and (144.76,165.41) .. (146.02,180.61) .. controls (147.27,195.81) and (151.8,210.73) .. (160,223.78) (165.73,170.51) .. controls (167.85,183.95) and (169.9,197.71) .. (175.2,210.33);
+\node[lab] at (49.4,174.6) {Pressure}; \draw[pointer] (57.1,169.6) -- (57.1,151);
+\node[lab,rotate=-31] at (86.6,236.2) {Volume}; \draw[pointer] (100,245) -- (111.2,251.6);
+\node[lab,rotate=31] at (170.6,249.6) {Temperature}; \draw[pointer] (192.6,237) -- (203.8,230.2);
+\node[lab] at (147.6,248.6) {$T_1$}; \node[lab] at (163.6,239.6) {$T_2$}; \node[lab] at (178.6,231) {$T_3$};
+% PV diagram
+\draw[line width=.5pt,dash pattern=on 4.6pt off 2pt] (134.6,105.6) -- (214.5,57.8) (164.6,164.9) -- (217.9,137.1) (193,215.1) -- (322.3,137.8);
+\draw[axis] (219.6,135.4) -- (219.6,41); \draw[axis] (219.6,135.4) -- (337.5,135.4);
+\draw[line width=1.1pt,line cap=butt,dash pattern=on 4.4pt off 2.6pt] (246.87,42.75) .. controls (246.67,54.79) and (247.1,66.11) .. (249.22,77.78) .. controls (251.34,89.45) and (255.14,101.48) .. (263.04,109.8) .. controls (270.94,118.12) and (282.93,122.73) .. (294.35,125.69) .. controls (305.77,128.66) and (316.61,129.98) .. (329.1,129.5) (252.37,42.75) .. controls (253.58,53.62) and (256.08,71.34) .. (261.33,84.32) .. controls (266.58,97.3) and (274.6,105.55) .. (287.65,112) .. controls (300.71,118.44) and (318.8,123.09) .. (328.7,123.2) (257.88,43.25) .. controls (259.84,54.79) and (263.42,68.14) .. (269.4,79.15) .. controls (275.37,90.16) and (283.73,98.83) .. (294.7,105.22) .. controls (305.67,111.6) and (319.25,115.7) .. (330.3,117.6);
+\draw[line width=1.4pt] (257.87,43.25) .. controls (258.84,56.12) and (261.02,71.6) .. (265.35,85.3) .. controls (269.67,99) and (276.15,110.92) .. (288.01,118.57) .. controls (299.87,126.21) and (317.1,129.59) .. (329.1,129.5) (269,56.25) .. controls (272.3,71.28) and (276.29,88.81) .. (286.67,100.74) .. controls (297.05,112.68) and (313.82,119.01) .. (328.7,123.2) (297.37,97.13) .. controls (304.69,108.46) and (318.41,112.9) .. (330.3,117.6);
+\draw[line width=.5pt] (329.1,129.5) -- (335.6,126.6) (328.7,123.2) -- (338,117) (330.3,117.6) -- (340,107.6);
+\node[lab] at (340.4,127.4) {$T_1$}; \node[lab] at (343.6,116) {$T_2$}; \node[lab] at (345,104.6) {$T_3$};
+\node[lab] at (212.6,44.4) {$P$}; \node[lab] at (335.2,143) {$V$};
+\end{tikzpicture}

@@ -1,0 +1,33 @@
+% Fig. 6-4(b): PV diagram of the Stirling cycle
+\begin{tikzpicture}[scan]
+% the broken lines continue the two isotherms with a common tangent
+\draw[axis] (32.1,465) -- (32.1,282.3);
+\draw[axis] (32.1,465) -- (195.7,465);
+\draw[dashes,line width=.8pt] (58.8,325) .. controls (52.94,317) .. (48.6,308);
+\draw[dashes,line width=.8pt] (58.8,367.2) .. controls (53.24,359.32) .. (47.6,351.5);
+\draw[dashes,line width=.8pt] (157.6,398.5) .. controls (166.64,400.22) .. (175.8,401.2);
+\draw[dashes,line width=.8pt] (157.6,441) .. controls (166.61,442.84) .. (175.8,443.6);
+\draw[curve] (58.8,325) .. controls (83.07,358.12) and (124.81,392.28) .. (157.6,398.5);
+\draw[curve] (58.8,367.2) .. controls (81.43,399.28) and (124.66,434.26) .. (157.6,441);
+\draw[curve] (58.8,367.2) -- (58.8,325);
+\draw[curve] (157.6,398.5) -- (157.6,441);
+\draw[-{Latex[length=2.5mm,width=2.2mm]}] (90.56,359.79) -- (92.79,361.79);
+\draw[-{Latex[length=2.5mm,width=2.2mm]}] (118.83,423.77) -- (116.31,422.15);
+\draw[-{Latex[length=2.5mm,width=2.2mm]}] (58.8,346.7) -- (58.8,343.7);
+\draw[-{Latex[length=2.5mm,width=2.2mm]}] (157.6,419.8) -- (157.6,422.8);
+\foreach \p in {(157.6,441),(58.8,367.2),(58.8,325),(157.6,398.5)} \node[dot] at \p {};
+\draw[pointer] plot[smooth] coordinates {(110.01,361) (110.48,362.5) (111.01,364) (110.73,365.5) (110,367) (109.51,368.5) (109.78,370) (110.46,371.5) (111,372.5) (109.88,379) (110.83,380.5) (111.07,382) (110.32,383.5) (109.83,385)} -- (109.6,391.3);
+\draw[pointer] plot[smooth] coordinates {(98.11,396) (98.6,397.5) (99.14,399) (98.88,400.5) (98.1,402) (97.63,403.5) (97.83,405) (98.06,405.5) (97.48,413) (98.46,414.5) (99.19,416) (98.92,417.5) (98.07,419) (97.95,420.5)} -- (97.9,426.3);
+\node[lab] at (110.5,354) {$|Q_H|$};
+\node[lab] at (97.2,432.8) {$|Q_L|$};
+\node[lab] at (59.3,318) {3};
+\node[lab] at (59.5,376.3) {2};
+\node[lab] at (157.6,391.3) {4};
+\node[lab] at (157.6,449) {1};
+\node[lab] at (47,301) {$T_H$};
+\node[lab] at (41,345.2) {$T_L$};
+\node[lab] at (184.5,400.8) {$T_H$};
+\node[lab] at (184,443.8) {$T_L$};
+\node[lab] at (24.8,285.7) {$P$};
+\node[lab] at (192.5,472.5) {$V$};
+\end{tikzpicture}
