@@ -13,6 +13,10 @@ tectonic main.tex
 | File | Contents |
 |---|---|
 | `main.tex` | Preamble and macros, cover, title page, table of contents, part titles; inputs the chapters |
+| `imprint.tex` | Imprint and dedication (book pp. iv-v) |
+| `authors.tex` | About the Authors (p. vii) |
+| `preface.tex` | Preface (pp. xv-xvi) |
+| `notation.tex` | Notation (pp. xvii-xx) |
 | `chapter1.tex` | 1 Temperature and the Zeroth Law of Thermodynamics (book pp. 3-28, scanned PDF pp. 25-50) |
 | `chapter2.tex` | 2 Simple Thermodynamic Systems (book pp. 29-48, scanned PDF pp. 51-70) |
 | `chapter3.tex` | 3 Work (book pp. 49-71, scanned PDF pp. 71-93) |
@@ -35,10 +39,13 @@ tectonic main.tex
 | `appendixC.tex` | C Evaluation of the Integral of exp(-ax²) (book pp. 462-463, scanned PDF pp. 484-485) |
 | `appendixD.tex` | D Riemann Zeta Functions (book pp. 464-465, scanned PDF pp. 486-487) |
 | `appendixE.tex` | E Thermodynamic Definitions and Formulas (book pp. 466-470, scanned PDF pp. 488-492) |
+| `bibliography.tex` | Bibliography (book pp. 471-472, scanned PDF pp. 493-494) |
+| `answers.tex` | Answers to Selected Problems (book pp. 473-475, scanned PDF pp. 495-497) |
+| `index.tex` | Index (book pp. 477-487, scanned PDF pp. 499-509) |
 | `figures/figC-NN.tex` | The figures, redrawn in TikZ, one `tikzpicture` per file; `figC-PN.tex` are the figures of the problems (Fig. P6-1, ...) |
 | `cover/` | A4 cover; the PDF is included as a full page |
 
-All 17 chapters and Appendices A to E are done. Page *n* of the book is page *n* + 22 of the scan. Not transcribed yet: the preface and the notation list (book pp. xv ff.), the Bibliography (p. 471), the Answers to Selected Problems (p. 473) and the Index (p. 477).
+The book is complete, from the imprint to the index. Page *n* of the book is page *n* + 22 of the scan; in the front matter, page *n* (roman) is page *n* of the scan. Left out are the half title, the blank pages, the printed table of contents (it is generated here) and the covers of the seventh edition.
 
 The cover in `cover/` is that of the sixth edition; the scan, and so the text and the title page, is the seventh.
 
@@ -51,6 +58,8 @@ The cover in `cover/` is that of the sixth edition; the scan, and so the text an
 - **Figures** use the `scan` style, whose coordinates are the page points of the scan, enlarged by 1.2. Figures 6-3 and 6-4 are printed as two figures each; `\figcaptionpart{6-3}{a}{...}` and `\frp{6-3}{a}` are for these.
 - **Footnotes** of the book carry a dagger (`\fn`); transcription notes carry an asterisk (`\ednote`; in a table or alignment `\ednotemark` and, after it, `\ednotetext`).
 - **Appendices** follow `\bookappendices`; `\apr{B}` refers to an appendix, `\aeqn{C}{1}` and `\aer{C}{1}` number and quote its equations.
+- **Index:** the entries keep the page numbers of the printed book; `\iref{34}{34--36}` links a number to the anchor `\origpage{34}`. `\idxentry{1}{...}` is a subentry. The "(*Cont.*)" lines at the page breaks of the book are left out.
+- **Answers:** `\ans{1.1}{...}` links the number to the problem.
 
 ## Transcription notes
 
@@ -167,12 +176,15 @@ The printed readings are kept; these places carry an asterisked note in the text
 | Appendix C, last formula | α under the root | a |
 | Appendix D, a_n for x⁴ | −(−1)ⁿ 8π²/n² | +(−1)ⁿ 8π²/n² |
 | Table E.4 | (∂C_V/∂V) without a subscript | (∂C_V/∂V)_T |
+| Notation | headings "Script capitals" and "Special symbols" misplaced; ς for the zeta function | Sorted here; ζ |
+| Answers | 1.1, 1.7, 2.6, 3.2, 3.4, 4.17, 4.19, 4.22, 4.23, 5.1, 5.10, 5.13, 8.12, 10.9-10.11, 11.12, 12.2, 12.4, 16.11 | Do not agree with the numbers of the problems; the values that result are listed after the answers |
 
-Slips of punctuation and obvious misspellings ("meaasured", "strucure", "resevoir", "potentail", "methed", ...) are kept without a note.
+Slips of punctuation and obvious misspellings ("meaasured", "strucure", "resevoir", "potentail", "methed", "idential", "efficiences", "Hobbes" for Hobbs and "1/T³ law" for T³ law in the index, ...) are kept without a note.
 
 ## Verification
 
-- Page anchors run without a gap from book page 3 to 470; pages 305-306 (title of Part II) and 458 (blank) have none. All numbers are present once and in order: 392 equations in the chapters and 7 in the appendices, 169 sections, 163 figures (13 of them belong to problems), 45 numbered tables, 252 problems. Every reference to a chapter, section, equation, figure, table, problem or appendix finds its target.
+- Page anchors run without a gap from book page 3 to 487; pages 305-306 (title of Part II), 458 and 476 (blank) have none. All numbers are present once and in order: 392 equations in the chapters and 7 in the appendices, 169 sections, 163 figures (13 of them belong to problems), 45 numbered tables, 252 problems. Every reference to a chapter, section, equation, figure, table, problem or appendix finds its target.
+- The index has 1002 entries with 1574 page references; it was written from the page images and compared line by line with an OCR of the single columns, and every reference finds its page. The answers that can be computed from the data of the problems were recalculated.
 - The prose was compared word by word with an OCR of the scan, and the formulas, tables and numbers by eye with page images. It has not been proofread a second time from beginning to end; small subscripts and primes are where a misreading is most likely.
 - Every figure was compiled and laid over the scan at the same scale. Axes, outlines and marked points agree with it to about 1 pt (0.35 mm); curves are smooth fits to points measured on the scan, and the marked points lie on them exactly. Labels are set in the text font and can be a little narrower than in the book.
 - Gas dots, liquid dashes and hatching are partly generated: they are of the same kind and extent as in the book, not copied stroke by stroke. The shading of reservoirs, of the *PVT* surfaces (Figs. 5-5 and 9-4 to 9-7) and of the spheres (Figs. 5-9, 5-10 and 12-4) is a smooth gradient with the gray levels of the scan.

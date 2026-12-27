@@ -1,0 +1,116 @@
+% Notation (book pages xvii--xx, source PDF 17--20)
+% \sym{symbol}{meaning}; \sympair{A}{..}{a}{..}: a capital and a lower-case letter side by side.
+\newcommand{\sym}[2]{\par\noindent\makebox[2.6em][l]{#1}\parbox[t]{\dimexpr\linewidth-2.6em\relax}{\raggedright #2\strut}\par\vspace{.35ex}}
+\newcommand{\sympair}[4]{\par\noindent
+  \parbox[t]{.47\linewidth}{\sym{#1}{#2}}\hfill\parbox[t]{.47\linewidth}{\sym{#3}{#4}}\par}
+\newcommand{\symhead}[1]{\par\addvspace{2.6ex}\noindent #1\par\nobreak\vspace{.8ex}}
+% Source PDF 17
+\chapter{Notation}\label{ch:notation}
+\origpage{xvii}%
+\begingroup\small
+\noindent\parbox[t]{.47\linewidth}{CAPITAL ITALIC}\hfill\parbox[t]{.47\linewidth}{LOWER-CASE ITALIC}\par\vspace{.8ex}
+\sympair{$A$}{Helmholtz function; first virial coefficient; area}{$a$}{Molar Helmholtz function; a dimension}
+\sympair{$B$}{Bulk modulus; second virial coefficient; chemical constituent}{$b$}{A dimension; a constant}
+\sympair{$C$}{Heat capacity; third virial coefficient; critical point}{$c$}{Molar or specific heat capacity; number of chemical constituents; thermocouple coefficients; speed of light}
+\sympair{}{}{$c'$}{Components}
+\sympair{$D$}{A constant}{$d$}{Exact differential}
+\sympair{$E$}{Electrical field, ionization potential}{$e$}{Base of natural logarithms; equilibrium}
+\sympair{$F$}{Force; Faraday's constant}{$f$}{Final state; variance; function}
+\sympair{$G$}{Gibbs function}{$g$}{Molar Gibbs function; acceleration of gravity}
+\sympair{}{}{$\gdeg$}{Degeneracy}
+\sympair{$H$}{Enthalpy; irradiance}{$h$}{Molar enthalpy; convection coefficient; Planck's constant}
+\sympair{$I$}{Irreversible engine; current}{$i$}{Initial state}
+\sympair{$J$}{Massieu function; grand function}{$j$}{Valence; summation index}
+\sympair{$K$}{Thermal conductivity; equilibrium constant}{$k$}{Hooke's constant; Boltzmann's constant}
+\sympair{$L$}{Length; logarithmic temperature scale; Hill function}{$l$}{Separation}
+\sympair{$M$}{Molar mass}{$m$}{Mass of a particle}
+\sympair{$N$}{Number of molecules}{$n$}{Number of moles; quantum number}
+\sympair{$P$}{Pressure}{$p$}{Partial pressure; linear momentum}
+\sympair{$Q$}{Heat}{$q$}{Molar heat}
+% Source PDF 18
+\origpage{xviii}%
+\sympair{$R$}{Molar gas constant; reversible Carnot engine; electric resistance; Ray function}{$r$}{Radius; ratio; number of individual reactions}
+\sympair{$S$}{Entropy}{$s$}{Molar entropy}
+\sympair{$T$}{Absolute temperature (Kelvin or Rankine)}{$t$}{Practical temperature (Celsius or Fahrenheit); time}
+\sympair{$U$}{Internal energy}{$u$}{Molar internal energy}
+\sympair{$V$}{Volume}{$v$}{Molar volume}
+\sympair{$W$}{Work}{$w$}{Molar work; speed of wave or particle}
+\sympair{$X$}{Generalized displacement}{$x$}{Space coordinate; mole fraction}
+\sympair{$Y$}{Generalized force; Young's modulus; Planck function}{$y$}{Space coordinate; fraction liquefied}
+\sympair{$Z$}{Electric charge; Guggenheim function; partition function}{$z$}{Space coordinate; number of restricting equations}
+
+\begin{multicols}{2}
+\symhead{BOLDFACE CAPITAL ITALICS}
+\sym{$\vect{B}$}{Magnetic induction}
+\sym{$\vect{D}$}{Electric displacement}
+\sym{$\vect{E}$}{Electric field intensity}
+\sym{$\vect{G}$}{Gibbs function of a heterogeneous system}
+\sym{$\vect{M}$}{Magnetization}
+\sym{$\vect{P}$}{Dielectric polarization}
+\sym{$\vect{S}$}{Entropy of a heterogeneous system}
+\sym{$\vect{V}$}{Volume of a heterogeneous system}
+\symhead{SCRIPT CAPITALS\textsuperscript{*}}
+\sym{$\Bfield$}{Magnetic induction}
+\sym{$\emf$}{Electromotive force}
+\sym{$\tension$}{Tension}
+\sym{$\Hfield$}{Magnetic field}
+\sym{$\Mtot$}{Total magnetization}
+% Source PDF 19
+\origpage{xix}%
+\sym{$\Ptot$}{Total dielectric polarization}
+\sym{$\exitance$}{Radiant exitance}
+\symhead{SPECIAL SYMBOLS\textsuperscript{*}}
+\sym{$\dbar$}{Inexact differential}
+\sym{$C_{\mathrm C}$}{Curie constant}
+\sym{$N_{\mathrm A}$}{Avogadro's number}
+\sym{$R'$}{Electric resistance}
+\sym{$U'$}{Overall heat-transfer coefficient}
+\symhead{ROMAN SYMBOLS FOR UNITS}
+\sym{atm}{atmosphere (pressure)}
+\sym{dyn}{dyne}
+\sym{kg}{kilogram}
+\sym{m}{meter}
+\sym{s}{second}
+\sym{A}{ampere}
+\sym{A/m}{ampere\,$\cdot$\,turn per meter}
+\sym{C}{coulomb}
+\sym{Hz}{hertz}
+\sym{J}{joule}
+\sym{K}{kelvin}
+\sym{N}{newton}
+\sym{Pa}{pascal}
+\sym{T}{tesla}
+\sym{V}{volt}
+\sym{W}{watt}
+\symhead{GREEK LETTERS}
+\sym{$\alpha$}{Linear expansivity; critical-point exponent}
+\sym{$\beta$}{Volume expansivity; critical-point exponent; $1/kT$}
+\sym{$\Gamma$}{Gr\"uneisen coefficient}
+\sym{$\gamma$}{Surface tension; ratio of heat capacities; electronic term in heat capacity; critical-point exponent}
+\sym{$\Delta$}{Finite difference}
+\sym{$\delta$}{Critical-point exponent}
+\sym{$\epsilon$}{Energy of a particle; permittivity; emissivity; degree of reaction or ionization; reduced temperature difference}
+\sym{$\zeta$}{Riemann zeta function}
+\sym{$\eta$}{Thermal efficiency; Joule coefficient}
+\sym{$\Theta$}{Debye temperature}
+\sym{$\theta$}{Empirical temperature; angle}
+\sym{$\kappa$}{Compressibility}
+\sym{$\lambda$}{Wavelength; Lagrangian multiplier}
+\sym{$\mu$}{Joule-Thomson coefficient; chemical potential}
+\sym{$\mu_0$}{Permeability of vacuum}
+\sym{$\nu$}{Frequency; molecular density; stoichiometric coefficient}
+\sym{$\Pi$}{Osmotic pressure}
+\sym{$\rho$}{Mass density}
+\sym{$\sigma$}{Stefan-Boltzmann constant}
+% Source PDF 20
+\origpage{xx}%
+\sym{$\tau$}{Period}
+\sym{$\phi$}{Function of temperature; angle}
+\sym{$\varphi$}{Phase}
+\sym{$\psi$}{Function of temperature}
+\sym{$\Omega$}{Solid angle; thermodynamic probability; ohm}
+\sym{$\omega$}{Angular speed; coefficient of performance}
+\end{multicols}
+\medskip
+\noindent{\footnotesize\textsuperscript{*}\emph{Transcription note.} In the book the headings ``Script capitals'' and ``Special symbols'' are misplaced and their entries stand side by side; they are sorted here. The Riemann zeta function is printed $\varsigma$. The ends of ``Celsius'' and ``wave or'' (under $t$ and $w$) are cut off in the scan and have been supplied.\par}
+\endgroup

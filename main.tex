@@ -21,6 +21,7 @@
 \usepackage{array,booktabs}
 \usepackage{enumitem}
 \usepackage{needspace}
+\usepackage{multicol}
 \usepackage{titlesec}
 \usepackage{textcase}               % capitals in section titles, leaving mathematics alone
 \usepackage{fancyhdr}
@@ -236,6 +237,10 @@
   \footnotetext[0]{\normalfont\footnotesize\emph{Transcription note.} #1}\endgroup}
 % Anchors at the folios of the printed edition (for the index).
 \newcommand{\origpage}[1]{\hypertarget{original.#1}{}}
+% ---------- Index ----------
+\newcommand{\idxentry}[2]{\par\hangindent=\dimexpr#1em+2.4em\relax\hangafter=1\noindent\hspace*{#1em}#2\par}
+\newcommand{\iref}[2]{\hyperlink{original.#1}{#2}}
+\newcommand{\indexletter}[1]{\par\addvspace{1.6ex}\noindent{\bfseries #1}\par\nobreak}
 
 \hypersetup{pdftitle={Heat and Thermodynamics: An Intermediate Textbook},pdfauthor={Mark W. Zemansky and Richard H. Dittman}}
 
@@ -282,11 +287,17 @@
    the text follows the seventh edition (1997), re-set on A4.\par}
 \end{titlepage}
 \setcounter{page}{4}
+\input{imprint}
+\input{authors}
 
 \makeatletter\renewcommand*\@mkboth[2]{\markboth{Contents}{}}\makeatother
 \tableofcontents
 \markboth{Contents}{}
 \clearpage
+\input{preface}
+\input{notation}
+\clearpage
+\ifodd\value{page}\else\thispagestyle{empty}\null\clearpage\fi % Part I begins on a right-hand page
 
 % ================= Main matter =================
 \mainmatter
@@ -316,5 +327,12 @@
 \input{appendixC}
 \input{appendixD}
 \input{appendixE}
+
+% ================= Back matter =================
+\backmatter
+\pagestyle{front}
+\input{bibliography}
+\input{answers}
+\input{index}
 
 \end{document}
